@@ -1,0 +1,20 @@
+{
+  "id": 72,
+  "timestamp": "2025-07-03T23:31:48.103Z",
+  "topic": "resolucao_problemas",
+  "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.9374727982652571,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

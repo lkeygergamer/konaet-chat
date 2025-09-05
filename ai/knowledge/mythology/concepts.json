@@ -1,0 +1,54 @@
+{
+  "mythology_fundamental": {
+    "definition": "Conceito fundamental do domínio mythology",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "mythology_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "mythology_advanced"
+    ]
+  },
+  "mythology_advanced": {
+    "definition": "Conceito avançado do domínio mythology",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "mythology_complex_application"
+    ],
+    "prerequisites": [
+      "mythology_fundamental"
+    ],
+    "related_concepts": [
+      "mythology_expert"
+    ]
+  },
+  "mythology_expert": {
+    "definition": "Conceito de nível expert do domínio mythology",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "mythology_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "mythology_advanced"
+    ],
+    "related_concepts": [
+      "mythology_revolutionary"
+    ]
+  },
+  "mythology_revolutionary": {
+    "definition": "Conceito revolucionário do domínio mythology",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "mythology_future_application"
+    ],
+    "prerequisites": [
+      "mythology_expert"
+    ],
+    "related_concepts": []
+  }
+}

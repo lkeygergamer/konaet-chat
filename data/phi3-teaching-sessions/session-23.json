@@ -1,0 +1,20 @@
+{
+  "id": 23,
+  "timestamp": "2025-07-03T23:30:55.883Z",
+  "topic": "programacao",
+  "question": "Como implementar algoritmos de ordenação eficientes?",
+  "phi3Response": {
+    "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+    "confidence": 0.9342819870202255,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "programacao"
+  },
+  "concepts": [
+    "este",
+    "padrão",
+    "programação",
+    "demonstra",
+    "importância"
+  ],
+  "reasoningPattern": "geral"
+}

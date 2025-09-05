@@ -1,0 +1,20 @@
+{
+  "id": 14,
+  "timestamp": "2025-07-03T23:30:46.263Z",
+  "topic": "fisica",
+  "question": "O que é o princípio da incerteza de Heisenberg?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.9266404298940972,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

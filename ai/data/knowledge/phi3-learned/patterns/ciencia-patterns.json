@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.850855807246284,
+    "learnedAt": "2025-07-03T23:32:29.704Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.8784285047537863,
+    "learnedAt": "2025-07-03T23:32:30.712Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "ciencia",
+    "confidence": 0.8633144143473218,
+    "learnedAt": "2025-07-03T23:32:31.778Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "ciencia",
+    "confidence": 0.8879664899185982,
+    "learnedAt": "2025-07-03T23:32:32.814Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.86735959962679,
+    "learnedAt": "2025-07-03T23:32:34.099Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "ciencia",
+    "confidence": 0.8859040266121361,
+    "learnedAt": "2025-07-03T23:32:35.117Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.9468064011797928,
+    "learnedAt": "2025-07-03T23:32:36.135Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.8785553841637239,
+    "learnedAt": "2025-07-03T23:32:37.169Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.9302040148744982,
+    "learnedAt": "2025-07-03T23:32:38.185Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "ciencia",
+    "confidence": 0.872182577277457,
+    "learnedAt": "2025-07-03T23:32:39.188Z"
+  }
+]

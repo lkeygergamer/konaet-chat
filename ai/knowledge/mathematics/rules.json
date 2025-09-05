@@ -1,0 +1,8 @@
+{
+  "order_of_operations": "Parênteses, Expoentes, Multiplicação/Divisão, Adição/Subtração",
+  "commutative_property": "a + b = b + a e a × b = b × a",
+  "associative_property": "(a + b) + c = a + (b + c)",
+  "distributive_property": "a × (b + c) = a × b + a × c",
+  "zero_property": "a + 0 = a e a × 0 = 0",
+  "identity_property": "a × 1 = a"
+}

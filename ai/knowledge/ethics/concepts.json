@@ -1,0 +1,54 @@
+{
+  "ethics_fundamental": {
+    "definition": "Conceito fundamental do domínio ethics",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "ethics_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "ethics_advanced"
+    ]
+  },
+  "ethics_advanced": {
+    "definition": "Conceito avançado do domínio ethics",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "ethics_complex_application"
+    ],
+    "prerequisites": [
+      "ethics_fundamental"
+    ],
+    "related_concepts": [
+      "ethics_expert"
+    ]
+  },
+  "ethics_expert": {
+    "definition": "Conceito de nível expert do domínio ethics",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "ethics_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "ethics_advanced"
+    ],
+    "related_concepts": [
+      "ethics_revolutionary"
+    ]
+  },
+  "ethics_revolutionary": {
+    "definition": "Conceito revolucionário do domínio ethics",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "ethics_future_application"
+    ],
+    "prerequisites": [
+      "ethics_expert"
+    ],
+    "related_concepts": []
+  }
+}

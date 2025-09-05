@@ -1,0 +1,20 @@
+{
+  "id": 84,
+  "timestamp": "2025-07-03T23:32:00.748Z",
+  "topic": "analise_critica",
+  "question": "Como podemos definir o que é conhecimento verdadeiro?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.9371737475616879,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

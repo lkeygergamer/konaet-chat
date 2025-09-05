@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "timestamp": "2025-07-03T23:30:33.034Z",
+  "topic": "matematica",
+  "question": "Como resolver equações quadráticas de forma eficiente?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.924853848930457,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

@@ -1,0 +1,14 @@
+{
+  "theater_relationship_1": {
+    "type": "causal",
+    "description": "Relacionamento causal no domínio theater",
+    "strength": 0.8,
+    "confidence": 0.9
+  },
+  "theater_relationship_2": {
+    "type": "correlational",
+    "description": "Relacionamento correlacional no domínio theater",
+    "strength": 0.7,
+    "confidence": 0.85
+  }
+}

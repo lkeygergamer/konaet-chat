@@ -1,0 +1,20 @@
+{
+  "id": 25,
+  "timestamp": "2025-07-03T23:30:58.535Z",
+  "topic": "programacao",
+  "question": "Qual é o papel da concorrência na programação moderna?",
+  "phi3Response": {
+    "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+    "confidence": 0.8895750766310994,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "programacao"
+  },
+  "concepts": [
+    "este",
+    "padrão",
+    "programação",
+    "demonstra",
+    "importância"
+  ],
+  "reasoningPattern": "geral"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 22,
+  "timestamp": "2025-07-03T23:30:54.429Z",
+  "topic": "programacao",
+  "question": "Qual é a diferença entre programação imperativa e funcional?",
+  "phi3Response": {
+    "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+    "confidence": 0.8526858101342006,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "programacao"
+  },
+  "concepts": [
+    "programação,",
+    "solução",
+    "mais",
+    "elegante",
+    "muitas"
+  ],
+  "reasoningPattern": "geral"
+}

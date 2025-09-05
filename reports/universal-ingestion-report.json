@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "totalItems": 444,
+    "duration": 39,
+    "startTime": "2025-06-28T23:40:16.466Z",
+    "endTime": "2025-06-28T23:40:55.362Z"
+  },
+  "sources": {
+    "wikipedia": {
+      "count": 0,
+      "categories": [
+        "science",
+        "technology",
+        "philosophy",
+        "history",
+        "mathematics",
+        "physics",
+        "biology",
+        "chemistry",
+        "art",
+        "literature",
+        "psychology",
+        "sociology"
+      ]
+    },
+    "gutenberg": {
+      "count": 6,
+      "categories": [
+        "philosophy",
+        "science",
+        "literature",
+        "history",
+        "mathematics",
+        "physics",
+        "religion",
+        "politics"
+      ]
+    },
+    "arxiv": {
+      "count": 315,
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CV",
+        "cs.NLP",
+        "physics",
+        "math",
+        "quant-ph",
+        "stat.ML"
+      ]
+    },
+    "github": {
+      "count": 120,
+      "languages": [
+        "javascript",
+        "python",
+        "java",
+        "cpp",
+        "go",
+        "rust",
+        "typescript",
+        "csharp",
+        "php",
+        "ruby"
+      ]
+    },
+    "stackoverflow": {
+      "count": 3,
+      "tags": [
+        "javascript",
+        "python",
+        "java",
+        "algorithm",
+        "machine-learning",
+        "database",
+        "api",
+        "web-development"
+      ]
+    }
+  },
+  "errors": [],
+  "recommendations": [
+    "Agendar ingestões regulares",
+    "Monitorar qualidade dos dados",
+    "Expandir fontes de conhecimento",
+    "Implementar cache para melhorar performance"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 26,
+  "timestamp": "2025-07-03T23:30:59.552Z",
+  "topic": "programacao",
+  "question": "Como implementar algoritmos de ordenação eficientes?",
+  "phi3Response": {
+    "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+    "confidence": 0.8591048688911953,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "programacao"
+  },
+  "concepts": [
+    "abordagem",
+    "correta",
+    "aqui",
+    "considerar",
+    "complexidade"
+  ],
+  "reasoningPattern": "geral"
+}

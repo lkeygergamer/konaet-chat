@@ -1,0 +1,26 @@
+{
+  "ética": {
+    "topic": "filosofia",
+    "confidence": 0.9951522550214684,
+    "examples": [
+      {
+        "question": "Qual é o papel da estética na experiência humana?",
+        "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+        "confidence": 0.9151522550214684
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:05.992Z"
+  },
+  "aplicada": {
+    "topic": "filosofia",
+    "confidence": 0.9951522550214684,
+    "examples": [
+      {
+        "question": "Qual é o papel da estética na experiência humana?",
+        "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+        "confidence": 0.9151522550214684
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:05.992Z"
+  }
+}

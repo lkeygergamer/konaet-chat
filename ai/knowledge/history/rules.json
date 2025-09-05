@@ -1,0 +1,28 @@
+{
+  "history_rule_1": {
+    "description": "Regra fundamental do domínio history",
+    "conditions": [
+      "history_condition_1"
+    ],
+    "consequences": [
+      "history_consequence_1"
+    ],
+    "exceptions": [
+      "history_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "history_rule_2": {
+    "description": "Regra avançada do domínio history",
+    "conditions": [
+      "history_condition_2"
+    ],
+    "consequences": [
+      "history_consequence_2"
+    ],
+    "exceptions": [
+      "history_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

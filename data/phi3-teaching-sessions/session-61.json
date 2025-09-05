@@ -1,0 +1,20 @@
+{
+  "id": 61,
+  "timestamp": "2025-07-03T23:31:36.659Z",
+  "topic": "criatividade",
+  "question": "Como a linguagem molda nossa compreensão do mundo?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.85258174559733,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

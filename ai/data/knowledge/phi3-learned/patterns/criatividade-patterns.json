@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "criatividade",
+    "confidence": 0.85258174559733,
+    "learnedAt": "2025-07-03T23:31:36.659Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "criatividade",
+    "confidence": 0.9248128496521365,
+    "learnedAt": "2025-07-03T23:31:37.674Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "criatividade",
+    "confidence": 0.9498989697865265,
+    "learnedAt": "2025-07-03T23:31:38.677Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "criatividade",
+    "confidence": 0.8515797996060497,
+    "learnedAt": "2025-07-03T23:31:39.894Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "criatividade",
+    "confidence": 0.9344942140132961,
+    "learnedAt": "2025-07-03T23:31:40.929Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "criatividade",
+    "confidence": 0.9389438174812836,
+    "learnedAt": "2025-07-03T23:31:41.947Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "criatividade",
+    "confidence": 0.8818842941796832,
+    "learnedAt": "2025-07-03T23:31:42.950Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "criatividade",
+    "confidence": 0.9423840561046366,
+    "learnedAt": "2025-07-03T23:31:43.982Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "criatividade",
+    "confidence": 0.9066871232502527,
+    "learnedAt": "2025-07-03T23:31:44.999Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "criatividade",
+    "confidence": 0.9139730336769815,
+    "learnedAt": "2025-07-03T23:31:46.051Z"
+  }
+]

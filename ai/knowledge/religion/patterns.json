@@ -1,0 +1,18 @@
+{
+  "religion_pattern_1": {
+    "description": "Padrão fundamental do domínio religion",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "religion_pattern_1_application"
+    ]
+  },
+  "religion_pattern_2": {
+    "description": "Padrão avançado do domínio religion",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "religion_pattern_2_application"
+    ]
+  }
+}

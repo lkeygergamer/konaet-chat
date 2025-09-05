@@ -1,0 +1,54 @@
+{
+  "film_fundamental": {
+    "definition": "Conceito fundamental do domínio film",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "film_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "film_advanced"
+    ]
+  },
+  "film_advanced": {
+    "definition": "Conceito avançado do domínio film",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "film_complex_application"
+    ],
+    "prerequisites": [
+      "film_fundamental"
+    ],
+    "related_concepts": [
+      "film_expert"
+    ]
+  },
+  "film_expert": {
+    "definition": "Conceito de nível expert do domínio film",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "film_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "film_advanced"
+    ],
+    "related_concepts": [
+      "film_revolutionary"
+    ]
+  },
+  "film_revolutionary": {
+    "definition": "Conceito revolucionário do domínio film",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "film_future_application"
+    ],
+    "prerequisites": [
+      "film_expert"
+    ],
+    "related_concepts": []
+  }
+}

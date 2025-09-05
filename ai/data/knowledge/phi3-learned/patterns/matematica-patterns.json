@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.924853848930457,
+    "learnedAt": "2025-07-03T23:30:33.034Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.8938068009055095,
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.8942837982472315,
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "matematica",
+    "confidence": 0.9351525918884136,
+    "learnedAt": "2025-07-03T23:30:36.062Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.8916316721588435,
+    "learnedAt": "2025-07-03T23:30:37.080Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "matematica",
+    "confidence": 0.9395838460921583,
+    "learnedAt": "2025-07-03T23:30:38.098Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.8989514471024177,
+    "learnedAt": "2025-07-03T23:30:39.115Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "matematica",
+    "confidence": 0.9160379555343404,
+    "learnedAt": "2025-07-03T23:30:40.124Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "matematica",
+    "confidence": 0.8929713045829234,
+    "learnedAt": "2025-07-03T23:30:41.167Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "matematica",
+    "confidence": 0.8676168241231973,
+    "learnedAt": "2025-07-03T23:30:42.185Z"
+  }
+]

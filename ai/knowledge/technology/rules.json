@@ -1,0 +1,28 @@
+{
+  "technology_rule_1": {
+    "description": "Regra fundamental do domínio technology",
+    "conditions": [
+      "technology_condition_1"
+    ],
+    "consequences": [
+      "technology_consequence_1"
+    ],
+    "exceptions": [
+      "technology_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "technology_rule_2": {
+    "description": "Regra avançada do domínio technology",
+    "conditions": [
+      "technology_condition_2"
+    ],
+    "consequences": [
+      "technology_consequence_2"
+    ],
+    "exceptions": [
+      "technology_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

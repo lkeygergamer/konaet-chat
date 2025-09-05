@@ -1,0 +1,18 @@
+{
+  "deductive_example": {
+    "premises": [
+      "All humans are mortal",
+      "Socrates is human"
+    ],
+    "conclusion": "Socrates is mortal",
+    "type": "deductive"
+  },
+  "inductive_example": {
+    "premises": [
+      "Most birds I have seen can fly",
+      "This is a bird"
+    ],
+    "conclusion": "This bird can probably fly",
+    "type": "inductive"
+  }
+}

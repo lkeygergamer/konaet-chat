@@ -1,0 +1,24 @@
+{
+  "music_example_1": {
+    "description": "Exemplo básico do domínio music",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "music_example_1_variation_1"
+    ],
+    "applications": [
+      "music_application_1"
+    ]
+  },
+  "music_example_2": {
+    "description": "Exemplo avançado do domínio music",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "music_example_2_variation_1"
+    ],
+    "applications": [
+      "music_application_2"
+    ]
+  }
+}

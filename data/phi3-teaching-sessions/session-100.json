@@ -1,0 +1,20 @@
+{
+  "id": 100,
+  "timestamp": "2025-07-03T23:32:17.749Z",
+  "topic": "comunicacao",
+  "question": "O que é a mente e como ela se relaciona com o corpo?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.8583906657095399,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

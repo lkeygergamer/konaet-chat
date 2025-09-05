@@ -1,0 +1,18 @@
+{
+  "mythology_pattern_1": {
+    "description": "Padrão fundamental do domínio mythology",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "mythology_pattern_1_application"
+    ]
+  },
+  "mythology_pattern_2": {
+    "description": "Padrão avançado do domínio mythology",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "mythology_pattern_2_application"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "ethics_pattern_1": {
+    "description": "Padrão fundamental do domínio ethics",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "ethics_pattern_1_application"
+    ]
+  },
+  "ethics_pattern_2": {
+    "description": "Padrão avançado do domínio ethics",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "ethics_pattern_2_application"
+    ]
+  }
+}

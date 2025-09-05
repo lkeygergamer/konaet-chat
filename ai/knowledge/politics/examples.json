@@ -1,0 +1,24 @@
+{
+  "politics_example_1": {
+    "description": "Exemplo básico do domínio politics",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "politics_example_1_variation_1"
+    ],
+    "applications": [
+      "politics_application_1"
+    ]
+  },
+  "politics_example_2": {
+    "description": "Exemplo avançado do domínio politics",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "politics_example_2_variation_1"
+    ],
+    "applications": [
+      "politics_application_2"
+    ]
+  }
+}

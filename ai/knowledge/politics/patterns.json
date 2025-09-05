@@ -1,0 +1,18 @@
+{
+  "politics_pattern_1": {
+    "description": "Padrão fundamental do domínio politics",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "politics_pattern_1_application"
+    ]
+  },
+  "politics_pattern_2": {
+    "description": "Padrão avançado do domínio politics",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "politics_pattern_2_application"
+    ]
+  }
+}

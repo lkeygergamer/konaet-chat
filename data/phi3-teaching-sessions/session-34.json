@@ -1,0 +1,20 @@
+{
+  "id": 34,
+  "timestamp": "2025-07-03T23:31:08.030Z",
+  "topic": "filosofia",
+  "question": "Qual é a natureza da realidade e da existência?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.8786715572629024,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

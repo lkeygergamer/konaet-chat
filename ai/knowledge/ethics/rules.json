@@ -1,0 +1,28 @@
+{
+  "ethics_rule_1": {
+    "description": "Regra fundamental do domínio ethics",
+    "conditions": [
+      "ethics_condition_1"
+    ],
+    "consequences": [
+      "ethics_consequence_1"
+    ],
+    "exceptions": [
+      "ethics_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "ethics_rule_2": {
+    "description": "Regra avançada do domínio ethics",
+    "conditions": [
+      "ethics_condition_2"
+    ],
+    "consequences": [
+      "ethics_consequence_2"
+    ],
+    "exceptions": [
+      "ethics_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

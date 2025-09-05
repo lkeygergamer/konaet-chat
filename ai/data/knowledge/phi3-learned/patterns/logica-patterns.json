@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "comparação",
+    "topic": "logica",
+    "confidence": 0.9237997195167019,
+    "learnedAt": "2025-07-03T23:31:26.478Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "logica",
+    "confidence": 0.9355873839515851,
+    "learnedAt": "2025-07-03T23:31:27.482Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "logica",
+    "confidence": 0.860565602644348,
+    "learnedAt": "2025-07-03T23:31:28.486Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "logica",
+    "confidence": 0.8809997081722858,
+    "learnedAt": "2025-07-03T23:31:29.516Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "logica",
+    "confidence": 0.9051704488974663,
+    "learnedAt": "2025-07-03T23:31:30.519Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "logica",
+    "confidence": 0.9191760922597706,
+    "learnedAt": "2025-07-03T23:31:31.551Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "logica",
+    "confidence": 0.8731329969119458,
+    "learnedAt": "2025-07-03T23:31:32.554Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "logica",
+    "confidence": 0.9447035814554167,
+    "learnedAt": "2025-07-03T23:31:33.603Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "logica",
+    "confidence": 0.8618211175054339,
+    "learnedAt": "2025-07-03T23:31:34.606Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "logica",
+    "confidence": 0.9454139627868311,
+    "learnedAt": "2025-07-03T23:31:35.623Z"
+  }
+]

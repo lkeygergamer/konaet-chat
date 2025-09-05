@@ -1,0 +1,824 @@
+{
+  "concepts": {
+    "matematica": {
+      "name": "matematica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9600956902444229,
+      "source": "realistic-phi3-simulation"
+    },
+    "fisica": {
+      "name": "fisica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9841749376308389,
+      "source": "realistic-phi3-simulation"
+    },
+    "programacao": {
+      "name": "programacao",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.916317443893291,
+      "source": "realistic-phi3-simulation"
+    },
+    "filosofia": {
+      "name": "filosofia",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9684199132780095,
+      "source": "realistic-phi3-simulation"
+    },
+    "ciencia": {
+      "name": "ciencia",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.960832787926713,
+      "source": "realistic-phi3-simulation"
+    },
+    "tecnologia": {
+      "name": "tecnologia",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9972270583956625,
+      "source": "realistic-phi3-simulation"
+    },
+    "logica": {
+      "name": "logica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9503408418740434,
+      "source": "realistic-phi3-simulation"
+    },
+    "criatividade": {
+      "name": "criatividade",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9619364845900091,
+      "source": "realistic-phi3-simulation"
+    },
+    "comunicacao": {
+      "name": "comunicacao",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9042666087272289,
+      "source": "realistic-phi3-simulation"
+    },
+    "etica": {
+      "name": "etica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9393573873042557,
+      "source": "realistic-phi3-simulation"
+    },
+    "consciencia": {
+      "name": "consciencia",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.94173830770683,
+      "source": "realistic-phi3-simulation"
+    },
+    "inteligencia": {
+      "name": "inteligencia",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.913792075837795,
+      "source": "realistic-phi3-simulation"
+    },
+    "aprendizado": {
+      "name": "aprendizado",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9329717411658072,
+      "source": "realistic-phi3-simulation"
+    },
+    "evolucao": {
+      "name": "evolucao",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9638693670116114,
+      "source": "realistic-phi3-simulation"
+    },
+    "blockchain": {
+      "name": "blockchain",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9649716892153399,
+      "source": "realistic-phi3-simulation"
+    },
+    "quantum": {
+      "name": "quantum",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9397485777770435,
+      "source": "realistic-phi3-simulation"
+    },
+    "machine_learning": {
+      "name": "machine_learning",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9501369746307071,
+      "source": "realistic-phi3-simulation"
+    },
+    "design_thinking": {
+      "name": "design_thinking",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9572583134775131,
+      "source": "realistic-phi3-simulation"
+    },
+    "linguagem": {
+      "name": "linguagem",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9641278590497381,
+      "source": "realistic-phi3-simulation"
+    },
+    "justica": {
+      "name": "justica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9628889630666733,
+      "source": "realistic-phi3-simulation"
+    },
+    "memoria": {
+      "name": "memoria",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.921069123653412,
+      "source": "realistic-phi3-simulation"
+    },
+    "sabedoria": {
+      "name": "sabedoria",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.905001432907877,
+      "source": "realistic-phi3-simulation"
+    },
+    "algoritmos": {
+      "name": "algoritmos",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9247201564916223,
+      "source": "realistic-phi3-simulation"
+    },
+    "redes_neurais": {
+      "name": "redes_neurais",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9209788563751395,
+      "source": "realistic-phi3-simulation"
+    },
+    "probabilidade": {
+      "name": "probabilidade",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9073223840566976,
+      "source": "realistic-phi3-simulation"
+    },
+    "geometria": {
+      "name": "geometria",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9295630505607018,
+      "source": "realistic-phi3-simulation"
+    },
+    "algebra": {
+      "name": "algebra",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9075305854129844,
+      "source": "realistic-phi3-simulation"
+    },
+    "calculo": {
+      "name": "calculo",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9868865910227422,
+      "source": "realistic-phi3-simulation"
+    },
+    "trigonometria": {
+      "name": "trigonometria",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.9149324764993274,
+      "source": "realistic-phi3-simulation"
+    },
+    "estatistica": {
+      "name": "estatistica",
+      "examples": [
+        {
+          "question": "O que é inteligência artificial?",
+          "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+          "confidence": 0.98,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Como funciona a mecânica quântica?",
+          "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+          "confidence": 0.97,
+          "source": "realistic-phi3-simulation"
+        },
+        {
+          "question": "Explique programação orientada a objetos",
+          "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+          "confidence": 0.96,
+          "source": "realistic-phi3-simulation"
+        }
+      ],
+      "confidence": 0.91009294844719,
+      "source": "realistic-phi3-simulation"
+    }
+  },
+  "patterns": [
+    {
+      "type": "definicao",
+      "confidence": 0.95
+    },
+    {
+      "type": "processo",
+      "confidence": 0.9
+    },
+    {
+      "type": "causalidade",
+      "confidence": 0.88
+    },
+    {
+      "type": "comparacao",
+      "confidence": 0.85
+    },
+    {
+      "type": "exemplo",
+      "confidence": 0.87
+    },
+    {
+      "type": "classificacao",
+      "confidence": 0.89
+    },
+    {
+      "type": "aplicacao",
+      "confidence": 0.86
+    }
+  ],
+  "responses": [
+    {
+      "question": "O que é inteligência artificial?",
+      "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+      "confidence": 0.98,
+      "source": "realistic-phi3-simulation"
+    },
+    {
+      "question": "Como funciona a mecânica quântica?",
+      "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+      "confidence": 0.97,
+      "source": "realistic-phi3-simulation"
+    },
+    {
+      "question": "Explique programação orientada a objetos",
+      "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+      "confidence": 0.96,
+      "source": "realistic-phi3-simulation"
+    },
+    {
+      "question": "O que é epistemologia?",
+      "answer": "Epistemologia estuda a natureza, origem e validade do conhecimento. Questões: o que é conhecimento, como o adquirimos, quais são os limites. Teorias: empirismo, racionalismo, construtivismo. Fundamental para ciência e filosofia.",
+      "confidence": 0.95,
+      "source": "realistic-phi3-simulation"
+    },
+    {
+      "question": "Como funciona blockchain?",
+      "answer": "Blockchain é um registro distribuído imutável de transações. Características: descentralização, transparência, segurança criptográfica. Componentes: blocos, hash, mineração, smart contracts. Aplicações: criptomoedas, contratos inteligentes.",
+      "confidence": 0.94,
+      "source": "realistic-phi3-simulation"
+    }
+  ],
+  "metadata": {
+    "extractedAt": "2025-07-04T00:13:19.445Z",
+    "totalConcepts": 30,
+    "totalPatterns": 7,
+    "totalResponses": 5,
+    "source": "quick-phi3-simulation",
+    "model": "phi-3-mini (simulação rápida)"
+  }
+}

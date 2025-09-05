@@ -1,0 +1,28 @@
+{
+  "spirituality_rule_1": {
+    "description": "Regra fundamental do domínio spirituality",
+    "conditions": [
+      "spirituality_condition_1"
+    ],
+    "consequences": [
+      "spirituality_consequence_1"
+    ],
+    "exceptions": [
+      "spirituality_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "spirituality_rule_2": {
+    "description": "Regra avançada do domínio spirituality",
+    "conditions": [
+      "spirituality_condition_2"
+    ],
+    "consequences": [
+      "spirituality_consequence_2"
+    ],
+    "exceptions": [
+      "spirituality_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

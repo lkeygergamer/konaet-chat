@@ -1,0 +1,5 @@
+{
+  "greater_than": "a > b significa \"a é maior que b\"",
+  "less_than": "a < b significa \"a é menor que b\"",
+  "equal_to": "a = b significa \"a é igual a b\""
+}

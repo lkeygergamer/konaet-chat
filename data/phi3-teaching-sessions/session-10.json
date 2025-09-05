@@ -1,0 +1,20 @@
+{
+  "id": 10,
+  "timestamp": "2025-07-03T23:30:42.185Z",
+  "topic": "matematica",
+  "question": "Como funciona o conceito de limite em matemática?",
+  "phi3Response": {
+    "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+    "confidence": 0.8676168241231973,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "matematica"
+  },
+  "concepts": [
+    "resolver",
+    "este",
+    "problema",
+    "matemático,",
+    "precisamos"
+  ],
+  "reasoningPattern": "geral"
+}

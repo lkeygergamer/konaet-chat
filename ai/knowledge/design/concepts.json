@@ -1,0 +1,54 @@
+{
+  "design_fundamental": {
+    "definition": "Conceito fundamental do domínio design",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "design_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "design_advanced"
+    ]
+  },
+  "design_advanced": {
+    "definition": "Conceito avançado do domínio design",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "design_complex_application"
+    ],
+    "prerequisites": [
+      "design_fundamental"
+    ],
+    "related_concepts": [
+      "design_expert"
+    ]
+  },
+  "design_expert": {
+    "definition": "Conceito de nível expert do domínio design",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "design_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "design_advanced"
+    ],
+    "related_concepts": [
+      "design_revolutionary"
+    ]
+  },
+  "design_revolutionary": {
+    "definition": "Conceito revolucionário do domínio design",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "design_future_application"
+    ],
+    "prerequisites": [
+      "design_expert"
+    ],
+    "related_concepts": []
+  }
+}

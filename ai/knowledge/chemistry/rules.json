@@ -1,0 +1,28 @@
+{
+  "chemistry_rule_1": {
+    "description": "Regra fundamental do domínio chemistry",
+    "conditions": [
+      "chemistry_condition_1"
+    ],
+    "consequences": [
+      "chemistry_consequence_1"
+    ],
+    "exceptions": [
+      "chemistry_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "chemistry_rule_2": {
+    "description": "Regra avançada do domínio chemistry",
+    "conditions": [
+      "chemistry_condition_2"
+    ],
+    "consequences": [
+      "chemistry_consequence_2"
+    ],
+    "exceptions": [
+      "chemistry_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

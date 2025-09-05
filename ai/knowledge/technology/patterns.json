@@ -1,0 +1,18 @@
+{
+  "technology_pattern_1": {
+    "description": "Padrão fundamental do domínio technology",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "technology_pattern_1_application"
+    ]
+  },
+  "technology_pattern_2": {
+    "description": "Padrão avançado do domínio technology",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "technology_pattern_2_application"
+    ]
+  }
+}

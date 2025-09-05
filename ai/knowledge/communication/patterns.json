@@ -1,0 +1,18 @@
+{
+  "communication_pattern_1": {
+    "description": "Padrão fundamental do domínio communication",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "communication_pattern_1_application"
+    ]
+  },
+  "communication_pattern_2": {
+    "description": "Padrão avançado do domínio communication",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "communication_pattern_2_application"
+    ]
+  }
+}

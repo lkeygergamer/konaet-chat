@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "name": "CoLA",
+      "description": "Corpus of Linguistic Acceptability",
+      "examples": [
+        {
+          "sentence": "The cat sat on the mat.",
+          "label": 1,
+          "acceptable": true
+        },
+        {
+          "sentence": "The cat sat on mat the.",
+          "label": 0,
+          "acceptable": false
+        }
+      ]
+    },
+    {
+      "name": "SST-2",
+      "description": "Stanford Sentiment Treebank",
+      "examples": [
+        {
+          "sentence": "This movie is great!",
+          "label": 1,
+          "sentiment": "positive"
+        },
+        {
+          "sentence": "This movie is terrible.",
+          "label": 0,
+          "sentiment": "negative"
+        }
+      ]
+    }
+  ]
+}

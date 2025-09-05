@@ -1,0 +1,18 @@
+{
+  "history_pattern_1": {
+    "description": "Padrão fundamental do domínio history",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "history_pattern_1_application"
+    ]
+  },
+  "history_pattern_2": {
+    "description": "Padrão avançado do domínio history",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "history_pattern_2_application"
+    ]
+  }
+}

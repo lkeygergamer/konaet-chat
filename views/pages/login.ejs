@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Mensageria</title>
+    
+    <!-- CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body class="auth-page">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo">
+                    <i class="fas fa-comments"></i>
+                    <h1>Mensageria</h1>
+                </div>
+                <h2>Entrar</h2>
+                <p>Faça login para acessar o chat</p>
+            </div>
+            
+            <form class="auth-form" id="login-form">
+                <div class="form-group">
+                    <label for="identifier">Email ou nome de usuário</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="identifier" name="identifier" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" name="password" required>
+                        <button type="button" class="toggle-password" onclick="togglePassword('password')">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" name="remember">
+                        <span class="checkmark"></span>
+                        <span>Lembrar de mim</span>
+                    </label>
+                    <a href="/auth/forgot-password" class="forgot-link">Esqueceu a senha?</a>
+                </div>
+                
+                <button type="submit" class="btn-primary" id="submit-btn">
+                    <span>Entrar</span>
+                    <i class="fas fa-spinner fa-spin" style="display: none;"></i>
+                </button>
+            </form>
+            
+            <div class="auth-links">
+                <a href="/auth/register">Não tem uma conta? Criar conta</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+    
+    <script>
+        // Hide loading screen
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                const loadingScreen = document.getElementById('loading-screen');
+                if (loadingScreen) {
+                    loadingScreen.style.opacity = '0';
+                    setTimeout(() => {
+                        loadingScreen.style.display = 'none';
+                    }, 300);
+                }
+            }, 500);
+        });
+
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            const button = input.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.className = 'fas fa-eye-slash';
+            } else {
+                input.type = 'password';
+                icon.className = 'fas fa-eye';
+            }
+        }
+
+        function showError(message) {
+            console.error('Erro:', message);
+            alert('Erro: ' + message);
+        }
+
+        function showSuccess(message) {
+            console.log('Sucesso:', message);
+            alert('Sucesso: ' + message);
+        }
+
+        function setLoading(loading) {
+            const submitBtn = document.getElementById('submit-btn');
+            const span = submitBtn.querySelector('span');
+            const icon = submitBtn.querySelector('i');
+            
+            if (loading) {
+                submitBtn.disabled = true;
+                submitBtn.classList.add('loading');
+                span.style.display = 'none';
+                icon.style.display = 'inline-block';
+            } else {
+                submitBtn.disabled = false;
+                submitBtn.classList.remove('loading');
+                span.style.display = 'inline-block';
+                icon.style.display = 'none';
+            }
+        }
+
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            console.log('Formulário de login enviado');
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            console.log('Dados do login:', data);
+            
+            setLoading(true);
+            
+            fetch('/auth/login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(data)
+            })
+            .then(response => {
+                console.log('Resposta do login:', response.status, response.statusText);
+                return response.json();
+            })
+            .then(data => {
+                console.log('Dados da resposta:', data);
+                setLoading(false);
+                
+                if (data.success) {
+                    showSuccess('Login realizado com sucesso! Redirecionando...');
+                    console.log('Redirecionando para /');
+                    // Forçar redirecionamento
+                    window.location.replace('/');
+                } else {
+                    if (data.errors && data.errors.length > 0) {
+                        data.errors.forEach(error => {
+                            showError(error.msg);
+                        });
+                    } else {
+                        showError(data.message || 'Credenciais inválidas');
+                    }
+                }
+            })
+            .catch(error => {
+                setLoading(false);
+                console.error('Erro na requisição:', error);
+                showError('Erro de conexão. Tente novamente.');
+            });
+        });
+    </script>
+</body>
+</html> 

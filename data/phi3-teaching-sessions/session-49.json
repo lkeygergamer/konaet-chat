@@ -1,0 +1,20 @@
+{
+  "id": 49,
+  "timestamp": "2025-07-03T23:31:23.662Z",
+  "topic": "etica",
+  "question": "Como resolver dilemas éticos em situações complexas?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.8555581904117736,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

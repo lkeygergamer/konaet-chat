@@ -1,0 +1,54 @@
+{
+  "computer_science_fundamental": {
+    "definition": "Conceito fundamental do domínio computer_science",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "computer_science_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "computer_science_advanced"
+    ]
+  },
+  "computer_science_advanced": {
+    "definition": "Conceito avançado do domínio computer_science",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "computer_science_complex_application"
+    ],
+    "prerequisites": [
+      "computer_science_fundamental"
+    ],
+    "related_concepts": [
+      "computer_science_expert"
+    ]
+  },
+  "computer_science_expert": {
+    "definition": "Conceito de nível expert do domínio computer_science",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "computer_science_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "computer_science_advanced"
+    ],
+    "related_concepts": [
+      "computer_science_revolutionary"
+    ]
+  },
+  "computer_science_revolutionary": {
+    "definition": "Conceito revolucionário do domínio computer_science",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "computer_science_future_application"
+    ],
+    "prerequisites": [
+      "computer_science_expert"
+    ],
+    "related_concepts": []
+  }
+}

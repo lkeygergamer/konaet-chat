@@ -1,0 +1,54 @@
+{
+  "technology_fundamental": {
+    "definition": "Conceito fundamental do domínio technology",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "technology_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "technology_advanced"
+    ]
+  },
+  "technology_advanced": {
+    "definition": "Conceito avançado do domínio technology",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "technology_complex_application"
+    ],
+    "prerequisites": [
+      "technology_fundamental"
+    ],
+    "related_concepts": [
+      "technology_expert"
+    ]
+  },
+  "technology_expert": {
+    "definition": "Conceito de nível expert do domínio technology",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "technology_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "technology_advanced"
+    ],
+    "related_concepts": [
+      "technology_revolutionary"
+    ]
+  },
+  "technology_revolutionary": {
+    "definition": "Conceito revolucionário do domínio technology",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "technology_future_application"
+    ],
+    "prerequisites": [
+      "technology_expert"
+    ],
+    "related_concepts": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "computer_science_relationship_1": {
+    "type": "causal",
+    "description": "Relacionamento causal no domínio computer_science",
+    "strength": 0.8,
+    "confidence": 0.9
+  },
+  "computer_science_relationship_2": {
+    "type": "correlational",
+    "description": "Relacionamento correlacional no domínio computer_science",
+    "strength": 0.7,
+    "confidence": 0.85
+  }
+}

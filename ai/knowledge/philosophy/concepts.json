@@ -1,0 +1,54 @@
+{
+  "philosophy_fundamental": {
+    "definition": "Conceito fundamental do domínio philosophy",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "philosophy_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "philosophy_advanced"
+    ]
+  },
+  "philosophy_advanced": {
+    "definition": "Conceito avançado do domínio philosophy",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "philosophy_complex_application"
+    ],
+    "prerequisites": [
+      "philosophy_fundamental"
+    ],
+    "related_concepts": [
+      "philosophy_expert"
+    ]
+  },
+  "philosophy_expert": {
+    "definition": "Conceito de nível expert do domínio philosophy",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "philosophy_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "philosophy_advanced"
+    ],
+    "related_concepts": [
+      "philosophy_revolutionary"
+    ]
+  },
+  "philosophy_revolutionary": {
+    "definition": "Conceito revolucionário do domínio philosophy",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "philosophy_future_application"
+    ],
+    "prerequisites": [
+      "philosophy_expert"
+    ],
+    "related_concepts": []
+  }
+}

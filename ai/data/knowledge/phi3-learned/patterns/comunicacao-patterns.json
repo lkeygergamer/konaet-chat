@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "exemplo",
+    "topic": "comunicacao",
+    "confidence": 0.9154740512697227,
+    "learnedAt": "2025-07-03T23:32:08.110Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.8858166070698368,
+    "learnedAt": "2025-07-03T23:32:09.113Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "comunicacao",
+    "confidence": 0.9472427015005745,
+    "learnedAt": "2025-07-03T23:32:10.125Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.8571904189381462,
+    "learnedAt": "2025-07-03T23:32:11.476Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.8786877192314069,
+    "learnedAt": "2025-07-03T23:32:12.480Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.942705102983463,
+    "learnedAt": "2025-07-03T23:32:13.494Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "comunicacao",
+    "confidence": 0.9292778638990271,
+    "learnedAt": "2025-07-03T23:32:14.728Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.8830679161905938,
+    "learnedAt": "2025-07-03T23:32:15.731Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.9407121762448706,
+    "learnedAt": "2025-07-03T23:32:16.747Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "comunicacao",
+    "confidence": 0.8583906657095399,
+    "learnedAt": "2025-07-03T23:32:17.749Z"
+  }
+]

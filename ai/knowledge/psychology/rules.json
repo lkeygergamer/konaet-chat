@@ -1,0 +1,28 @@
+{
+  "psychology_rule_1": {
+    "description": "Regra fundamental do domínio psychology",
+    "conditions": [
+      "psychology_condition_1"
+    ],
+    "consequences": [
+      "psychology_consequence_1"
+    ],
+    "exceptions": [
+      "psychology_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "psychology_rule_2": {
+    "description": "Regra avançada do domínio psychology",
+    "conditions": [
+      "psychology_condition_2"
+    ],
+    "consequences": [
+      "psychology_consequence_2"
+    ],
+    "exceptions": [
+      "psychology_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 48,
+  "timestamp": "2025-07-03T23:31:22.394Z",
+  "topic": "etica",
+  "question": "Qual é a relação entre ética e tecnologia?",
+  "phi3Response": {
+    "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+    "confidence": 0.8960536593488183,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "este",
+    "exemplo",
+    "clássico",
+    "ética",
+    "aplicada"
+  ],
+  "reasoningPattern": "exemplo"
+}

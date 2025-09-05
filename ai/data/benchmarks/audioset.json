@@ -1,0 +1,9 @@
+{
+  "audio": [
+    {
+      "path": "speech.wav",
+      "label": "speech",
+      "category": "human-sounds"
+    }
+  ]
+}

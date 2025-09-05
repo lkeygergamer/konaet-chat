@@ -1,0 +1,54 @@
+{
+  "music_fundamental": {
+    "definition": "Conceito fundamental do domínio music",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "music_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "music_advanced"
+    ]
+  },
+  "music_advanced": {
+    "definition": "Conceito avançado do domínio music",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "music_complex_application"
+    ],
+    "prerequisites": [
+      "music_fundamental"
+    ],
+    "related_concepts": [
+      "music_expert"
+    ]
+  },
+  "music_expert": {
+    "definition": "Conceito de nível expert do domínio music",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "music_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "music_advanced"
+    ],
+    "related_concepts": [
+      "music_revolutionary"
+    ]
+  },
+  "music_revolutionary": {
+    "definition": "Conceito revolucionário do domínio music",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "music_future_application"
+    ],
+    "prerequisites": [
+      "music_expert"
+    ],
+    "related_concepts": []
+  }
+}

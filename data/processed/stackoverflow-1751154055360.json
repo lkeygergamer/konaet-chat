@@ -1,0 +1,36 @@
+[
+  {
+    "id": "so-1",
+    "title": "Como implementar machine learning em JavaScript?",
+    "content": "Quero implementar um algoritmo de machine learning...",
+    "tags": [
+      "javascript",
+      "machine-learning"
+    ],
+    "score": 15,
+    "timestamp": "2025-06-28T23:40:55.332Z"
+  },
+  {
+    "id": "so-2",
+    "title": "Melhor prática para APIs REST",
+    "content": "Quais são as melhores práticas para design de APIs...",
+    "tags": [
+      "api",
+      "rest",
+      "web-development"
+    ],
+    "score": 25,
+    "timestamp": "2025-06-28T23:40:55.332Z"
+  },
+  {
+    "id": "so-3",
+    "title": "Otimização de algoritmos de busca",
+    "content": "Como otimizar algoritmos de busca em grandes datasets...",
+    "tags": [
+      "algorithm",
+      "optimization"
+    ],
+    "score": 30,
+    "timestamp": "2025-06-28T23:40:55.332Z"
+  }
+]

@@ -1,0 +1,981 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "SNI Universal API",
+    "description": "API única e local para inteligência artificial completa. Inclui tradução, voz, NLP, conhecimento universal, cálculo matemático e processamento de imagem - tudo rodando localmente sem dependência de APIs externas.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "SNI Universal Team",
+      "email": "suporte@konaet.com"
+    },
+    "license": {
+      "name": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3000",
+      "description": "Servidor Local"
+    },
+    {
+      "url": "https://api.sni-universal.com",
+      "description": "Servidor de Produção"
+    }
+  ],
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Health Check",
+        "description": "Verifica o status da API",
+        "tags": ["Sistema"],
+        "responses": {
+          "200": {
+            "description": "API funcionando",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "type": "string",
+                      "example": "ok"
+                    },
+                    "version": {
+                      "type": "string",
+                      "example": "1.0.0"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/translate": {
+      "post": {
+        "summary": "Tradução Local",
+        "description": "Traduz texto usando modelos locais sem dependência de APIs externas",
+        "tags": ["Tradução"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["text", "targetLang"],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "description": "Texto a ser traduzido",
+                    "example": "Hello world"
+                  },
+                  "sourceLang": {
+                    "type": "string",
+                    "description": "Idioma de origem (auto para detecção automática)",
+                    "example": "en",
+                    "default": "auto"
+                  },
+                  "targetLang": {
+                    "type": "string",
+                    "description": "Idioma de destino",
+                    "example": "pt"
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções de tradução",
+                    "properties": {
+                      "preserveFormatting": {
+                        "type": "boolean",
+                        "description": "Preservar formatação original",
+                        "default": true
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Tradução realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "originalText": {
+                      "type": "string",
+                      "example": "Hello world"
+                    },
+                    "translatedText": {
+                      "type": "string",
+                      "example": "Olá mundo"
+                    },
+                    "sourceLanguage": {
+                      "type": "string",
+                      "example": "en"
+                    },
+                    "targetLanguage": {
+                      "type": "string",
+                      "example": "pt"
+                    },
+                    "confidence": {
+                      "type": "number",
+                      "example": 0.95
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 150
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Parâmetros inválidos"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      }
+    },
+    "/api/speech-to-text": {
+      "post": {
+        "summary": "Reconhecimento de Voz Local",
+        "description": "Converte áudio para texto usando modelos locais",
+        "tags": ["Voz"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["audioBuffer"],
+                "properties": {
+                  "audioBuffer": {
+                    "type": "string",
+                    "description": "Áudio em formato base64",
+                    "example": "data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSuBzvLZiTYIG2m98OScTgwOUarm7blmGgU7k9n1unEiBC13yO/eizEIHWq+8+OWT..."
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "Idioma do áudio (auto para detecção automática)",
+                    "example": "pt",
+                    "default": "auto"
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções de reconhecimento",
+                    "properties": {
+                      "model": {
+                        "type": "string",
+                        "description": "Modelo a ser usado",
+                        "default": "default"
+                      },
+                      "sampleRate": {
+                        "type": "integer",
+                        "description": "Taxa de amostragem",
+                        "default": 16000
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Reconhecimento realizado com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "text": {
+                      "type": "string",
+                      "example": "Olá, como você está?"
+                    },
+                    "confidence": {
+                      "type": "number",
+                      "example": 0.92
+                    },
+                    "language": {
+                      "type": "string",
+                      "example": "pt"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "example": 2.5
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 1200
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/text-to-speech": {
+      "post": {
+        "summary": "Síntese de Voz Local",
+        "description": "Converte texto para áudio usando modelos locais",
+        "tags": ["Voz"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["text"],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "description": "Texto a ser convertido para áudio",
+                    "example": "Olá, como você está?"
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "Idioma do texto",
+                    "example": "pt",
+                    "default": "pt"
+                  },
+                  "voice": {
+                    "type": "string",
+                    "description": "Voz a ser usada",
+                    "example": "pt-BR-female"
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções de síntese",
+                    "properties": {
+                      "speed": {
+                        "type": "number",
+                        "description": "Velocidade da fala",
+                        "default": 1.0
+                      },
+                      "pitch": {
+                        "type": "number",
+                        "description": "Tom da voz",
+                        "default": 1.0
+                      },
+                      "volume": {
+                        "type": "number",
+                        "description": "Volume do áudio",
+                        "default": 1.0
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Síntese realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "text": {
+                      "type": "string",
+                      "example": "Olá, como você está?"
+                    },
+                    "audioBase64": {
+                      "type": "string",
+                      "description": "Áudio em formato base64"
+                    },
+                    "audioPath": {
+                      "type": "string",
+                      "description": "Caminho do arquivo de áudio salvo"
+                    },
+                    "duration": {
+                      "type": "number",
+                      "example": 2.5
+                    },
+                    "language": {
+                      "type": "string",
+                      "example": "pt"
+                    },
+                    "voice": {
+                      "type": "string",
+                      "example": "pt-BR-female"
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 800
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/nlp": {
+      "post": {
+        "summary": "Análise NLP Local",
+        "description": "Análise de linguagem natural usando modelos locais",
+        "tags": ["NLP"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["text"],
+                "properties": {
+                  "text": {
+                    "type": "string",
+                    "description": "Texto a ser analisado",
+                    "example": "Estou muito feliz hoje!"
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "Idioma do texto (auto para detecção automática)",
+                    "example": "pt",
+                    "default": "auto"
+                  },
+                  "analysis": {
+                    "type": "string",
+                    "description": "Tipo de análise a ser realizada",
+                    "enum": ["all", "sentiment", "entities", "topics", "tokens"],
+                    "default": "all"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Análise realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "text": {
+                      "type": "string",
+                      "example": "Estou muito feliz hoje!"
+                    },
+                    "language": {
+                      "type": "string",
+                      "example": "pt"
+                    },
+                    "wordCount": {
+                      "type": "integer",
+                      "example": 5
+                    },
+                    "characterCount": {
+                      "type": "integer",
+                      "example": 22
+                    },
+                    "sentiment": {
+                      "type": "object",
+                      "properties": {
+                        "score": {
+                          "type": "number",
+                          "example": 0.8
+                        },
+                        "comparative": {
+                          "type": "number",
+                          "example": 0.16
+                        },
+                        "tokens": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "words": {
+                          "type": "object"
+                        },
+                        "positive": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "negative": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "entities": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "text": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          },
+                          "confidence": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "topics": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "keywords": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "confidence": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    },
+                    "tokens": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 50
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/knowledge/search": {
+      "post": {
+        "summary": "Busca de Conhecimento Universal",
+        "description": "Busca em base de conhecimento local (Wikipedia, livros, papers, etc.)",
+        "tags": ["Conhecimento"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["query"],
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "description": "Consulta de busca",
+                    "example": "inteligência artificial"
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "description": "Número máximo de resultados",
+                    "default": 10
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": ["wikipedia", "gutenberg", "arxiv", "github", "stackoverflow"]
+                    },
+                    "description": "Fontes específicas para buscar"
+                  },
+                  "filters": {
+                    "type": "object",
+                    "description": "Filtros adicionais",
+                    "properties": {
+                      "language": {
+                        "type": "string",
+                        "description": "Idioma dos resultados"
+                      },
+                      "dateRange": {
+                        "type": "string",
+                        "description": "Intervalo de datas"
+                      },
+                      "category": {
+                        "type": "string",
+                        "description": "Categoria do conteúdo"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Busca realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "query": {
+                      "type": "string",
+                      "example": "inteligência artificial"
+                    },
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "content": {
+                            "type": "string"
+                          },
+                          "source": {
+                            "type": "string"
+                          },
+                          "score": {
+                            "type": "number"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "totalResults": {
+                      "type": "integer",
+                      "example": 15
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 250
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/calc": {
+      "post": {
+        "summary": "Cálculo Matemático Local",
+        "description": "Executa cálculos matemáticos usando mathjs",
+        "tags": ["Cálculo"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["expression"],
+                "properties": {
+                  "expression": {
+                    "type": "string",
+                    "description": "Expressão matemática",
+                    "example": "2 + 2 * 3"
+                  },
+                  "variables": {
+                    "type": "object",
+                    "description": "Variáveis para substituição",
+                    "example": {
+                      "x": 5,
+                      "y": 10
+                    }
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções de cálculo",
+                    "properties": {
+                      "precision": {
+                        "type": "integer",
+                        "description": "Precisão decimal",
+                        "default": 20
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Cálculo realizado com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "expression": {
+                      "type": "string",
+                      "example": "2 + 2 * 3"
+                    },
+                    "variables": {
+                      "type": "object"
+                    },
+                    "result": {
+                      "type": "string",
+                      "example": "8"
+                    },
+                    "resultType": {
+                      "type": "string",
+                      "example": "number"
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 5
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Expressão matemática inválida"
+          }
+        }
+      }
+    },
+    "/api/image/ocr": {
+      "post": {
+        "summary": "OCR Local",
+        "description": "Reconhecimento óptico de caracteres usando Tesseract",
+        "tags": ["Imagem"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["imageBase64"],
+                "properties": {
+                  "imageBase64": {
+                    "type": "string",
+                    "description": "Imagem em formato base64",
+                    "example": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..."
+                  },
+                  "language": {
+                    "type": "string",
+                    "description": "Idioma do texto na imagem",
+                    "example": "por",
+                    "default": "por"
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções do Tesseract",
+                    "properties": {
+                      "psm": {
+                        "type": "integer",
+                        "description": "Page segmentation mode",
+                        "default": 6
+                      },
+                      "oem": {
+                        "type": "integer",
+                        "description": "OCR Engine mode",
+                        "default": 3
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OCR realizado com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "text": {
+                      "type": "string",
+                      "example": "Texto extraído da imagem"
+                    },
+                    "confidence": {
+                      "type": "number",
+                      "example": 0.95
+                    },
+                    "language": {
+                      "type": "string",
+                      "example": "por"
+                    },
+                    "words": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "lines": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "paragraphs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "blocks": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 1500
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/image/classify": {
+      "post": {
+        "summary": "Classificação de Imagem Local",
+        "description": "Classifica imagens usando modelos locais (placeholder)",
+        "tags": ["Imagem"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["imageBase64"],
+                "properties": {
+                  "imageBase64": {
+                    "type": "string",
+                    "description": "Imagem em formato base64",
+                    "example": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAA..."
+                  },
+                  "model": {
+                    "type": "string",
+                    "description": "Modelo de classificação",
+                    "default": "default"
+                  },
+                  "options": {
+                    "type": "object",
+                    "description": "Opções de classificação",
+                    "properties": {
+                      "topK": {
+                        "type": "integer",
+                        "description": "Número de classificações top",
+                        "default": 5
+                      },
+                      "threshold": {
+                        "type": "number",
+                        "description": "Limiar de confiança",
+                        "default": 0.5
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Classificação realizada com sucesso",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "example": true
+                    },
+                    "model": {
+                      "type": "string",
+                      "example": "default"
+                    },
+                    "classifications": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "label": {
+                            "type": "string",
+                            "example": "cat"
+                          },
+                          "confidence": {
+                            "type": "number",
+                            "example": 0.95
+                          }
+                        }
+                      }
+                    },
+                    "topClassification": {
+                      "type": "object",
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "example": "cat"
+                        },
+                        "confidence": {
+                          "type": "number",
+                          "example": 0.95
+                        }
+                      }
+                    },
+                    "processingTime": {
+                      "type": "number",
+                      "example": 800
+                    },
+                    "api": {
+                      "type": "string",
+                      "example": "local"
+                    },
+                    "note": {
+                      "type": "string",
+                      "example": "Classificação simulada - implementar modelo real"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string",
+            "description": "Mensagem de erro"
+          },
+          "details": {
+            "type": "string",
+            "description": "Detalhes do erro"
+          },
+          "api": {
+            "type": "string",
+            "example": "local"
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Sistema",
+      "description": "Endpoints do sistema"
+    },
+    {
+      "name": "Tradução",
+      "description": "Tradução de texto usando modelos locais"
+    },
+    {
+      "name": "Voz",
+      "description": "Processamento de voz (STT/TTS) usando modelos locais"
+    },
+    {
+      "name": "NLP",
+      "description": "Processamento de linguagem natural usando modelos locais"
+    },
+    {
+      "name": "Conhecimento",
+      "description": "Busca em base de conhecimento universal local"
+    },
+    {
+      "name": "Cálculo",
+      "description": "Cálculos matemáticos usando mathjs"
+    },
+    {
+      "name": "Imagem",
+      "description": "Processamento de imagem (OCR, classificação) usando modelos locais"
+    }
+  ]
+} 

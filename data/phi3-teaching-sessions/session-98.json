@@ -1,0 +1,20 @@
+{
+  "id": 98,
+  "timestamp": "2025-07-03T23:32:15.731Z",
+  "topic": "comunicacao",
+  "question": "Como a ética pode ser fundamentada racionalmente?",
+  "phi3Response": {
+    "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+    "confidence": 0.8830679161905938,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "resposta",
+    "correta",
+    "sempre",
+    "óbvia,",
+    "podemos"
+  ],
+  "reasoningPattern": "geral"
+}

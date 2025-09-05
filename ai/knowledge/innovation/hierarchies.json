@@ -1,0 +1,12 @@
+{
+  "innovation_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio innovation",
+    "progression": "Como progredir através dos níveis"
+  }
+}

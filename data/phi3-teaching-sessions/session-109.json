@@ -1,0 +1,20 @@
+{
+  "id": 109,
+  "timestamp": "2025-07-03T23:32:27.131Z",
+  "topic": "tecnologia",
+  "question": "Qual é a natureza da realidade e da existência?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.8728107224602428,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

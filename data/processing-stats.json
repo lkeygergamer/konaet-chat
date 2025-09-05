@@ -1,0 +1,11 @@
+{
+  "totalProcessed": 441,
+  "totalBytes": 2110613,
+  "sources": {
+    "wikipedia": 0,
+    "gutenberg": 6,
+    "arxiv": 315,
+    "github": 120
+  },
+  "lastUpdate": "2025-06-28T23:40:55.331Z"
+}

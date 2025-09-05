@@ -1,0 +1,54 @@
+{
+  "medicine_fundamental": {
+    "definition": "Conceito fundamental do domínio medicine",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "medicine_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "medicine_advanced"
+    ]
+  },
+  "medicine_advanced": {
+    "definition": "Conceito avançado do domínio medicine",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "medicine_complex_application"
+    ],
+    "prerequisites": [
+      "medicine_fundamental"
+    ],
+    "related_concepts": [
+      "medicine_expert"
+    ]
+  },
+  "medicine_expert": {
+    "definition": "Conceito de nível expert do domínio medicine",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "medicine_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "medicine_advanced"
+    ],
+    "related_concepts": [
+      "medicine_revolutionary"
+    ]
+  },
+  "medicine_revolutionary": {
+    "definition": "Conceito revolucionário do domínio medicine",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "medicine_future_application"
+    ],
+    "prerequisites": [
+      "medicine_expert"
+    ],
+    "related_concepts": []
+  }
+}

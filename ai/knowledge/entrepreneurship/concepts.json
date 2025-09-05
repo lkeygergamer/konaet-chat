@@ -1,0 +1,54 @@
+{
+  "entrepreneurship_fundamental": {
+    "definition": "Conceito fundamental do domínio entrepreneurship",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "entrepreneurship_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "entrepreneurship_advanced"
+    ]
+  },
+  "entrepreneurship_advanced": {
+    "definition": "Conceito avançado do domínio entrepreneurship",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "entrepreneurship_complex_application"
+    ],
+    "prerequisites": [
+      "entrepreneurship_fundamental"
+    ],
+    "related_concepts": [
+      "entrepreneurship_expert"
+    ]
+  },
+  "entrepreneurship_expert": {
+    "definition": "Conceito de nível expert do domínio entrepreneurship",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "entrepreneurship_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "entrepreneurship_advanced"
+    ],
+    "related_concepts": [
+      "entrepreneurship_revolutionary"
+    ]
+  },
+  "entrepreneurship_revolutionary": {
+    "definition": "Conceito revolucionário do domínio entrepreneurship",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "entrepreneurship_future_application"
+    ],
+    "prerequisites": [
+      "entrepreneurship_expert"
+    ],
+    "related_concepts": []
+  }
+}

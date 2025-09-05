@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8946353333574468,
+    "learnedAt": "2025-07-03T23:31:04.983Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "filosofia",
+    "confidence": 0.9151522550214684,
+    "learnedAt": "2025-07-03T23:31:05.992Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "filosofia",
+    "confidence": 0.9121764734311387,
+    "learnedAt": "2025-07-03T23:31:07.009Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8786715572629024,
+    "learnedAt": "2025-07-03T23:31:08.030Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8742339709674427,
+    "learnedAt": "2025-07-03T23:31:09.046Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8977497060291871,
+    "learnedAt": "2025-07-03T23:31:10.063Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8841415185039012,
+    "learnedAt": "2025-07-03T23:31:11.066Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8823063846554412,
+    "learnedAt": "2025-07-03T23:31:12.082Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "filosofia",
+    "confidence": 0.8997930761444787,
+    "learnedAt": "2025-07-03T23:31:13.098Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "filosofia",
+    "confidence": 0.8774922131531814,
+    "learnedAt": "2025-07-03T23:31:14.134Z"
+  }
+]

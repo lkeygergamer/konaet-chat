@@ -1,0 +1,12 @@
+{
+  "psychology_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio psychology",
+    "progression": "Como progredir através dos níveis"
+  }
+}

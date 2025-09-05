@@ -1,0 +1,54 @@
+{
+  "religion_fundamental": {
+    "definition": "Conceito fundamental do domínio religion",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "religion_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "religion_advanced"
+    ]
+  },
+  "religion_advanced": {
+    "definition": "Conceito avançado do domínio religion",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "religion_complex_application"
+    ],
+    "prerequisites": [
+      "religion_fundamental"
+    ],
+    "related_concepts": [
+      "religion_expert"
+    ]
+  },
+  "religion_expert": {
+    "definition": "Conceito de nível expert do domínio religion",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "religion_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "religion_advanced"
+    ],
+    "related_concepts": [
+      "religion_revolutionary"
+    ]
+  },
+  "religion_revolutionary": {
+    "definition": "Conceito revolucionário do domínio religion",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "religion_future_application"
+    ],
+    "prerequisites": [
+      "religion_expert"
+    ],
+    "related_concepts": []
+  }
+}

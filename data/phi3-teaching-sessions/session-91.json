@@ -1,0 +1,20 @@
+{
+  "id": 91,
+  "timestamp": "2025-07-03T23:32:08.110Z",
+  "topic": "comunicacao",
+  "question": "Qual é o papel da estética na experiência humana?",
+  "phi3Response": {
+    "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+    "confidence": 0.9154740512697227,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "este",
+    "exemplo",
+    "clássico",
+    "ética",
+    "aplicada"
+  ],
+  "reasoningPattern": "exemplo"
+}

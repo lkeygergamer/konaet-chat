@@ -1,0 +1,54 @@
+{
+  "astronomy_fundamental": {
+    "definition": "Conceito fundamental do domínio astronomy",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "astronomy_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "astronomy_advanced"
+    ]
+  },
+  "astronomy_advanced": {
+    "definition": "Conceito avançado do domínio astronomy",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "astronomy_complex_application"
+    ],
+    "prerequisites": [
+      "astronomy_fundamental"
+    ],
+    "related_concepts": [
+      "astronomy_expert"
+    ]
+  },
+  "astronomy_expert": {
+    "definition": "Conceito de nível expert do domínio astronomy",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "astronomy_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "astronomy_advanced"
+    ],
+    "related_concepts": [
+      "astronomy_revolutionary"
+    ]
+  },
+  "astronomy_revolutionary": {
+    "definition": "Conceito revolucionário do domínio astronomy",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "astronomy_future_application"
+    ],
+    "prerequisites": [
+      "astronomy_expert"
+    ],
+    "related_concepts": []
+  }
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Mensageria</title>
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/components.css">
+</head>
+<body class="<%= bodyClass || 'offline-page' %>">
+    <div class="error-container">
+        <div class="error-content">
+            <h1>Offline</h1>
+            <h2>Sem conexão</h2>
+            <p>Você está offline. Verifique sua conexão com a internet.</p>
+            <button onclick="window.location.reload()" class="btn btn-primary">Tentar novamente</button>
+        </div>
+    </div>
+</body>
+</html> 

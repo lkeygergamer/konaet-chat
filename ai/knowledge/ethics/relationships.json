@@ -1,0 +1,14 @@
+{
+  "ethics_relationship_1": {
+    "type": "causal",
+    "description": "Relacionamento causal no domínio ethics",
+    "strength": 0.8,
+    "confidence": 0.9
+  },
+  "ethics_relationship_2": {
+    "type": "correlational",
+    "description": "Relacionamento correlacional no domínio ethics",
+    "strength": 0.7,
+    "confidence": 0.85
+  }
+}

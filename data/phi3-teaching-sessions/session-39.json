@@ -1,0 +1,20 @@
+{
+  "id": 39,
+  "timestamp": "2025-07-03T23:31:13.098Z",
+  "topic": "filosofia",
+  "question": "Qual é a natureza da realidade e da existência?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.8997930761444787,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

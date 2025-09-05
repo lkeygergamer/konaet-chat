@@ -1,0 +1,54 @@
+{
+  "physics_fundamental": {
+    "definition": "Conceito fundamental do domínio physics",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "physics_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "physics_advanced"
+    ]
+  },
+  "physics_advanced": {
+    "definition": "Conceito avançado do domínio physics",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "physics_complex_application"
+    ],
+    "prerequisites": [
+      "physics_fundamental"
+    ],
+    "related_concepts": [
+      "physics_expert"
+    ]
+  },
+  "physics_expert": {
+    "definition": "Conceito de nível expert do domínio physics",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "physics_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "physics_advanced"
+    ],
+    "related_concepts": [
+      "physics_revolutionary"
+    ]
+  },
+  "physics_revolutionary": {
+    "definition": "Conceito revolucionário do domínio physics",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "physics_future_application"
+    ],
+    "prerequisites": [
+      "physics_expert"
+    ],
+    "related_concepts": []
+  }
+}

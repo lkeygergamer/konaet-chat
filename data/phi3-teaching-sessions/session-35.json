@@ -1,0 +1,20 @@
+{
+  "id": 35,
+  "timestamp": "2025-07-03T23:31:09.046Z",
+  "topic": "filosofia",
+  "question": "Como a filosofia da ciência avalia teorias científicas?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.8742339709674427,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

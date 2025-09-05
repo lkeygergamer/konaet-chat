@@ -1,0 +1,24 @@
+{
+  "ethics_example_1": {
+    "description": "Exemplo básico do domínio ethics",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "ethics_example_1_variation_1"
+    ],
+    "applications": [
+      "ethics_application_1"
+    ]
+  },
+  "ethics_example_2": {
+    "description": "Exemplo avançado do domínio ethics",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "ethics_example_2_variation_1"
+    ],
+    "applications": [
+      "ethics_application_2"
+    ]
+  }
+}

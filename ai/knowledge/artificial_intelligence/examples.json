@@ -1,0 +1,24 @@
+{
+  "artificial_intelligence_example_1": {
+    "description": "Exemplo básico do domínio artificial_intelligence",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "artificial_intelligence_example_1_variation_1"
+    ],
+    "applications": [
+      "artificial_intelligence_application_1"
+    ]
+  },
+  "artificial_intelligence_example_2": {
+    "description": "Exemplo avançado do domínio artificial_intelligence",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "artificial_intelligence_example_2_variation_1"
+    ],
+    "applications": [
+      "artificial_intelligence_application_2"
+    ]
+  }
+}

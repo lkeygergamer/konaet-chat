@@ -1,0 +1,12 @@
+{
+  "computer_science_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio computer_science",
+    "progression": "Como progredir através dos níveis"
+  }
+}

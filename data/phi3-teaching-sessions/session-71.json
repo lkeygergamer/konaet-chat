@@ -1,0 +1,20 @@
+{
+  "id": 71,
+  "timestamp": "2025-07-03T23:31:47.057Z",
+  "topic": "resolucao_problemas",
+  "question": "Como podemos definir o que é conhecimento verdadeiro?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.8505444676207545,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 30,
+  "timestamp": "2025-07-03T23:31:03.591Z",
+  "topic": "programacao",
+  "question": "Qual é a diferença entre programação imperativa e funcional?",
+  "phi3Response": {
+    "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+    "confidence": 0.872565040641846,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "programacao"
+  },
+  "concepts": [
+    "abordagem",
+    "correta",
+    "aqui",
+    "considerar",
+    "complexidade"
+  ],
+  "reasoningPattern": "geral"
+}

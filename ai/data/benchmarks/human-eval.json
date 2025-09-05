@@ -1,0 +1,9 @@
+{
+  "problems": [
+    {
+      "problem": "Write a function that adds two numbers.",
+      "solution": "def add(a, b): return a + b",
+      "category": "basic-programming"
+    }
+  ]
+}

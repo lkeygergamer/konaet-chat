@@ -1,0 +1,20 @@
+{
+  "id": 47,
+  "timestamp": "2025-07-03T23:31:21.392Z",
+  "topic": "etica",
+  "question": "Qual é o papel da virtude na ética contemporânea?",
+  "phi3Response": {
+    "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+    "confidence": 0.9069779486141218,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "resposta",
+    "correta",
+    "sempre",
+    "óbvia,",
+    "podemos"
+  ],
+  "reasoningPattern": "geral"
+}

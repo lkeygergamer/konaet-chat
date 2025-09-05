@@ -1,0 +1,469 @@
+{
+  "esta": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como resolver equações quadráticas de forma eficiente?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.924853848930457
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9351525918884136
+      },
+      {
+        "question": "Como resolver sistemas de equações lineares?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9395838460921583
+      },
+      {
+        "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.8989514471024177
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9160379555343404
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:33.033Z"
+  },
+  "questão": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como resolver equações quadráticas de forma eficiente?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.924853848930457
+      },
+      {
+        "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.8989514471024177
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:33.034Z"
+  },
+  "filosófica": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como resolver equações quadráticas de forma eficiente?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.924853848930457
+      },
+      {
+        "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.8989514471024177
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:33.034Z"
+  },
+  "leva": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como resolver equações quadráticas de forma eficiente?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.924853848930457
+      },
+      {
+        "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.8989514471024177
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:33.034Z"
+  },
+  "refletir": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como resolver equações quadráticas de forma eficiente?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.924853848930457
+      },
+      {
+        "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+        "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+        "confidence": 0.8989514471024177
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:33.034Z"
+  },
+  "compreensão": {
+    "topic": "matematica",
+    "confidence": 0.9738068009055094,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+        "confidence": 0.8938068009055095
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  "deste": {
+    "topic": "matematica",
+    "confidence": 0.9738068009055094,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+        "confidence": 0.8938068009055095
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  "conceito": {
+    "topic": "matematica",
+    "confidence": 0.9738068009055094,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+        "confidence": 0.8938068009055095
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  "requer": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+        "confidence": 0.8938068009055095
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+        "confidence": 0.8916316721588435
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  "análise": {
+    "topic": "matematica",
+    "confidence": 0.9738068009055094,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+        "confidence": 0.8938068009055095
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:34.043Z"
+  },
+  "física,": {
+    "topic": "matematica",
+    "confidence": 0.9742837982472314,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+        "confidence": 0.8942837982472315
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  "este": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+        "confidence": 0.8942837982472315
+      },
+      {
+        "question": "Como calcular a área sob uma curva usando integração?",
+        "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+        "confidence": 0.8929713045829234
+      },
+      {
+        "question": "Como funciona o conceito de limite em matemática?",
+        "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+        "confidence": 0.8676168241231973
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  "fenômeno": {
+    "topic": "matematica",
+    "confidence": 0.9742837982472314,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+        "confidence": 0.8942837982472315
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  "pode": {
+    "topic": "matematica",
+    "confidence": 0.9742837982472314,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+        "confidence": 0.8942837982472315
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  "explicado": {
+    "topic": "matematica",
+    "confidence": 0.9742837982472314,
+    "examples": [
+      {
+        "question": "Qual é a importância do cálculo diferencial na física?",
+        "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+        "confidence": 0.8942837982472315
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:35.051Z"
+  },
+  "oportunidade": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9351525918884136
+      },
+      {
+        "question": "Como resolver sistemas de equações lineares?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9395838460921583
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9160379555343404
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:36.062Z"
+  },
+  "explorar": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9351525918884136
+      },
+      {
+        "question": "Como resolver sistemas de equações lineares?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9395838460921583
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9160379555343404
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:36.062Z"
+  },
+  "diferentes": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9351525918884136
+      },
+      {
+        "question": "Como resolver sistemas de equações lineares?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9395838460921583
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9160379555343404
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:36.062Z"
+  },
+  "escolas": {
+    "topic": "matematica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9351525918884136
+      },
+      {
+        "question": "Como resolver sistemas de equações lineares?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9395838460921583
+      },
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+        "confidence": 0.9160379555343404
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:36.062Z"
+  },
+  "raciocínio": {
+    "topic": "matematica",
+    "confidence": 0.9716316721588436,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+        "confidence": 0.8916316721588435
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:37.080Z"
+  },
+  "filosófico": {
+    "topic": "matematica",
+    "confidence": 0.9716316721588436,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+        "confidence": 0.8916316721588435
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:37.080Z"
+  },
+  "consideremos": {
+    "topic": "matematica",
+    "confidence": 0.9716316721588436,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+        "confidence": 0.8916316721588435
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:37.080Z"
+  },
+  "múltiplas": {
+    "topic": "matematica",
+    "confidence": 0.9716316721588436,
+    "examples": [
+      {
+        "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+        "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+        "confidence": 0.8916316721588435
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:37.080Z"
+  },
+  "exemplo": {
+    "topic": "matematica",
+    "confidence": 0.9729713045829234,
+    "examples": [
+      {
+        "question": "Como calcular a área sob uma curva usando integração?",
+        "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+        "confidence": 0.8929713045829234
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:41.167Z"
+  },
+  "clássico": {
+    "topic": "matematica",
+    "confidence": 0.9729713045829234,
+    "examples": [
+      {
+        "question": "Como calcular a área sob uma curva usando integração?",
+        "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+        "confidence": 0.8929713045829234
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:41.167Z"
+  },
+  "demonstra": {
+    "topic": "matematica",
+    "confidence": 0.9729713045829234,
+    "examples": [
+      {
+        "question": "Como calcular a área sob uma curva usando integração?",
+        "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+        "confidence": 0.8929713045829234
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:41.167Z"
+  },
+  "matemática": {
+    "topic": "matematica",
+    "confidence": 0.9729713045829234,
+    "examples": [
+      {
+        "question": "Como calcular a área sob uma curva usando integração?",
+        "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+        "confidence": 0.8929713045829234
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:41.167Z"
+  },
+  "resolver": {
+    "topic": "matematica",
+    "confidence": 0.9476168241231973,
+    "examples": [
+      {
+        "question": "Como funciona o conceito de limite em matemática?",
+        "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+        "confidence": 0.8676168241231973
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:42.185Z"
+  },
+  "problema": {
+    "topic": "matematica",
+    "confidence": 0.9476168241231973,
+    "examples": [
+      {
+        "question": "Como funciona o conceito de limite em matemática?",
+        "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+        "confidence": 0.8676168241231973
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:42.185Z"
+  },
+  "matemático,": {
+    "topic": "matematica",
+    "confidence": 0.9476168241231973,
+    "examples": [
+      {
+        "question": "Como funciona o conceito de limite em matemática?",
+        "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+        "confidence": 0.8676168241231973
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:42.185Z"
+  },
+  "precisamos": {
+    "topic": "matematica",
+    "confidence": 0.9476168241231973,
+    "examples": [
+      {
+        "question": "Como funciona o conceito de limite em matemática?",
+        "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+        "confidence": 0.8676168241231973
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:42.185Z"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": 43,
+  "timestamp": "2025-07-03T23:31:17.337Z",
+  "topic": "etica",
+  "question": "O que é justiça e como ela pode ser alcançada?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.9494767471515291,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

@@ -1,0 +1,28 @@
+{
+  "logic_rule_1": {
+    "description": "Regra fundamental do domínio logic",
+    "conditions": [
+      "logic_condition_1"
+    ],
+    "consequences": [
+      "logic_consequence_1"
+    ],
+    "exceptions": [
+      "logic_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "logic_rule_2": {
+    "description": "Regra avançada do domínio logic",
+    "conditions": [
+      "logic_condition_2"
+    ],
+    "consequences": [
+      "logic_consequence_2"
+    ],
+    "exceptions": [
+      "logic_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

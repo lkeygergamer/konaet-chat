@@ -1,0 +1,8 @@
+{
+  "philosophy_analogy_1": {
+    "source": "Conceito fonte",
+    "target": "Conceito alvo",
+    "mapping": "Mapeamento entre conceitos",
+    "strength": 0.8
+  }
+}

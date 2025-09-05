@@ -1,0 +1,9 @@
+{
+  "technology_application_1": {
+    "name": "Aplicação básica do domínio technology",
+    "description": "Descrição da aplicação",
+    "requirements": "Requisitos para a aplicação",
+    "benefits": "Benefícios da aplicação",
+    "challenges": "Desafios da aplicação"
+  }
+}

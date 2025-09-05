@@ -1,0 +1,20 @@
+{
+  "id": 9,
+  "timestamp": "2025-07-03T23:30:41.167Z",
+  "topic": "matematica",
+  "question": "Como calcular a área sob uma curva usando integração?",
+  "phi3Response": {
+    "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+    "confidence": 0.8929713045829234,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "matematica"
+  },
+  "concepts": [
+    "este",
+    "exemplo",
+    "clássico",
+    "demonstra",
+    "matemática"
+  ],
+  "reasoningPattern": "definição"
+}

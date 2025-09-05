@@ -1,0 +1,155 @@
+version: '3.8'
+
+services:
+  # Aplicação Konaet Chat
+  konaet-chat:
+    build: .
+    container_name: konaet-chat-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - MONGODB_URI=mongodb://mongodb:27017/mensageria
+      - JWT_SECRET=${JWT_SECRET:-sua_chave_secreta_muito_segura_aqui}
+      - JWT_EXPIRES_IN=7d
+      - SESSION_SECRET=${SESSION_SECRET:-outra_chave_secreta_para_sessao}
+      - MAX_FILE_SIZE=10485760
+      - UPLOAD_PATH=./public/uploads
+      - BCRYPT_ROUNDS=12
+      - RATE_LIMIT_WINDOW=15
+      - RATE_LIMIT_MAX=100
+    volumes:
+      - konaet_uploads:/app/public/uploads
+      - konaet_logs:/app/logs
+      - konaet_backups:/app/backups
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - konaet-network
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/health', (res) => { process.exit(res.statusCode === 200 ? 0 : 1) })"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # MongoDB
+  mongodb:
+    image: mongo:7.0
+    container_name: konaet-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_DATABASE=mensageria
+    volumes:
+      - mongodb_data:/data/db
+      - ./config/mongodb/init-db.js:/docker-entrypoint-initdb.d/init-db.js:ro
+      - mongodb_logs:/var/log/mongodb
+    networks:
+      - konaet-network
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.runCommand('ping')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  # Mongo Express (Interface gráfica)
+  mongo-express:
+    image: mongo-express:latest
+    container_name: konaet-mongo-express
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      - ME_CONFIG_MONGODB_SERVER=mongodb
+      - ME_CONFIG_MONGODB_PORT=27017
+      - ME_CONFIG_MONGODB_ADMINUSERNAME=admin
+      - ME_CONFIG_MONGODB_ADMINPASSWORD=admin123
+      - ME_CONFIG_BASICAUTH_USERNAME=admin
+      - ME_CONFIG_BASICAUTH_PASSWORD=admin123
+      - ME_CONFIG_MONGODB_AUTH_DATABASE=admin
+      - ME_CONFIG_MONGODB_ENABLE_ADMIN=true
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    networks:
+      - konaet-network
+
+  # Redis (para cache e sessões)
+  redis:
+    image: redis:7-alpine
+    container_name: konaet-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - konaet-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Nginx (Proxy reverso)
+  nginx:
+    image: nginx:alpine
+    container_name: konaet-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./docker/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./docker/nginx/ssl:/etc/nginx/ssl:ro
+      - konaet_uploads:/var/www/uploads:ro
+    depends_on:
+      - konaet-chat
+    networks:
+      - konaet-network
+
+  # Backup automático
+  backup:
+    image: mongo:7.0
+    container_name: konaet-backup
+    restart: "no"
+    volumes:
+      - mongodb_data:/data/db:ro
+      - konaet_backups:/backups
+    networks:
+      - konaet-network
+    command: >
+      sh -c "
+        mongodump --host mongodb --port 27017 --db mensageria --out /backups/$(date +%Y%m%d_%H%M%S) &&
+        echo 'Backup completed: $(date)' >> /backups/backup.log
+      "
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+volumes:
+  mongodb_data:
+    driver: local
+  mongodb_logs:
+    driver: local
+  konaet_uploads:
+    driver: local
+  konaet_logs:
+    driver: local
+  konaet_backups:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  konaet-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16 

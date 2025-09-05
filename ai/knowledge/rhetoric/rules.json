@@ -1,0 +1,28 @@
+{
+  "rhetoric_rule_1": {
+    "description": "Regra fundamental do domínio rhetoric",
+    "conditions": [
+      "rhetoric_condition_1"
+    ],
+    "consequences": [
+      "rhetoric_consequence_1"
+    ],
+    "exceptions": [
+      "rhetoric_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "rhetoric_rule_2": {
+    "description": "Regra avançada do domínio rhetoric",
+    "conditions": [
+      "rhetoric_condition_2"
+    ],
+    "consequences": [
+      "rhetoric_consequence_2"
+    ],
+    "exceptions": [
+      "rhetoric_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

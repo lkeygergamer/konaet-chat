@@ -1,0 +1,24 @@
+{
+  "film_example_1": {
+    "description": "Exemplo básico do domínio film",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "film_example_1_variation_1"
+    ],
+    "applications": [
+      "film_application_1"
+    ]
+  },
+  "film_example_2": {
+    "description": "Exemplo avançado do domínio film",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "film_example_2_variation_1"
+    ],
+    "applications": [
+      "film_application_2"
+    ]
+  }
+}

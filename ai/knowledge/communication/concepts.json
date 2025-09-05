@@ -1,0 +1,54 @@
+{
+  "communication_fundamental": {
+    "definition": "Conceito fundamental do domínio communication",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "communication_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "communication_advanced"
+    ]
+  },
+  "communication_advanced": {
+    "definition": "Conceito avançado do domínio communication",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "communication_complex_application"
+    ],
+    "prerequisites": [
+      "communication_fundamental"
+    ],
+    "related_concepts": [
+      "communication_expert"
+    ]
+  },
+  "communication_expert": {
+    "definition": "Conceito de nível expert do domínio communication",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "communication_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "communication_advanced"
+    ],
+    "related_concepts": [
+      "communication_revolutionary"
+    ]
+  },
+  "communication_revolutionary": {
+    "definition": "Conceito revolucionário do domínio communication",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "communication_future_application"
+    ],
+    "prerequisites": [
+      "communication_expert"
+    ],
+    "related_concepts": []
+  }
+}

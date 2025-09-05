@@ -1,0 +1,54 @@
+{
+  "creativity_fundamental": {
+    "definition": "Conceito fundamental do domínio creativity",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "creativity_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "creativity_advanced"
+    ]
+  },
+  "creativity_advanced": {
+    "definition": "Conceito avançado do domínio creativity",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "creativity_complex_application"
+    ],
+    "prerequisites": [
+      "creativity_fundamental"
+    ],
+    "related_concepts": [
+      "creativity_expert"
+    ]
+  },
+  "creativity_expert": {
+    "definition": "Conceito de nível expert do domínio creativity",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "creativity_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "creativity_advanced"
+    ],
+    "related_concepts": [
+      "creativity_revolutionary"
+    ]
+  },
+  "creativity_revolutionary": {
+    "definition": "Conceito revolucionário do domínio creativity",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "creativity_future_application"
+    ],
+    "prerequisites": [
+      "creativity_expert"
+    ],
+    "related_concepts": []
+  }
+}

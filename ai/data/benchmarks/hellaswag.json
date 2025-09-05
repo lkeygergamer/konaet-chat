@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    {
+      "context": "A person is cooking in the kitchen.",
+      "endings": [
+        "They chop vegetables.",
+        "They fly to the moon.",
+        "They swim in the ocean.",
+        "They climb a mountain."
+      ],
+      "correct": 0
+    }
+  ]
+}

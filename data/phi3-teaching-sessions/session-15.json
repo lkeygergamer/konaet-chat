@@ -1,0 +1,20 @@
+{
+  "id": 15,
+  "timestamp": "2025-07-03T23:30:47.273Z",
+  "topic": "fisica",
+  "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.9425756993601646,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

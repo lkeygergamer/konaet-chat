@@ -1,0 +1,12 @@
+{
+  "critical_thinking_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio critical_thinking",
+    "progression": "Como progredir através dos níveis"
+  }
+}

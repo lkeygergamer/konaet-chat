@@ -1,0 +1,18 @@
+{
+  "languages_pattern_1": {
+    "description": "Padrão fundamental do domínio languages",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "languages_pattern_1_application"
+    ]
+  },
+  "languages_pattern_2": {
+    "description": "Padrão avançado do domínio languages",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "languages_pattern_2_application"
+    ]
+  }
+}

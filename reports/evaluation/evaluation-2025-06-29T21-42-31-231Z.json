@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-06-29T21:42:31.229Z",
+  "model": "konaet-phi3-enhanced",
+  "metrics": {
+    "language": {
+      "perplexity": 15.7,
+      "bleu": 0.72,
+      "rouge": {
+        "rouge1": 0.68,
+        "rouge2": 0.45,
+        "rougeL": 0.62
+      },
+      "accuracy": 0.85
+    }
+  },
+  "benchmarks": {
+    "mathematics": {
+      "score": 0.8,
+      "correct": 4,
+      "total": 5
+    },
+    "programming": {
+      "score": 0.75,
+      "correct": 4,
+      "total": 5
+    },
+    "reasoning": {
+      "score": 0.7,
+      "correct": 4,
+      "total": 5
+    },
+    "portuguese": {
+      "score": 0.85,
+      "correct": 4,
+      "total": 5
+    }
+  },
+  "performance": {
+    "inferenceSpeed": {
+      "tokensPerSecond": 45.2,
+      "latency": 22.1,
+      "throughput": 2.1
+    },
+    "memoryUsage": {
+      "modelSize": "2.3 GB",
+      "ramUsage": "4.1 GB",
+      "gpuMemory": "3.2 GB"
+    },
+    "modelSize": {
+      "parameters": "3,800,000,000",
+      "sizeMB": "14,400.00",
+      "sizeGB": "14.06"
+    }
+  }
+}

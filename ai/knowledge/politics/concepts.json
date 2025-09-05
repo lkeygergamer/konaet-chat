@@ -1,0 +1,54 @@
+{
+  "politics_fundamental": {
+    "definition": "Conceito fundamental do domínio politics",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "politics_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "politics_advanced"
+    ]
+  },
+  "politics_advanced": {
+    "definition": "Conceito avançado do domínio politics",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "politics_complex_application"
+    ],
+    "prerequisites": [
+      "politics_fundamental"
+    ],
+    "related_concepts": [
+      "politics_expert"
+    ]
+  },
+  "politics_expert": {
+    "definition": "Conceito de nível expert do domínio politics",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "politics_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "politics_advanced"
+    ],
+    "related_concepts": [
+      "politics_revolutionary"
+    ]
+  },
+  "politics_revolutionary": {
+    "definition": "Conceito revolucionário do domínio politics",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "politics_future_application"
+    ],
+    "prerequisites": [
+      "politics_expert"
+    ],
+    "related_concepts": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "algebra": "Ramo da matemática que usa símbolos e letras para representar números e quantidades",
+  "calculus": "Estudo de mudanças contínuas e taxas de variação",
+  "geometry": "Estudo de formas, tamanhos, posições e dimensões",
+  "statistics": "Coleta, análise, interpretação e apresentação de dados",
+  "probability": "Medida de incerteza e chance de eventos ocorrerem",
+  "trigonometry": "Estudo das relações entre ângulos e lados de triângulos",
+  "number_theory": "Estudo das propriedades dos números inteiros",
+  "topology": "Estudo das propriedades que permanecem invariantes sob deformações contínuas",
+  "linear_algebra": "Estudo de vetores, espaços vetoriais e transformações lineares",
+  "differential_equations": "Equações que envolvem derivadas de funções"
+}

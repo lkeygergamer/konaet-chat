@@ -1,0 +1,20 @@
+{
+  "id": 105,
+  "timestamp": "2025-07-03T23:32:23.055Z",
+  "topic": "tecnologia",
+  "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.8607691335735259,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

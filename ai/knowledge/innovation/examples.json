@@ -1,0 +1,24 @@
+{
+  "innovation_example_1": {
+    "description": "Exemplo básico do domínio innovation",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "innovation_example_1_variation_1"
+    ],
+    "applications": [
+      "innovation_application_1"
+    ]
+  },
+  "innovation_example_2": {
+    "description": "Exemplo avançado do domínio innovation",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "innovation_example_2_variation_1"
+    ],
+    "applications": [
+      "innovation_application_2"
+    ]
+  }
+}

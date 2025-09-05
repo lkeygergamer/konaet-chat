@@ -1,0 +1,20 @@
+{
+  "id": 3,
+  "timestamp": "2025-07-03T23:30:35.051Z",
+  "topic": "matematica",
+  "question": "Qual é a importância do cálculo diferencial na física?",
+  "phi3Response": {
+    "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+    "confidence": 0.8942837982472315,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "fisica"
+  },
+  "concepts": [
+    "física,",
+    "este",
+    "fenômeno",
+    "pode",
+    "explicado"
+  ],
+  "reasoningPattern": "geral"
+}

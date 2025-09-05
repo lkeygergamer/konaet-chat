@@ -1,0 +1,28 @@
+{
+  "business_rule_1": {
+    "description": "Regra fundamental do domínio business",
+    "conditions": [
+      "business_condition_1"
+    ],
+    "consequences": [
+      "business_consequence_1"
+    ],
+    "exceptions": [
+      "business_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "business_rule_2": {
+    "description": "Regra avançada do domínio business",
+    "conditions": [
+      "business_condition_2"
+    ],
+    "consequences": [
+      "business_consequence_2"
+    ],
+    "exceptions": [
+      "business_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

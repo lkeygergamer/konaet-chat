@@ -1,0 +1,5 @@
+{
+  "identity": "A = A",
+  "non_contradiction": "Não é possível que A e não-A sejam verdadeiros simultaneamente",
+  "excluded_middle": "A ou não-A deve ser verdadeiro"
+}

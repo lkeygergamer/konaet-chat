@@ -1,0 +1,18 @@
+{
+  "reasoning_pattern_1": {
+    "description": "Padrão fundamental do domínio reasoning",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "reasoning_pattern_1_application"
+    ]
+  },
+  "reasoning_pattern_2": {
+    "description": "Padrão avançado do domínio reasoning",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "reasoning_pattern_2_application"
+    ]
+  }
+}

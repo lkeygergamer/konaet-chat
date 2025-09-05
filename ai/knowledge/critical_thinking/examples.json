@@ -1,0 +1,24 @@
+{
+  "critical_thinking_example_1": {
+    "description": "Exemplo básico do domínio critical_thinking",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "critical_thinking_example_1_variation_1"
+    ],
+    "applications": [
+      "critical_thinking_application_1"
+    ]
+  },
+  "critical_thinking_example_2": {
+    "description": "Exemplo avançado do domínio critical_thinking",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "critical_thinking_example_2_variation_1"
+    ],
+    "applications": [
+      "critical_thinking_application_2"
+    ]
+  }
+}

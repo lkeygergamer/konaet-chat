@@ -1,0 +1,24 @@
+{
+  "art_example_1": {
+    "description": "Exemplo básico do domínio art",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "art_example_1_variation_1"
+    ],
+    "applications": [
+      "art_application_1"
+    ]
+  },
+  "art_example_2": {
+    "description": "Exemplo avançado do domínio art",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "art_example_2_variation_1"
+    ],
+    "applications": [
+      "art_application_2"
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "sociology_fundamental": {
+    "definition": "Conceito fundamental do domínio sociology",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "sociology_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "sociology_advanced"
+    ]
+  },
+  "sociology_advanced": {
+    "definition": "Conceito avançado do domínio sociology",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "sociology_complex_application"
+    ],
+    "prerequisites": [
+      "sociology_fundamental"
+    ],
+    "related_concepts": [
+      "sociology_expert"
+    ]
+  },
+  "sociology_expert": {
+    "definition": "Conceito de nível expert do domínio sociology",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "sociology_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "sociology_advanced"
+    ],
+    "related_concepts": [
+      "sociology_revolutionary"
+    ]
+  },
+  "sociology_revolutionary": {
+    "definition": "Conceito revolucionário do domínio sociology",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "sociology_future_application"
+    ],
+    "prerequisites": [
+      "sociology_expert"
+    ],
+    "related_concepts": []
+  }
+}

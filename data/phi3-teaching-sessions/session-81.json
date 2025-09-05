@@ -1,0 +1,20 @@
+{
+  "id": 81,
+  "timestamp": "2025-07-03T23:31:57.686Z",
+  "topic": "analise_critica",
+  "question": "Qual é o papel da estética na experiência humana?",
+  "phi3Response": {
+    "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+    "confidence": 0.9093643989256889,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "resposta",
+    "correta",
+    "sempre",
+    "óbvia,",
+    "podemos"
+  ],
+  "reasoningPattern": "geral"
+}

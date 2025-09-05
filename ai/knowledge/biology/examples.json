@@ -1,0 +1,24 @@
+{
+  "biology_example_1": {
+    "description": "Exemplo básico do domínio biology",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "biology_example_1_variation_1"
+    ],
+    "applications": [
+      "biology_application_1"
+    ]
+  },
+  "biology_example_2": {
+    "description": "Exemplo avançado do domínio biology",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "biology_example_2_variation_1"
+    ],
+    "applications": [
+      "biology_application_2"
+    ]
+  }
+}

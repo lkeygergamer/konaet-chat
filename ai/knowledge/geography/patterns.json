@@ -1,0 +1,18 @@
+{
+  "geography_pattern_1": {
+    "description": "Padrão fundamental do domínio geography",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "geography_pattern_1_application"
+    ]
+  },
+  "geography_pattern_2": {
+    "description": "Padrão avançado do domínio geography",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "geography_pattern_2_application"
+    ]
+  }
+}

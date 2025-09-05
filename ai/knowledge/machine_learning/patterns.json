@@ -1,0 +1,18 @@
+{
+  "machine_learning_pattern_1": {
+    "description": "Padrão fundamental do domínio machine_learning",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "machine_learning_pattern_1_application"
+    ]
+  },
+  "machine_learning_pattern_2": {
+    "description": "Padrão avançado do domínio machine_learning",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "machine_learning_pattern_2_application"
+    ]
+  }
+}

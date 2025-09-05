@@ -1,0 +1,28 @@
+{
+  "religion_rule_1": {
+    "description": "Regra fundamental do domínio religion",
+    "conditions": [
+      "religion_condition_1"
+    ],
+    "consequences": [
+      "religion_consequence_1"
+    ],
+    "exceptions": [
+      "religion_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "religion_rule_2": {
+    "description": "Regra avançada do domínio religion",
+    "conditions": [
+      "religion_condition_2"
+    ],
+    "consequences": [
+      "religion_consequence_2"
+    ],
+    "exceptions": [
+      "religion_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

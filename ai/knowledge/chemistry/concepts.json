@@ -1,0 +1,54 @@
+{
+  "chemistry_fundamental": {
+    "definition": "Conceito fundamental do domínio chemistry",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "chemistry_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "chemistry_advanced"
+    ]
+  },
+  "chemistry_advanced": {
+    "definition": "Conceito avançado do domínio chemistry",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "chemistry_complex_application"
+    ],
+    "prerequisites": [
+      "chemistry_fundamental"
+    ],
+    "related_concepts": [
+      "chemistry_expert"
+    ]
+  },
+  "chemistry_expert": {
+    "definition": "Conceito de nível expert do domínio chemistry",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "chemistry_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "chemistry_advanced"
+    ],
+    "related_concepts": [
+      "chemistry_revolutionary"
+    ]
+  },
+  "chemistry_revolutionary": {
+    "definition": "Conceito revolucionário do domínio chemistry",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "chemistry_future_application"
+    ],
+    "prerequisites": [
+      "chemistry_expert"
+    ],
+    "related_concepts": []
+  }
+}

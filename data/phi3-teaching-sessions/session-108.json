@@ -1,0 +1,20 @@
+{
+  "id": 108,
+  "timestamp": "2025-07-03T23:32:26.106Z",
+  "topic": "tecnologia",
+  "question": "Qual é o papel da estética na experiência humana?",
+  "phi3Response": {
+    "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+    "confidence": 0.8566019024191348,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "análise",
+    "ética",
+    "deste",
+    "dilema",
+    "requer"
+  ],
+  "reasoningPattern": "definição"
+}

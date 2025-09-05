@@ -1,0 +1,54 @@
+{
+  "critical_thinking_fundamental": {
+    "definition": "Conceito fundamental do domínio critical_thinking",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "critical_thinking_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "critical_thinking_advanced"
+    ]
+  },
+  "critical_thinking_advanced": {
+    "definition": "Conceito avançado do domínio critical_thinking",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "critical_thinking_complex_application"
+    ],
+    "prerequisites": [
+      "critical_thinking_fundamental"
+    ],
+    "related_concepts": [
+      "critical_thinking_expert"
+    ]
+  },
+  "critical_thinking_expert": {
+    "definition": "Conceito de nível expert do domínio critical_thinking",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "critical_thinking_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "critical_thinking_advanced"
+    ],
+    "related_concepts": [
+      "critical_thinking_revolutionary"
+    ]
+  },
+  "critical_thinking_revolutionary": {
+    "definition": "Conceito revolucionário do domínio critical_thinking",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "critical_thinking_future_application"
+    ],
+    "prerequisites": [
+      "critical_thinking_expert"
+    ],
+    "related_concepts": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entrepreneurship_rule_1": {
+    "description": "Regra fundamental do domínio entrepreneurship",
+    "conditions": [
+      "entrepreneurship_condition_1"
+    ],
+    "consequences": [
+      "entrepreneurship_consequence_1"
+    ],
+    "exceptions": [
+      "entrepreneurship_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "entrepreneurship_rule_2": {
+    "description": "Regra avançada do domínio entrepreneurship",
+    "conditions": [
+      "entrepreneurship_condition_2"
+    ],
+    "consequences": [
+      "entrepreneurship_consequence_2"
+    ],
+    "exceptions": [
+      "entrepreneurship_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

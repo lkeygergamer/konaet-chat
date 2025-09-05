@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "comparação",
+    "topic": "etica",
+    "confidence": 0.9122130448232878,
+    "learnedAt": "2025-07-03T23:31:15.138Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "etica",
+    "confidence": 0.9322287694710298,
+    "learnedAt": "2025-07-03T23:31:16.187Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "etica",
+    "confidence": 0.9494767471515291,
+    "learnedAt": "2025-07-03T23:31:17.337Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "etica",
+    "confidence": 0.8657683650433905,
+    "learnedAt": "2025-07-03T23:31:18.357Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "etica",
+    "confidence": 0.8517246153986489,
+    "learnedAt": "2025-07-03T23:31:19.374Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "etica",
+    "confidence": 0.8721012802020138,
+    "learnedAt": "2025-07-03T23:31:20.377Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "etica",
+    "confidence": 0.9069779486141218,
+    "learnedAt": "2025-07-03T23:31:21.391Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "etica",
+    "confidence": 0.8960536593488183,
+    "learnedAt": "2025-07-03T23:31:22.394Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "etica",
+    "confidence": 0.8555581904117736,
+    "learnedAt": "2025-07-03T23:31:23.662Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "etica",
+    "confidence": 0.8921898974601941,
+    "learnedAt": "2025-07-03T23:31:25.012Z"
+  }
+]

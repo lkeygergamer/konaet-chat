@@ -1,0 +1,28 @@
+{
+  "communication_rule_1": {
+    "description": "Regra fundamental do domínio communication",
+    "conditions": [
+      "communication_condition_1"
+    ],
+    "consequences": [
+      "communication_consequence_1"
+    ],
+    "exceptions": [
+      "communication_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "communication_rule_2": {
+    "description": "Regra avançada do domínio communication",
+    "conditions": [
+      "communication_condition_2"
+    ],
+    "consequences": [
+      "communication_consequence_2"
+    ],
+    "exceptions": [
+      "communication_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

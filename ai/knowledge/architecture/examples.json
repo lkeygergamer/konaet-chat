@@ -1,0 +1,24 @@
+{
+  "architecture_example_1": {
+    "description": "Exemplo básico do domínio architecture",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "architecture_example_1_variation_1"
+    ],
+    "applications": [
+      "architecture_application_1"
+    ]
+  },
+  "architecture_example_2": {
+    "description": "Exemplo avançado do domínio architecture",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "architecture_example_2_variation_1"
+    ],
+    "applications": [
+      "architecture_application_2"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ethics_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio ethics",
+    "progression": "Como progredir através dos níveis"
+  }
+}

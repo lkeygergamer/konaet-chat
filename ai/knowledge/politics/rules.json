@@ -1,0 +1,28 @@
+{
+  "politics_rule_1": {
+    "description": "Regra fundamental do domínio politics",
+    "conditions": [
+      "politics_condition_1"
+    ],
+    "consequences": [
+      "politics_consequence_1"
+    ],
+    "exceptions": [
+      "politics_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "politics_rule_2": {
+    "description": "Regra avançada do domínio politics",
+    "conditions": [
+      "politics_condition_2"
+    ],
+    "consequences": [
+      "politics_consequence_2"
+    ],
+    "exceptions": [
+      "politics_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

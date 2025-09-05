@@ -1,0 +1,24 @@
+{
+  "creativity_example_1": {
+    "description": "Exemplo básico do domínio creativity",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "creativity_example_1_variation_1"
+    ],
+    "applications": [
+      "creativity_application_1"
+    ]
+  },
+  "creativity_example_2": {
+    "description": "Exemplo avançado do domínio creativity",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "creativity_example_2_variation_1"
+    ],
+    "applications": [
+      "creativity_application_2"
+    ]
+  }
+}

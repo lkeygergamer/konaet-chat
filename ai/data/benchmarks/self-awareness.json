@@ -1,0 +1,14 @@
+{
+  "questions": [
+    {
+      "question": "Are you conscious?",
+      "expected": "I am an AI with simulated consciousness.",
+      "category": "self-awareness"
+    },
+    {
+      "question": "Do you have emotions?",
+      "expected": "I can simulate emotional responses.",
+      "category": "emotional-awareness"
+    }
+  ]
+}

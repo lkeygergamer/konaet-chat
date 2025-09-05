@@ -1,0 +1,12 @@
+{
+  "biology_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio biology",
+    "progression": "Como progredir através dos níveis"
+  }
+}

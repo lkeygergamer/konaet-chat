@@ -1,0 +1,54 @@
+{
+  "innovation_fundamental": {
+    "definition": "Conceito fundamental do domínio innovation",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "innovation_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "innovation_advanced"
+    ]
+  },
+  "innovation_advanced": {
+    "definition": "Conceito avançado do domínio innovation",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "innovation_complex_application"
+    ],
+    "prerequisites": [
+      "innovation_fundamental"
+    ],
+    "related_concepts": [
+      "innovation_expert"
+    ]
+  },
+  "innovation_expert": {
+    "definition": "Conceito de nível expert do domínio innovation",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "innovation_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "innovation_advanced"
+    ],
+    "related_concepts": [
+      "innovation_revolutionary"
+    ]
+  },
+  "innovation_revolutionary": {
+    "definition": "Conceito revolucionário do domínio innovation",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "innovation_future_application"
+    ],
+    "prerequisites": [
+      "innovation_expert"
+    ],
+    "related_concepts": []
+  }
+}

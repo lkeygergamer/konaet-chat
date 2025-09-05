@@ -1,0 +1,20 @@
+{
+  "id": 56,
+  "timestamp": "2025-07-03T23:31:31.551Z",
+  "topic": "logica",
+  "question": "Como a filosofia da ciência avalia teorias científicas?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.9191760922597706,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

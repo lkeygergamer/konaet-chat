@@ -1,0 +1,24 @@
+{
+  "sociology_example_1": {
+    "description": "Exemplo básico do domínio sociology",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "sociology_example_1_variation_1"
+    ],
+    "applications": [
+      "sociology_application_1"
+    ]
+  },
+  "sociology_example_2": {
+    "description": "Exemplo avançado do domínio sociology",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "sociology_example_2_variation_1"
+    ],
+    "applications": [
+      "sociology_application_2"
+    ]
+  }
+}

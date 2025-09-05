@@ -1,0 +1,28 @@
+{
+  "music_rule_1": {
+    "description": "Regra fundamental do domínio music",
+    "conditions": [
+      "music_condition_1"
+    ],
+    "consequences": [
+      "music_consequence_1"
+    ],
+    "exceptions": [
+      "music_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "music_rule_2": {
+    "description": "Regra avançada do domínio music",
+    "conditions": [
+      "music_condition_2"
+    ],
+    "consequences": [
+      "music_consequence_2"
+    ],
+    "exceptions": [
+      "music_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

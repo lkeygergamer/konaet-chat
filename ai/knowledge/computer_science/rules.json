@@ -1,0 +1,28 @@
+{
+  "computer_science_rule_1": {
+    "description": "Regra fundamental do domínio computer_science",
+    "conditions": [
+      "computer_science_condition_1"
+    ],
+    "consequences": [
+      "computer_science_consequence_1"
+    ],
+    "exceptions": [
+      "computer_science_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "computer_science_rule_2": {
+    "description": "Regra avançada do domínio computer_science",
+    "conditions": [
+      "computer_science_condition_2"
+    ],
+    "consequences": [
+      "computer_science_consequence_2"
+    ],
+    "exceptions": [
+      "computer_science_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

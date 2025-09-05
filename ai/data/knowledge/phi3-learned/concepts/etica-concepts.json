@@ -1,0 +1,87 @@
+{
+  "dilema": {
+    "topic": "etica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como a ética pode ser aplicada na inteligência artificial?",
+        "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+        "confidence": 0.8657683650433905
+      },
+      {
+        "question": "Como a ética pode ser aplicada na inteligência artificial?",
+        "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+        "confidence": 0.8921898974601941
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:18.356Z"
+  },
+  "resposta": {
+    "topic": "etica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como a ética pode ser ensinada e aprendida?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.8517246153986489
+      },
+      {
+        "question": "Qual é o papel da virtude na ética contemporânea?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.9069779486141218
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:19.374Z"
+  },
+  "sempre": {
+    "topic": "etica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como a ética pode ser ensinada e aprendida?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.8517246153986489
+      },
+      {
+        "question": "Qual é o papel da virtude na ética contemporânea?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.9069779486141218
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:19.374Z"
+  },
+  "óbvia,": {
+    "topic": "etica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como a ética pode ser ensinada e aprendida?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.8517246153986489
+      },
+      {
+        "question": "Qual é o papel da virtude na ética contemporânea?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.9069779486141218
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:19.374Z"
+  },
+  "podemos": {
+    "topic": "etica",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como a ética pode ser ensinada e aprendida?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.8517246153986489
+      },
+      {
+        "question": "Qual é o papel da virtude na ética contemporânea?",
+        "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+        "confidence": 0.9069779486141218
+      }
+    ],
+    "learnedAt": "2025-07-03T23:31:19.374Z"
+  }
+}

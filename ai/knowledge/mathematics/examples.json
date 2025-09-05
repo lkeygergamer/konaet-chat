@@ -1,0 +1,11 @@
+{
+  "quadratic_equation": {
+    "formula": "ax² + bx + c = 0",
+    "solution": "x = (-b ± √(b² - 4ac)) / 2a",
+    "example": "x² - 5x + 6 = 0 → x = 2 ou x = 3"
+  },
+  "pythagorean_theorem": {
+    "formula": "a² + b² = c²",
+    "description": "Em um triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos"
+  }
+}

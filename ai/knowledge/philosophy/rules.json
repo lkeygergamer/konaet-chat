@@ -1,0 +1,28 @@
+{
+  "philosophy_rule_1": {
+    "description": "Regra fundamental do domínio philosophy",
+    "conditions": [
+      "philosophy_condition_1"
+    ],
+    "consequences": [
+      "philosophy_consequence_1"
+    ],
+    "exceptions": [
+      "philosophy_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "philosophy_rule_2": {
+    "description": "Regra avançada do domínio philosophy",
+    "conditions": [
+      "philosophy_condition_2"
+    ],
+    "consequences": [
+      "philosophy_consequence_2"
+    ],
+    "exceptions": [
+      "philosophy_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

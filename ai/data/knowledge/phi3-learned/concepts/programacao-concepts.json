@@ -1,0 +1,213 @@
+{
+  "programação,": {
+    "topic": "programacao",
+    "confidence": 0.9326858101342006,
+    "examples": [
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+        "confidence": 0.8526858101342006
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  "solução": {
+    "topic": "programacao",
+    "confidence": 0.9326858101342006,
+    "examples": [
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+        "confidence": 0.8526858101342006
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  "mais": {
+    "topic": "programacao",
+    "confidence": 0.9326858101342006,
+    "examples": [
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+        "confidence": 0.8526858101342006
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  "elegante": {
+    "topic": "programacao",
+    "confidence": 0.9326858101342006,
+    "examples": [
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+        "confidence": 0.8526858101342006
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  "muitas": {
+    "topic": "programacao",
+    "confidence": 0.9326858101342006,
+    "examples": [
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+        "confidence": 0.8526858101342006
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  "padrão": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9342819870202255
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.8895750766310994
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9272569136788228
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:55.883Z"
+  },
+  "programação": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9342819870202255
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.8895750766310994
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9272569136788228
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:55.883Z"
+  },
+  "importância": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9342819870202255
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.8895750766310994
+      },
+      {
+        "question": "Qual é o papel da concorrência na programação moderna?",
+        "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+        "confidence": 0.9272569136788228
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:55.883Z"
+  },
+  "abordagem": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.8591048688911953
+      },
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.872565040641846
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  },
+  "correta": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.8591048688911953
+      },
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.872565040641846
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  },
+  "aqui": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.8591048688911953
+      },
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.872565040641846
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  },
+  "considerar": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.8591048688911953
+      },
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.872565040641846
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  },
+  "complexidade": {
+    "topic": "programacao",
+    "confidence": 1,
+    "examples": [
+      {
+        "question": "Como implementar algoritmos de ordenação eficientes?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.8591048688911953
+      },
+      {
+        "question": "Qual é a diferença entre programação imperativa e funcional?",
+        "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+        "confidence": 0.872565040641846
+      }
+    ],
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  }
+}

@@ -1,0 +1,4089 @@
+{
+  "concepts": {
+    "esta": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como resolver equações quadráticas de forma eficiente?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.924853848930457
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9351525918884136
+        },
+        {
+          "question": "Como resolver sistemas de equações lineares?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9395838460921583
+        },
+        {
+          "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8989514471024177
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9160379555343404
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317535269202443
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.886370267232209
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8804465669748892
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9266404298940972
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9187910702727791
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9086735728250563
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8767804485241484
+        },
+        {
+          "question": "Como implementar estruturas de dados como árvores e grafos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9020025245987882
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8564236473500672
+        },
+        {
+          "question": "Qual é a importância da complexidade algorítmica?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9363211452632079
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9402485498676691
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9121764734311387
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8742339709674427
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8977497060291871
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8823063846554412
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8997930761444787
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9122130448232878
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9322287694710298
+        },
+        {
+          "question": "O que é justiça e como ela pode ser alcançada?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9494767471515291
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8555581904117736
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9237997195167019
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9355873839515851
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9051704488974663
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8731329969119458
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.85258174559733
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9248128496521365
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9498989697865265
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9389438174812836
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8818842941796832
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9139730336769815
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.877137407195097
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9337580708613222
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8919192156782206
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8926915100818302
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9401381859065301
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9371737475616879
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8714638021348835
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317311539285502
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468674155587863
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8758305802060882
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.911166592747146
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.93529794402084
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8858166070698368
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9472427015005745
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8786877192314069
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.942705102983463
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9407121762448706
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9331748650693017
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8697171054761428
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.939551858146418
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8607691335735259
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8861209050095635
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8728107224602428
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8599979910594041
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.850855807246284
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8633144143473218
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8879664899185982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8859040266121361
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468064011797928
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8785553841637239
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:33.033Z"
+    },
+    "questão": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como resolver equações quadráticas de forma eficiente?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.924853848930457
+        },
+        {
+          "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8989514471024177
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317535269202443
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9266404298940972
+        },
+        {
+          "question": "Como implementar estruturas de dados como árvores e grafos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9020025245987882
+        },
+        {
+          "question": "Qual é a importância da complexidade algorítmica?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9363211452632079
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8742339709674427
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8977497060291871
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8823063846554412
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.85258174559733
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9248128496521365
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8818842941796832
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.877137407195097
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9337580708613222
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8926915100818302
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9371737475616879
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317311539285502
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468674155587863
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.93529794402084
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8858166070698368
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8786877192314069
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.942705102983463
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9407121762448706
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9331748650693017
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.939551858146418
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8607691335735259
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8728107224602428
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8599979910594041
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.850855807246284
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468064011797928
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8785553841637239
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:33.034Z"
+    },
+    "filosófica": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como resolver equações quadráticas de forma eficiente?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.924853848930457
+        },
+        {
+          "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8989514471024177
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317535269202443
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9266404298940972
+        },
+        {
+          "question": "Como implementar estruturas de dados como árvores e grafos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9020025245987882
+        },
+        {
+          "question": "Qual é a importância da complexidade algorítmica?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9363211452632079
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8742339709674427
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8977497060291871
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8823063846554412
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.85258174559733
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9248128496521365
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8818842941796832
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.877137407195097
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9337580708613222
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8926915100818302
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9371737475616879
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317311539285502
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468674155587863
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.93529794402084
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8858166070698368
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8786877192314069
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.942705102983463
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9407121762448706
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9331748650693017
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.939551858146418
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8607691335735259
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8728107224602428
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8599979910594041
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.850855807246284
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468064011797928
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8785553841637239
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:33.034Z"
+    },
+    "leva": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como resolver equações quadráticas de forma eficiente?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.924853848930457
+        },
+        {
+          "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8989514471024177
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317535269202443
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9266404298940972
+        },
+        {
+          "question": "Como implementar estruturas de dados como árvores e grafos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9020025245987882
+        },
+        {
+          "question": "Qual é a importância da complexidade algorítmica?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9363211452632079
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8742339709674427
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8977497060291871
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8823063846554412
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.85258174559733
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9248128496521365
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8818842941796832
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.877137407195097
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9337580708613222
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8926915100818302
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9371737475616879
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317311539285502
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468674155587863
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.93529794402084
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8858166070698368
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8786877192314069
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.942705102983463
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9407121762448706
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9331748650693017
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.939551858146418
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8607691335735259
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8728107224602428
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8599979910594041
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.850855807246284
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468064011797928
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8785553841637239
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:33.034Z"
+    },
+    "refletir": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como resolver equações quadráticas de forma eficiente?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.924853848930457
+        },
+        {
+          "question": "O que é a série de Fibonacci e onde ela aparece na natureza?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8989514471024177
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317535269202443
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9266404298940972
+        },
+        {
+          "question": "Como implementar estruturas de dados como árvores e grafos?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9020025245987882
+        },
+        {
+          "question": "Qual é a importância da complexidade algorítmica?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9363211452632079
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8742339709674427
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8977497060291871
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8823063846554412
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.85258174559733
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9248128496521365
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8818842941796832
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.877137407195097
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9337580708613222
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8926915100818302
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9371737475616879
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9317311539285502
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468674155587863
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.93529794402084
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8858166070698368
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8786877192314069
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.942705102983463
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9407121762448706
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9331748650693017
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.939551858146418
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8607691335735259
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8728107224602428
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8599979910594041
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.850855807246284
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.9468064011797928
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+          "confidence": 0.8785553841637239
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:33.034Z"
+    },
+    "compreensão": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.8938068009055095
+        },
+        {
+          "question": "Qual é a relação entre massa e energia na física moderna?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.9440300931299355
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    "deste": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.8938068009055095
+        },
+        {
+          "question": "Qual é a relação entre massa e energia na física moderna?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.9440300931299355
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8657683650433905
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8921898974601941
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.9292778638990271
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8905766976155879
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8566019024191348
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    "conceito": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.8938068009055095
+        },
+        {
+          "question": "Qual é a relação entre massa e energia na física moderna?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.9440300931299355
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    "requer": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.8938068009055095
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8916316721588435
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9425756993601646
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8873065809824272
+        },
+        {
+          "question": "Qual é a relação entre massa e energia na física moderna?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.9440300931299355
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8946353333574468
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8786715572629024
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8841415185039012
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8774922131531814
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8657683650433905
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8921898974601941
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8809997081722858
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9191760922597706
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8618211175054339
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9454139627868311
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9423840561046366
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8505444676207545
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9374727982652571
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8543937788244637
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8515722459089926
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9453682122324438
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8571904189381462
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.9292778638990271
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8583906657095399
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8943934553974691
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8905766976155879
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8566019024191348
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.86735959962679
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9302040148744982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.872182577277457
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    "análise": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.8938068009055095
+        },
+        {
+          "question": "Qual é a relação entre massa e energia na física moderna?",
+          "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+          "confidence": 0.9440300931299355
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8657683650433905
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8921898974601941
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.9292778638990271
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8905766976155879
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8566019024191348
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    "física,": {
+      "topic": "matematica",
+      "confidence": 0.9742837982472314,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+          "confidence": 0.8942837982472315
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    "este": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+          "confidence": 0.8942837982472315
+        },
+        {
+          "question": "Como calcular a área sob uma curva usando integração?",
+          "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+          "confidence": 0.8929713045829234
+        },
+        {
+          "question": "Como funciona o conceito de limite em matemática?",
+          "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+          "confidence": 0.8676168241231973
+        },
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9342819870202255
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.8895750766310994
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9272569136788228
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9151522550214684
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8721012802020138
+        },
+        {
+          "question": "Qual é a relação entre ética e tecnologia?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8960536593488183
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.860565602644348
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9447035814554167
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8515797996060497
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9066871232502527
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9435296183797759
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9154740512697227
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    "fenômeno": {
+      "topic": "matematica",
+      "confidence": 0.9742837982472314,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+          "confidence": 0.8942837982472315
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    "pode": {
+      "topic": "matematica",
+      "confidence": 0.9742837982472314,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+          "confidence": 0.8942837982472315
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    "explicado": {
+      "topic": "matematica",
+      "confidence": 0.9742837982472314,
+      "examples": [
+        {
+          "question": "Qual é a importância do cálculo diferencial na física?",
+          "answer": "Na física, este fenômeno pode ser explicado através dos princípios fundamentais. Vamos considerar as forças envolvidas...",
+          "confidence": 0.8942837982472315
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    "oportunidade": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9351525918884136
+        },
+        {
+          "question": "Como resolver sistemas de equações lineares?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9395838460921583
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9160379555343404
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.886370267232209
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8804465669748892
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9187910702727791
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9086735728250563
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8767804485241484
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8564236473500672
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9402485498676691
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9121764734311387
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8997930761444787
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9122130448232878
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9322287694710298
+        },
+        {
+          "question": "O que é justiça e como ela pode ser alcançada?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9494767471515291
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8555581904117736
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9237997195167019
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9355873839515851
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9051704488974663
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8731329969119458
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9498989697865265
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9389438174812836
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9139730336769815
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8919192156782206
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9401381859065301
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8714638021348835
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8758305802060882
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.911166592747146
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9472427015005745
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8697171054761428
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8861209050095635
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8633144143473218
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8879664899185982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8859040266121361
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:36.062Z"
+    },
+    "explorar": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9351525918884136
+        },
+        {
+          "question": "Como resolver sistemas de equações lineares?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9395838460921583
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9160379555343404
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.886370267232209
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8804465669748892
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9187910702727791
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9086735728250563
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8767804485241484
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8564236473500672
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9402485498676691
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9121764734311387
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8997930761444787
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9122130448232878
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9322287694710298
+        },
+        {
+          "question": "O que é justiça e como ela pode ser alcançada?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9494767471515291
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8555581904117736
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9237997195167019
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9355873839515851
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9051704488974663
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8731329969119458
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9498989697865265
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9389438174812836
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9139730336769815
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8919192156782206
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9401381859065301
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8714638021348835
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8758305802060882
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.911166592747146
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9472427015005745
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8697171054761428
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8861209050095635
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8633144143473218
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8879664899185982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8859040266121361
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:36.062Z"
+    },
+    "diferentes": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9351525918884136
+        },
+        {
+          "question": "Como resolver sistemas de equações lineares?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9395838460921583
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9160379555343404
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.886370267232209
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8804465669748892
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9187910702727791
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9086735728250563
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8767804485241484
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8564236473500672
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9402485498676691
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9121764734311387
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8997930761444787
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9122130448232878
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9322287694710298
+        },
+        {
+          "question": "O que é justiça e como ela pode ser alcançada?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9494767471515291
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8555581904117736
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9237997195167019
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9355873839515851
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9051704488974663
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8731329969119458
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9498989697865265
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9389438174812836
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9139730336769815
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8919192156782206
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9401381859065301
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8714638021348835
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8758305802060882
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.911166592747146
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9472427015005745
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8697171054761428
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8861209050095635
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8633144143473218
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8879664899185982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8859040266121361
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:36.062Z"
+    },
+    "escolas": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9351525918884136
+        },
+        {
+          "question": "Como resolver sistemas de equações lineares?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9395838460921583
+        },
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9160379555343404
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.886370267232209
+        },
+        {
+          "question": "O que é o princípio da incerteza de Heisenberg?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8804465669748892
+        },
+        {
+          "question": "Como funcionam os campos magnéticos e elétricos?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9187910702727791
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9086735728250563
+        },
+        {
+          "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8767804485241484
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8564236473500672
+        },
+        {
+          "question": "Como funciona o garbage collection em linguagens modernas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9402485498676691
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9121764734311387
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8997930761444787
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9122130448232878
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9322287694710298
+        },
+        {
+          "question": "O que é justiça e como ela pode ser alcançada?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9494767471515291
+        },
+        {
+          "question": "Como resolver dilemas éticos em situações complexas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8555581904117736
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9237997195167019
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9355873839515851
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9051704488974663
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8731329969119458
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9498989697865265
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9389438174812836
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9139730336769815
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8919192156782206
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9401381859065301
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8714638021348835
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8758305802060882
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.911166592747146
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.9472427015005745
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8697171054761428
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8861209050095635
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8633144143473218
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8879664899185982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+          "confidence": 0.8859040266121361
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:36.062Z"
+    },
+    "raciocínio": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8916316721588435
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9425756993601646
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8873065809824272
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8946353333574468
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8786715572629024
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8841415185039012
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8774922131531814
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8809997081722858
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9191760922597706
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8618211175054339
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9454139627868311
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9423840561046366
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8505444676207545
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9374727982652571
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8543937788244637
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8515722459089926
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9453682122324438
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8571904189381462
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8583906657095399
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8943934553974691
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.86735959962679
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9302040148744982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.872182577277457
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:37.080Z"
+    },
+    "filosófico": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8916316721588435
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9425756993601646
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8873065809824272
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8946353333574468
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8786715572629024
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8841415185039012
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8774922131531814
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8809997081722858
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9191760922597706
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8618211175054339
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9454139627868311
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9423840561046366
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8505444676207545
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9374727982652571
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8543937788244637
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8515722459089926
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9453682122324438
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8571904189381462
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8583906657095399
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8943934553974691
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.86735959962679
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9302040148744982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.872182577277457
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:37.080Z"
+    },
+    "consideremos": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8916316721588435
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9425756993601646
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8873065809824272
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8946353333574468
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8786715572629024
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8841415185039012
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8774922131531814
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8809997081722858
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9191760922597706
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8618211175054339
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9454139627868311
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9423840561046366
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8505444676207545
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9374727982652571
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8543937788244637
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8515722459089926
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9453682122324438
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8571904189381462
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8583906657095399
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8943934553974691
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.86735959962679
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9302040148744982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.872182577277457
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:37.080Z"
+    },
+    "múltiplas": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como aplicar o teorema de Pitágoras em problemas práticos?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8916316721588435
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9425756993601646
+        },
+        {
+          "question": "Como a mecânica quântica desafia nossa intuição clássica?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8873065809824272
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8946353333574468
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8786715572629024
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8841415185039012
+        },
+        {
+          "question": "Qual é a natureza da realidade e da existência?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8774922131531814
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8809997081722858
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9191760922597706
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8618211175054339
+        },
+        {
+          "question": "Qual é a natureza do tempo e do espaço?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9454139627868311
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9423840561046366
+        },
+        {
+          "question": "Como podemos definir o que é conhecimento verdadeiro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8505444676207545
+        },
+        {
+          "question": "O que é a liberdade e como ela se relaciona com o determinismo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9374727982652571
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8543937788244637
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8515722459089926
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9453682122324438
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8571904189381462
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8583906657095399
+        },
+        {
+          "question": "O que é a consciência e como ela emerge do cérebro?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.8943934553974691
+        },
+        {
+          "question": "Como a linguagem molda nossa compreensão do mundo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.86735959962679
+        },
+        {
+          "question": "Como a filosofia da ciência avalia teorias científicas?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.9302040148744982
+        },
+        {
+          "question": "O que é a mente e como ela se relaciona com o corpo?",
+          "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+          "confidence": 0.872182577277457
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:37.080Z"
+    },
+    "exemplo": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como calcular a área sob uma curva usando integração?",
+          "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+          "confidence": 0.8929713045829234
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9151522550214684
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8721012802020138
+        },
+        {
+          "question": "Qual é a relação entre ética e tecnologia?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8960536593488183
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.860565602644348
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9447035814554167
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8515797996060497
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9066871232502527
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9435296183797759
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9154740512697227
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:41.167Z"
+    },
+    "clássico": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como calcular a área sob uma curva usando integração?",
+          "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+          "confidence": 0.8929713045829234
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9151522550214684
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8721012802020138
+        },
+        {
+          "question": "Qual é a relação entre ética e tecnologia?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8960536593488183
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.860565602644348
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9447035814554167
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8515797996060497
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9066871232502527
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9435296183797759
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9154740512697227
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:41.167Z"
+    },
+    "demonstra": {
+      "topic": "matematica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como calcular a área sob uma curva usando integração?",
+          "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+          "confidence": 0.8929713045829234
+        },
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9342819870202255
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.8895750766310994
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9272569136788228
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:41.167Z"
+    },
+    "matemática": {
+      "topic": "matematica",
+      "confidence": 0.9729713045829234,
+      "examples": [
+        {
+          "question": "Como calcular a área sob uma curva usando integração?",
+          "answer": "Este é um exemplo clássico que demonstra como a matemática pode ser aplicada de forma criativa...",
+          "confidence": 0.8929713045829234
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:41.167Z"
+    },
+    "resolver": {
+      "topic": "matematica",
+      "confidence": 0.9476168241231973,
+      "examples": [
+        {
+          "question": "Como funciona o conceito de limite em matemática?",
+          "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+          "confidence": 0.8676168241231973
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:42.185Z"
+    },
+    "problema": {
+      "topic": "matematica",
+      "confidence": 0.9476168241231973,
+      "examples": [
+        {
+          "question": "Como funciona o conceito de limite em matemática?",
+          "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+          "confidence": 0.8676168241231973
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:42.185Z"
+    },
+    "matemático,": {
+      "topic": "matematica",
+      "confidence": 0.9476168241231973,
+      "examples": [
+        {
+          "question": "Como funciona o conceito de limite em matemática?",
+          "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+          "confidence": 0.8676168241231973
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:42.185Z"
+    },
+    "precisamos": {
+      "topic": "matematica",
+      "confidence": 0.9476168241231973,
+      "examples": [
+        {
+          "question": "Como funciona o conceito de limite em matemática?",
+          "answer": "Para resolver este problema matemático, precisamos aplicar os princípios fundamentais. Vamos analisar passo a passo...",
+          "confidence": 0.8676168241231973
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:42.185Z"
+    },
+    "programação,": {
+      "topic": "programacao",
+      "confidence": 0.9326858101342006,
+      "examples": [
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+          "confidence": 0.8526858101342006
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    "solução": {
+      "topic": "programacao",
+      "confidence": 0.9326858101342006,
+      "examples": [
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+          "confidence": 0.8526858101342006
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    "mais": {
+      "topic": "programacao",
+      "confidence": 0.9326858101342006,
+      "examples": [
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+          "confidence": 0.8526858101342006
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    "elegante": {
+      "topic": "programacao",
+      "confidence": 0.9326858101342006,
+      "examples": [
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+          "confidence": 0.8526858101342006
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    "muitas": {
+      "topic": "programacao",
+      "confidence": 0.9326858101342006,
+      "examples": [
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "Em programação, a solução mais elegante muitas vezes envolve pensar de forma algorítmica. Vamos estruturar o código...",
+          "confidence": 0.8526858101342006
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    "padrão": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9342819870202255
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.8895750766310994
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9272569136788228
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:55.883Z"
+    },
+    "programação": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9342819870202255
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.8895750766310994
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9272569136788228
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:55.883Z"
+    },
+    "importância": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9342819870202255
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.8895750766310994
+        },
+        {
+          "question": "Qual é o papel da concorrência na programação moderna?",
+          "answer": "Este padrão de programação demonstra a importância de escrever código limpo e eficiente...",
+          "confidence": 0.9272569136788228
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:55.883Z"
+    },
+    "abordagem": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.8591048688911953
+        },
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.872565040641846
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    "correta": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.8591048688911953
+        },
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.872565040641846
+        },
+        {
+          "question": "Como a ética pode ser ensinada e aprendida?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8517246153986489
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9069779486141218
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9344942140132961
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9269268579810831
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9093643989256889
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8830679161905938
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8784285047537863
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    "aqui": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.8591048688911953
+        },
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.872565040641846
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    "considerar": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.8591048688911953
+        },
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.872565040641846
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    "complexidade": {
+      "topic": "programacao",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como implementar algoritmos de ordenação eficientes?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.8591048688911953
+        },
+        {
+          "question": "Qual é a diferença entre programação imperativa e funcional?",
+          "answer": "A abordagem correta aqui é considerar a complexidade temporal e espacial da solução...",
+          "confidence": 0.872565040641846
+        }
+      ],
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    "ética": {
+      "topic": "filosofia",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9151522550214684
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8657683650433905
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8721012802020138
+        },
+        {
+          "question": "Qual é a relação entre ética e tecnologia?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8960536593488183
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8921898974601941
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.860565602644348
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9447035814554167
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8515797996060497
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9066871232502527
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9435296183797759
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9154740512697227
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.9292778638990271
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8905766976155879
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8566019024191348
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:05.992Z"
+    },
+    "aplicada": {
+      "topic": "filosofia",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9151522550214684
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8721012802020138
+        },
+        {
+          "question": "Qual é a relação entre ética e tecnologia?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8960536593488183
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.860565602644348
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9447035814554167
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.8515797996060497
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9066871232502527
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9435296183797759
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+          "confidence": 0.9154740512697227
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:05.992Z"
+    },
+    "dilema": {
+      "topic": "etica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8657683650433905
+        },
+        {
+          "question": "Como a ética pode ser aplicada na inteligência artificial?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8921898974601941
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.9292778638990271
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8905766976155879
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A análise ética deste dilema requer que consideremos as consequências de nossas ações e os valores envolvidos...",
+          "confidence": 0.8566019024191348
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:18.356Z"
+    },
+    "resposta": {
+      "topic": "etica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como a ética pode ser ensinada e aprendida?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8517246153986489
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9069779486141218
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9344942140132961
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9269268579810831
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9093643989256889
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8830679161905938
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8784285047537863
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:19.374Z"
+    },
+    "sempre": {
+      "topic": "etica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como a ética pode ser ensinada e aprendida?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8517246153986489
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9069779486141218
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9344942140132961
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9269268579810831
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9093643989256889
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8830679161905938
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8784285047537863
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:19.374Z"
+    },
+    "óbvia,": {
+      "topic": "etica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como a ética pode ser ensinada e aprendida?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8517246153986489
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9069779486141218
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9344942140132961
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9269268579810831
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9093643989256889
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8830679161905938
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8784285047537863
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:19.374Z"
+    },
+    "podemos": {
+      "topic": "etica",
+      "confidence": 1,
+      "examples": [
+        {
+          "question": "Como a ética pode ser ensinada e aprendida?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8517246153986489
+        },
+        {
+          "question": "Qual é o papel da virtude na ética contemporânea?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9069779486141218
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9344942140132961
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9269268579810831
+        },
+        {
+          "question": "Qual é o papel da estética na experiência humana?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.9093643989256889
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8830679161905938
+        },
+        {
+          "question": "Como a ética pode ser fundamentada racionalmente?",
+          "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+          "confidence": 0.8784285047537863
+        }
+      ],
+      "learnedAt": "2025-07-03T23:31:19.374Z"
+    }
+  },
+  "patterns": [
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.924853848930457,
+      "learnedAt": "2025-07-03T23:30:33.034Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.8938068009055095,
+      "learnedAt": "2025-07-03T23:30:34.043Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.8942837982472315,
+      "learnedAt": "2025-07-03T23:30:35.051Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "matematica",
+      "confidence": 0.9351525918884136,
+      "learnedAt": "2025-07-03T23:30:36.062Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.8916316721588435,
+      "learnedAt": "2025-07-03T23:30:37.080Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "matematica",
+      "confidence": 0.9395838460921583,
+      "learnedAt": "2025-07-03T23:30:38.098Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.8989514471024177,
+      "learnedAt": "2025-07-03T23:30:39.115Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "matematica",
+      "confidence": 0.9160379555343404,
+      "learnedAt": "2025-07-03T23:30:40.124Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "matematica",
+      "confidence": 0.8929713045829234,
+      "learnedAt": "2025-07-03T23:30:41.167Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "matematica",
+      "confidence": 0.8676168241231973,
+      "learnedAt": "2025-07-03T23:30:42.185Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "fisica",
+      "confidence": 0.9317535269202443,
+      "learnedAt": "2025-07-03T23:30:43.210Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "fisica",
+      "confidence": 0.886370267232209,
+      "learnedAt": "2025-07-03T23:30:44.221Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "fisica",
+      "confidence": 0.8804465669748892,
+      "learnedAt": "2025-07-03T23:30:45.254Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "fisica",
+      "confidence": 0.9266404298940972,
+      "learnedAt": "2025-07-03T23:30:46.262Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "fisica",
+      "confidence": 0.9425756993601646,
+      "learnedAt": "2025-07-03T23:30:47.273Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "fisica",
+      "confidence": 0.8873065809824272,
+      "learnedAt": "2025-07-03T23:30:48.275Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "fisica",
+      "confidence": 0.9187910702727791,
+      "learnedAt": "2025-07-03T23:30:49.292Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "fisica",
+      "confidence": 0.9086735728250563,
+      "learnedAt": "2025-07-03T23:30:50.294Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "fisica",
+      "confidence": 0.9440300931299355,
+      "learnedAt": "2025-07-03T23:30:51.310Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "fisica",
+      "confidence": 0.8767804485241484,
+      "learnedAt": "2025-07-03T23:30:52.328Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.9020025245987882,
+      "learnedAt": "2025-07-03T23:30:53.414Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.8526858101342006,
+      "learnedAt": "2025-07-03T23:30:54.429Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.9342819870202255,
+      "learnedAt": "2025-07-03T23:30:55.883Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "programacao",
+      "confidence": 0.8564236473500672,
+      "learnedAt": "2025-07-03T23:30:57.252Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.8895750766310994,
+      "learnedAt": "2025-07-03T23:30:58.535Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.8591048688911953,
+      "learnedAt": "2025-07-03T23:30:59.552Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.9363211452632079,
+      "learnedAt": "2025-07-03T23:31:00.569Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "programacao",
+      "confidence": 0.9402485498676691,
+      "learnedAt": "2025-07-03T23:31:01.572Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.9272569136788228,
+      "learnedAt": "2025-07-03T23:31:02.588Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "programacao",
+      "confidence": 0.872565040641846,
+      "learnedAt": "2025-07-03T23:31:03.590Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8946353333574468,
+      "learnedAt": "2025-07-03T23:31:04.983Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "filosofia",
+      "confidence": 0.9151522550214684,
+      "learnedAt": "2025-07-03T23:31:05.992Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "filosofia",
+      "confidence": 0.9121764734311387,
+      "learnedAt": "2025-07-03T23:31:07.009Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8786715572629024,
+      "learnedAt": "2025-07-03T23:31:08.030Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8742339709674427,
+      "learnedAt": "2025-07-03T23:31:09.046Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8977497060291871,
+      "learnedAt": "2025-07-03T23:31:10.063Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8841415185039012,
+      "learnedAt": "2025-07-03T23:31:11.066Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8823063846554412,
+      "learnedAt": "2025-07-03T23:31:12.082Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "filosofia",
+      "confidence": 0.8997930761444787,
+      "learnedAt": "2025-07-03T23:31:13.098Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "filosofia",
+      "confidence": 0.8774922131531814,
+      "learnedAt": "2025-07-03T23:31:14.134Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "etica",
+      "confidence": 0.9122130448232878,
+      "learnedAt": "2025-07-03T23:31:15.138Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "etica",
+      "confidence": 0.9322287694710298,
+      "learnedAt": "2025-07-03T23:31:16.187Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "etica",
+      "confidence": 0.9494767471515291,
+      "learnedAt": "2025-07-03T23:31:17.337Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "etica",
+      "confidence": 0.8657683650433905,
+      "learnedAt": "2025-07-03T23:31:18.357Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "etica",
+      "confidence": 0.8517246153986489,
+      "learnedAt": "2025-07-03T23:31:19.374Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "etica",
+      "confidence": 0.8721012802020138,
+      "learnedAt": "2025-07-03T23:31:20.377Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "etica",
+      "confidence": 0.9069779486141218,
+      "learnedAt": "2025-07-03T23:31:21.391Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "etica",
+      "confidence": 0.8960536593488183,
+      "learnedAt": "2025-07-03T23:31:22.394Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "etica",
+      "confidence": 0.8555581904117736,
+      "learnedAt": "2025-07-03T23:31:23.662Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "etica",
+      "confidence": 0.8921898974601941,
+      "learnedAt": "2025-07-03T23:31:25.012Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "logica",
+      "confidence": 0.9237997195167019,
+      "learnedAt": "2025-07-03T23:31:26.478Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "logica",
+      "confidence": 0.9355873839515851,
+      "learnedAt": "2025-07-03T23:31:27.482Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "logica",
+      "confidence": 0.860565602644348,
+      "learnedAt": "2025-07-03T23:31:28.486Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "logica",
+      "confidence": 0.8809997081722858,
+      "learnedAt": "2025-07-03T23:31:29.516Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "logica",
+      "confidence": 0.9051704488974663,
+      "learnedAt": "2025-07-03T23:31:30.519Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "logica",
+      "confidence": 0.9191760922597706,
+      "learnedAt": "2025-07-03T23:31:31.551Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "logica",
+      "confidence": 0.8731329969119458,
+      "learnedAt": "2025-07-03T23:31:32.554Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "logica",
+      "confidence": 0.9447035814554167,
+      "learnedAt": "2025-07-03T23:31:33.603Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "logica",
+      "confidence": 0.8618211175054339,
+      "learnedAt": "2025-07-03T23:31:34.606Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "logica",
+      "confidence": 0.9454139627868311,
+      "learnedAt": "2025-07-03T23:31:35.623Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "criatividade",
+      "confidence": 0.85258174559733,
+      "learnedAt": "2025-07-03T23:31:36.659Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "criatividade",
+      "confidence": 0.9248128496521365,
+      "learnedAt": "2025-07-03T23:31:37.674Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "criatividade",
+      "confidence": 0.9498989697865265,
+      "learnedAt": "2025-07-03T23:31:38.677Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "criatividade",
+      "confidence": 0.8515797996060497,
+      "learnedAt": "2025-07-03T23:31:39.894Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "criatividade",
+      "confidence": 0.9344942140132961,
+      "learnedAt": "2025-07-03T23:31:40.929Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "criatividade",
+      "confidence": 0.9389438174812836,
+      "learnedAt": "2025-07-03T23:31:41.947Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "criatividade",
+      "confidence": 0.8818842941796832,
+      "learnedAt": "2025-07-03T23:31:42.950Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "criatividade",
+      "confidence": 0.9423840561046366,
+      "learnedAt": "2025-07-03T23:31:43.982Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "criatividade",
+      "confidence": 0.9066871232502527,
+      "learnedAt": "2025-07-03T23:31:44.999Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "criatividade",
+      "confidence": 0.9139730336769815,
+      "learnedAt": "2025-07-03T23:31:46.051Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.8505444676207545,
+      "learnedAt": "2025-07-03T23:31:47.057Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.9374727982652571,
+      "learnedAt": "2025-07-03T23:31:48.102Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.877137407195097,
+      "learnedAt": "2025-07-03T23:31:49.104Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.9337580708613222,
+      "learnedAt": "2025-07-03T23:31:50.121Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.8543937788244637,
+      "learnedAt": "2025-07-03T23:31:51.137Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "resolucao_problemas",
+      "confidence": 0.8919192156782206,
+      "learnedAt": "2025-07-03T23:31:52.206Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.8515722459089926,
+      "learnedAt": "2025-07-03T23:31:53.208Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "resolucao_problemas",
+      "confidence": 0.9435296183797759,
+      "learnedAt": "2025-07-03T23:31:54.224Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.8926915100818302,
+      "learnedAt": "2025-07-03T23:31:55.275Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "resolucao_problemas",
+      "confidence": 0.9269268579810831,
+      "learnedAt": "2025-07-03T23:31:56.278Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.9093643989256889,
+      "learnedAt": "2025-07-03T23:31:57.686Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "analise_critica",
+      "confidence": 0.9401381859065301,
+      "learnedAt": "2025-07-03T23:31:58.696Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.9453682122324438,
+      "learnedAt": "2025-07-03T23:31:59.698Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.9371737475616879,
+      "learnedAt": "2025-07-03T23:32:00.747Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "analise_critica",
+      "confidence": 0.8714638021348835,
+      "learnedAt": "2025-07-03T23:32:01.754Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.9317311539285502,
+      "learnedAt": "2025-07-03T23:32:02.756Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.9468674155587863,
+      "learnedAt": "2025-07-03T23:32:03.768Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "analise_critica",
+      "confidence": 0.8758305802060882,
+      "learnedAt": "2025-07-03T23:32:05.036Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "analise_critica",
+      "confidence": 0.911166592747146,
+      "learnedAt": "2025-07-03T23:32:06.054Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "analise_critica",
+      "confidence": 0.93529794402084,
+      "learnedAt": "2025-07-03T23:32:07.103Z"
+    },
+    {
+      "pattern": "exemplo",
+      "topic": "comunicacao",
+      "confidence": 0.9154740512697227,
+      "learnedAt": "2025-07-03T23:32:08.110Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.8858166070698368,
+      "learnedAt": "2025-07-03T23:32:09.113Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "comunicacao",
+      "confidence": 0.9472427015005745,
+      "learnedAt": "2025-07-03T23:32:10.125Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.8571904189381462,
+      "learnedAt": "2025-07-03T23:32:11.476Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.8786877192314069,
+      "learnedAt": "2025-07-03T23:32:12.480Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.942705102983463,
+      "learnedAt": "2025-07-03T23:32:13.494Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "comunicacao",
+      "confidence": 0.9292778638990271,
+      "learnedAt": "2025-07-03T23:32:14.728Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.8830679161905938,
+      "learnedAt": "2025-07-03T23:32:15.731Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.9407121762448706,
+      "learnedAt": "2025-07-03T23:32:16.747Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "comunicacao",
+      "confidence": 0.8583906657095399,
+      "learnedAt": "2025-07-03T23:32:17.749Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.8943934553974691,
+      "learnedAt": "2025-07-03T23:32:18.907Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.9331748650693017,
+      "learnedAt": "2025-07-03T23:32:19.918Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "tecnologia",
+      "confidence": 0.8697171054761428,
+      "learnedAt": "2025-07-03T23:32:21.001Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.939551858146418,
+      "learnedAt": "2025-07-03T23:32:22.004Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.8607691335735259,
+      "learnedAt": "2025-07-03T23:32:23.054Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "tecnologia",
+      "confidence": 0.8861209050095635,
+      "learnedAt": "2025-07-03T23:32:24.071Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "tecnologia",
+      "confidence": 0.8905766976155879,
+      "learnedAt": "2025-07-03T23:32:25.089Z"
+    },
+    {
+      "pattern": "definição",
+      "topic": "tecnologia",
+      "confidence": 0.8566019024191348,
+      "learnedAt": "2025-07-03T23:32:26.106Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.8728107224602428,
+      "learnedAt": "2025-07-03T23:32:27.131Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "tecnologia",
+      "confidence": 0.8599979910594041,
+      "learnedAt": "2025-07-03T23:32:28.143Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.850855807246284,
+      "learnedAt": "2025-07-03T23:32:29.704Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.8784285047537863,
+      "learnedAt": "2025-07-03T23:32:30.712Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "ciencia",
+      "confidence": 0.8633144143473218,
+      "learnedAt": "2025-07-03T23:32:31.778Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "ciencia",
+      "confidence": 0.8879664899185982,
+      "learnedAt": "2025-07-03T23:32:32.814Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.86735959962679,
+      "learnedAt": "2025-07-03T23:32:34.099Z"
+    },
+    {
+      "pattern": "comparação",
+      "topic": "ciencia",
+      "confidence": 0.8859040266121361,
+      "learnedAt": "2025-07-03T23:32:35.117Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.9468064011797928,
+      "learnedAt": "2025-07-03T23:32:36.135Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.8785553841637239,
+      "learnedAt": "2025-07-03T23:32:37.169Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.9302040148744982,
+      "learnedAt": "2025-07-03T23:32:38.185Z"
+    },
+    {
+      "pattern": "geral",
+      "topic": "ciencia",
+      "confidence": 0.872182577277457,
+      "learnedAt": "2025-07-03T23:32:39.188Z"
+    }
+  ],
+  "metadata": {
+    "trainedAt": "2025-07-03T23:32:40.237Z",
+    "totalConcepts": 51,
+    "totalPatterns": 120,
+    "source": "phi3-teacher-training"
+  }
+}

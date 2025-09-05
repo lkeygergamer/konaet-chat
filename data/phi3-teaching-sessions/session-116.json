@@ -1,0 +1,20 @@
+{
+  "id": 116,
+  "timestamp": "2025-07-03T23:32:35.117Z",
+  "topic": "ciencia",
+  "question": "O que é a mente e como ela se relaciona com o corpo?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.8859040266121361,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

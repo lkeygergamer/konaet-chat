@@ -1,0 +1,20 @@
+{
+  "id": 11,
+  "timestamp": "2025-07-03T23:30:43.211Z",
+  "topic": "fisica",
+  "question": "Como funcionam os campos magnéticos e elétricos?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.9317535269202443,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

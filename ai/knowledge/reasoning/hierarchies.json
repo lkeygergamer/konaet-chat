@@ -1,0 +1,12 @@
+{
+  "reasoning_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio reasoning",
+    "progression": "Como progredir através dos níveis"
+  }
+}

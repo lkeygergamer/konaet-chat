@@ -1,0 +1,9 @@
+{
+  "critical_thinking_application_1": {
+    "name": "Aplicação básica do domínio critical_thinking",
+    "description": "Descrição da aplicação",
+    "requirements": "Requisitos para a aplicação",
+    "benefits": "Benefícios da aplicação",
+    "challenges": "Desafios da aplicação"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "innovation_pattern_1": {
+    "description": "Padrão fundamental do domínio innovation",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "innovation_pattern_1_application"
+    ]
+  },
+  "innovation_pattern_2": {
+    "description": "Padrão avançado do domínio innovation",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "innovation_pattern_2_application"
+    ]
+  }
+}

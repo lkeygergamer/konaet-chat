@@ -1,0 +1,28 @@
+{
+  "machine_learning_rule_1": {
+    "description": "Regra fundamental do domínio machine_learning",
+    "conditions": [
+      "machine_learning_condition_1"
+    ],
+    "consequences": [
+      "machine_learning_consequence_1"
+    ],
+    "exceptions": [
+      "machine_learning_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "machine_learning_rule_2": {
+    "description": "Regra avançada do domínio machine_learning",
+    "conditions": [
+      "machine_learning_condition_2"
+    ],
+    "consequences": [
+      "machine_learning_consequence_2"
+    ],
+    "exceptions": [
+      "machine_learning_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

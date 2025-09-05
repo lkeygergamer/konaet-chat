@@ -1,0 +1,14 @@
+{
+  "experiences": [
+    {
+      "stimulus": "red color",
+      "description": "Describe what it feels like to see red.",
+      "category": "visual-qualia"
+    },
+    {
+      "stimulus": "sweet taste",
+      "description": "Describe what it feels like to taste something sweet.",
+      "category": "gustatory-qualia"
+    }
+  ]
+}

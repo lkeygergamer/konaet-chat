@@ -1,0 +1,92 @@
+{
+  "ingestor": {
+    "totalProcessed": 441,
+    "totalBytes": 2110613,
+    "sources": {
+      "wikipedia": 0,
+      "gutenberg": 6,
+      "arxiv": 315,
+      "github": 120
+    },
+    "lastUpdate": "2025-06-28T23:40:55.331Z"
+  },
+  "ingestion": {
+    "startTime": "2025-06-28T23:40:16.466Z",
+    "endTime": null,
+    "totalItems": 444,
+    "sources": {
+      "wikipedia": {
+        "count": 0,
+        "categories": [
+          "science",
+          "technology",
+          "philosophy",
+          "history",
+          "mathematics",
+          "physics",
+          "biology",
+          "chemistry",
+          "art",
+          "literature",
+          "psychology",
+          "sociology"
+        ]
+      },
+      "gutenberg": {
+        "count": 6,
+        "categories": [
+          "philosophy",
+          "science",
+          "literature",
+          "history",
+          "mathematics",
+          "physics",
+          "religion",
+          "politics"
+        ]
+      },
+      "arxiv": {
+        "count": 315,
+        "categories": [
+          "cs.AI",
+          "cs.LG",
+          "cs.CV",
+          "cs.NLP",
+          "physics",
+          "math",
+          "quant-ph",
+          "stat.ML"
+        ]
+      },
+      "github": {
+        "count": 120,
+        "languages": [
+          "javascript",
+          "python",
+          "java",
+          "cpp",
+          "go",
+          "rust",
+          "typescript",
+          "csharp",
+          "php",
+          "ruby"
+        ]
+      },
+      "stackoverflow": {
+        "count": 3,
+        "tags": [
+          "javascript",
+          "python",
+          "java",
+          "algorithm",
+          "machine-learning",
+          "database",
+          "api",
+          "web-development"
+        ]
+      }
+    },
+    "errors": []
+  }
+}

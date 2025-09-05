@@ -1,0 +1,12 @@
+{
+  "linguistics_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio linguistics",
+    "progression": "Como progredir através dos níveis"
+  }
+}

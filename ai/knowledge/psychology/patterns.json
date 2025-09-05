@@ -1,0 +1,18 @@
+{
+  "psychology_pattern_1": {
+    "description": "Padrão fundamental do domínio psychology",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "psychology_pattern_1_application"
+    ]
+  },
+  "psychology_pattern_2": {
+    "description": "Padrão avançado do domínio psychology",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "psychology_pattern_2_application"
+    ]
+  }
+}

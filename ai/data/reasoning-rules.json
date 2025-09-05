@@ -1,0 +1,37 @@
+{
+  "modus_ponens": {
+    "type": "deductive",
+    "pattern": "If P then Q, P, therefore Q",
+    "confidence": 1
+  },
+  "modus_tollens": {
+    "type": "deductive",
+    "pattern": "If P then Q, not Q, therefore not P",
+    "confidence": 1
+  },
+  "syllogism": {
+    "type": "deductive",
+    "pattern": "All A are B, All B are C, therefore All A are C",
+    "confidence": 1
+  },
+  "generalization": {
+    "type": "inductive",
+    "pattern": "Most observed A are B, therefore most A are B",
+    "confidence": 0.8
+  },
+  "analogy": {
+    "type": "inductive",
+    "pattern": "A is like B in ways X, Y, Z, B has property P, therefore A has property P",
+    "confidence": 0.7
+  },
+  "best_explanation": {
+    "type": "abductive",
+    "pattern": "P is observed, H would explain P, therefore H is likely true",
+    "confidence": 0.6
+  },
+  "causal_inference": {
+    "type": "causal",
+    "pattern": "A causes B, A occurred, therefore B will occur",
+    "confidence": 0.8
+  }
+}

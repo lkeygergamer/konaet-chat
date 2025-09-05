@@ -1,0 +1,573 @@
+<%- include('../layouts/main') %>
+
+<div class="settings-container">
+    <div class="settings-header">
+        <h1><i class="fas fa-cog"></i> Configurações</h1>
+        <p>Gerencie suas preferências e configurações da conta</p>
+    </div>
+
+    <div class="settings-content">
+        <!-- Navegação das configurações -->
+        <nav class="settings-nav">
+            <button class="nav-item active" data-tab="profile">
+                <i class="fas fa-user"></i>
+                <span>Perfil</span>
+            </button>
+            <button class="nav-item" data-tab="account">
+                <i class="fas fa-shield-alt"></i>
+                <span>Conta</span>
+            </button>
+            <button class="nav-item" data-tab="notifications">
+                <i class="fas fa-bell"></i>
+                <span>Notificações</span>
+            </button>
+            <button class="nav-item" data-tab="privacy">
+                <i class="fas fa-lock"></i>
+                <span>Privacidade</span>
+            </button>
+            <button class="nav-item" data-tab="appearance">
+                <i class="fas fa-palette"></i>
+                <span>Aparência</span>
+            </button>
+            <button class="nav-item" data-tab="advanced">
+                <i class="fas fa-tools"></i>
+                <span>Avançado</span>
+            </button>
+        </nav>
+
+        <!-- Conteúdo das configurações -->
+        <div class="settings-panels">
+            <!-- Painel de Perfil -->
+            <div class="settings-panel active" id="profile-panel">
+                <div class="panel-header">
+                    <h2>Informações do Perfil</h2>
+                    <p>Atualize suas informações pessoais</p>
+                </div>
+
+                <form class="settings-form" id="profile-form">
+                    <div class="avatar-section">
+                        <div class="avatar-preview">
+                            <img src="<%= user?.avatar || '/images/default-avatar.png' %>" alt="Avatar" id="avatar-preview">
+                            <div class="avatar-overlay">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                        </div>
+                        <input type="file" id="avatar-input" accept="image/*" style="display: none;">
+                        <button type="button" class="btn btn-secondary" id="change-avatar-btn">
+                            <i class="fas fa-upload"></i> Alterar Avatar
+                        </button>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="firstName">Nome</label>
+                        <input type="text" id="firstName" name="firstName" value="<%= user?.firstName || '' %>" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Sobrenome</label>
+                        <input type="text" id="lastName" name="lastName" value="<%= user?.lastName || '' %>" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Nome de usuário</label>
+                        <input type="text" id="username" name="username" value="<%= user?.username || '' %>" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bio">Biografia</label>
+                        <textarea id="bio" name="bio" rows="3" placeholder="Conte um pouco sobre você..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="status">Status</label>
+                        <select id="status" name="status">
+                            <option value="online" <%= user?.status === 'online' ? 'selected' : '' %>>Online</option>
+                            <option value="away" <%= user?.status === 'away' ? 'selected' : '' %>>Ausente</option>
+                            <option value="busy" <%= user?.status === 'busy' ? 'selected' : '' %>>Ocupado</option>
+                            <option value="offline" <%= user?.status === 'offline' ? 'selected' : '' %>>Offline</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Salvar Alterações
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Painel de Conta -->
+            <div class="settings-panel" id="account-panel">
+                <div class="panel-header">
+                    <h2>Configurações da Conta</h2>
+                    <p>Gerencie suas credenciais e segurança</p>
+                </div>
+
+                <form class="settings-form" id="account-form">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" value="<%= user?.email || '' %>" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="currentPassword">Senha Atual</label>
+                        <input type="password" id="currentPassword" name="currentPassword" placeholder="Digite sua senha atual">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newPassword">Nova Senha</label>
+                        <input type="password" id="newPassword" name="newPassword" placeholder="Digite a nova senha">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirmar Nova Senha</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirme a nova senha">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-key"></i> Atualizar Senha
+                        </button>
+                    </div>
+                </form>
+
+                <div class="danger-zone">
+                    <h3>Zona de Perigo</h3>
+                    <p>Ações irreversíveis para sua conta</p>
+                    
+                    <div class="danger-actions">
+                        <button class="btn btn-danger" id="delete-account-btn">
+                            <i class="fas fa-trash"></i> Excluir Conta
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Painel de Notificações -->
+            <div class="settings-panel" id="notifications-panel">
+                <div class="panel-header">
+                    <h2>Configurações de Notificações</h2>
+                    <p>Controle como e quando você recebe notificações</p>
+                </div>
+
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="notify-messages" checked>
+                            <span class="checkmark"></span>
+                            Notificações de mensagens
+                        </label>
+                        <p class="form-help">Receber notificações quando alguém enviar uma mensagem</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="notify-mentions" checked>
+                            <span class="checkmark"></span>
+                            Menções em canais
+                        </label>
+                        <p class="form-help">Notificações quando você for mencionado em um canal</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="notify-friend-requests" checked>
+                            <span class="checkmark"></span>
+                            Solicitações de amizade
+                        </label>
+                        <p class="form-help">Notificações de novas solicitações de amizade</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="notify-sound" checked>
+                            <span class="checkmark"></span>
+                            Som de notificação
+                        </label>
+                        <p class="form-help">Reproduzir som quando receber notificações</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="notify-desktop" checked>
+                            <span class="checkmark"></span>
+                            Notificações do desktop
+                        </label>
+                        <p class="form-help">Mostrar notificações no sistema operacional</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notification-sound">Som de Notificação</label>
+                        <select id="notification-sound">
+                            <option value="default">Padrão</option>
+                            <option value="chime">Sino</option>
+                            <option value="ding">Ding</option>
+                            <option value="pop">Pop</option>
+                        </select>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" id="save-notifications-btn">
+                            <i class="fas fa-save"></i> Salvar Preferências
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Painel de Privacidade -->
+            <div class="settings-panel" id="privacy-panel">
+                <div class="panel-header">
+                    <h2>Configurações de Privacidade</h2>
+                    <p>Controle quem pode ver suas informações</p>
+                </div>
+
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label for="profile-visibility">Visibilidade do Perfil</label>
+                        <select id="profile-visibility">
+                            <option value="public">Público</option>
+                            <option value="friends">Apenas Amigos</option>
+                            <option value="private">Privado</option>
+                        </select>
+                        <p class="form-help">Quem pode ver seu perfil e informações</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="online-status">Status Online</label>
+                        <select id="online-status">
+                            <option value="everyone">Todos</option>
+                            <option value="friends">Apenas Amigos</option>
+                            <option value="nobody">Ninguém</option>
+                        </select>
+                        <p class="form-help">Quem pode ver quando você está online</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="show-last-seen" checked>
+                            <span class="checkmark"></span>
+                            Mostrar último acesso
+                        </label>
+                        <p class="form-help">Permitir que outros vejam quando você esteve online pela última vez</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="allow-friend-requests" checked>
+                            <span class="checkmark"></span>
+                            Permitir solicitações de amizade
+                        </label>
+                        <p class="form-help">Permitir que outros usuários enviem solicitações de amizade</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="show-typing-indicator" checked>
+                            <span class="checkmark"></span>
+                            Mostrar indicador de digitação
+                        </label>
+                        <p class="form-help">Mostrar quando você está digitando uma mensagem</p>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" id="save-privacy-btn">
+                            <i class="fas fa-save"></i> Salvar Configurações
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Painel de Aparência -->
+            <div class="settings-panel" id="appearance-panel">
+                <div class="panel-header">
+                    <h2>Configurações de Aparência</h2>
+                    <p>Personalize a aparência da interface</p>
+                </div>
+
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label for="theme">Tema</label>
+                        <select id="theme">
+                            <option value="light">Claro</option>
+                            <option value="dark">Escuro</option>
+                            <option value="auto">Automático</option>
+                        </select>
+                        <p class="form-help">Escolha entre tema claro, escuro ou automático</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="font-size">Tamanho da Fonte</label>
+                        <select id="font-size">
+                            <option value="small">Pequeno</option>
+                            <option value="medium" selected>Médio</option>
+                            <option value="large">Grande</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="accent-color">Cor de Destaque</label>
+                        <div class="color-picker">
+                            <input type="color" id="accent-color" value="#6366f1">
+                            <span class="color-preview" id="color-preview"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="compact-mode">
+                            <span class="checkmark"></span>
+                            Modo compacto
+                        </label>
+                        <p class="form-help">Reduzir espaçamentos para mostrar mais conteúdo</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="show-avatars" checked>
+                            <span class="checkmark"></span>
+                            Mostrar avatares
+                        </label>
+                        <p class="form-help">Exibir avatares dos usuários nas conversas</p>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" id="save-appearance-btn">
+                            <i class="fas fa-save"></i> Aplicar Configurações
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="reset-appearance-btn">
+                            <i class="fas fa-undo"></i> Restaurar Padrão
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Painel Avançado -->
+            <div class="settings-panel" id="advanced-panel">
+                <div class="panel-header">
+                    <h2>Configurações Avançadas</h2>
+                    <p>Configurações técnicas e de desenvolvimento</p>
+                </div>
+
+                <div class="settings-form">
+                    <div class="form-group">
+                        <label for="language">Idioma</label>
+                        <select id="language">
+                            <option value="pt-BR" selected>Português (Brasil)</option>
+                            <option value="en-US">English (US)</option>
+                            <option value="es-ES">Español</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timezone">Fuso Horário</label>
+                        <select id="timezone">
+                            <option value="America/Sao_Paulo" selected>Brasília (GMT-3)</option>
+                            <option value="America/New_York">Nova York (GMT-5)</option>
+                            <option value="Europe/London">Londres (GMT+0)</option>
+                            <option value="Asia/Tokyo">Tóquio (GMT+9)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="debug-mode">
+                            <span class="checkmark"></span>
+                            Modo de depuração
+                        </label>
+                        <p class="form-help">Ativar logs detalhados para desenvolvimento</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="analytics" checked>
+                            <span class="checkmark"></span>
+                            Análise de uso
+                        </label>
+                        <p class="form-help">Permitir coleta de dados para melhorar o serviço</p>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" id="save-advanced-btn">
+                            <i class="fas fa-save"></i> Salvar Configurações
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="export-settings-btn">
+                            <i class="fas fa-download"></i> Exportar Configurações
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="import-settings-btn">
+                            <i class="fas fa-upload"></i> Importar Configurações
+                        </button>
+                    </div>
+                </div>
+
+                <div class="system-info">
+                    <h3>Informações do Sistema</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Versão:</span>
+                            <span class="info-value">1.0.0</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Navegador:</span>
+                            <span class="info-value" id="browser-info">-</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Sistema:</span>
+                            <span class="info-value" id="os-info">-</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Resolução:</span>
+                            <span class="info-value" id="resolution-info">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Navegação entre painéis
+    const navItems = document.querySelectorAll('.nav-item');
+    const panels = document.querySelectorAll('.settings-panel');
+
+    navItems.forEach(item => {
+        item.addEventListener('click', function() {
+            const targetTab = this.dataset.tab;
+            
+            // Remover classe ativa de todos os itens
+            navItems.forEach(nav => nav.classList.remove('active'));
+            panels.forEach(panel => panel.classList.remove('active'));
+            
+            // Adicionar classe ativa ao item clicado
+            this.classList.add('active');
+            document.getElementById(`${targetTab}-panel`).classList.add('active');
+        });
+    });
+
+    // Upload de avatar
+    const avatarInput = document.getElementById('avatar-input');
+    const avatarPreview = document.getElementById('avatar-preview');
+    const changeAvatarBtn = document.getElementById('change-avatar-btn');
+
+    changeAvatarBtn.addEventListener('click', () => {
+        avatarInput.click();
+    });
+
+    avatarInput.addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                avatarPreview.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+    });
+
+    // Formulário de perfil
+    const profileForm = document.getElementById('profile-form');
+    profileForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(this);
+        // Aqui você implementaria a lógica para salvar os dados
+        showToast('Perfil atualizado com sucesso!', 'success');
+    });
+
+    // Formulário de conta
+    const accountForm = document.getElementById('account-form');
+    accountForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const newPassword = document.getElementById('newPassword').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+        
+        if (newPassword && newPassword !== confirmPassword) {
+            showToast('As senhas não coincidem!', 'error');
+            return;
+        }
+        
+        // Aqui você implementaria a lógica para atualizar a senha
+        showToast('Senha atualizada com sucesso!', 'success');
+        this.reset();
+    });
+
+    // Botões de ação
+    document.getElementById('save-notifications-btn').addEventListener('click', function() {
+        showToast('Preferências de notificação salvas!', 'success');
+    });
+
+    document.getElementById('save-privacy-btn').addEventListener('click', function() {
+        showToast('Configurações de privacidade salvas!', 'success');
+    });
+
+    document.getElementById('save-appearance-btn').addEventListener('click', function() {
+        showToast('Configurações de aparência aplicadas!', 'success');
+    });
+
+    document.getElementById('save-advanced-btn').addEventListener('click', function() {
+        showToast('Configurações avançadas salvas!', 'success');
+    });
+
+    // Botão de excluir conta
+    document.getElementById('delete-account-btn').addEventListener('click', function() {
+        if (confirm('Tem certeza que deseja excluir sua conta? Esta ação não pode ser desfeita.')) {
+            // Aqui você implementaria a lógica para excluir a conta
+            showToast('Conta excluída com sucesso!', 'success');
+            setTimeout(() => {
+                window.location.href = '/auth/login';
+            }, 2000);
+        }
+    });
+
+    // Color picker
+    const accentColor = document.getElementById('accent-color');
+    const colorPreview = document.getElementById('color-preview');
+    
+    accentColor.addEventListener('change', function() {
+        colorPreview.style.backgroundColor = this.value;
+    });
+
+    // Informações do sistema
+    function updateSystemInfo() {
+        document.getElementById('browser-info').textContent = navigator.userAgent;
+        document.getElementById('os-info').textContent = navigator.platform;
+        document.getElementById('resolution-info').textContent = `${screen.width}x${screen.height}`;
+    }
+    updateSystemInfo();
+
+    // Função para mostrar toast
+    function showToast(message, type = 'info') {
+        const toast = document.createElement('div');
+        toast.className = `toast ${type}`;
+        toast.innerHTML = `
+            <div class="toast-header">
+                <span class="toast-title">${type.charAt(0).toUpperCase() + type.slice(1)}</span>
+                <button class="toast-close">&times;</button>
+            </div>
+            <div class="toast-message">${message}</div>
+        `;
+        
+        document.body.appendChild(toast);
+        
+        setTimeout(() => {
+            toast.classList.add('show');
+        }, 100);
+        
+        setTimeout(() => {
+            toast.classList.remove('show');
+            setTimeout(() => {
+                document.body.removeChild(toast);
+            }, 300);
+        }, 3000);
+        
+        toast.querySelector('.toast-close').addEventListener('click', () => {
+            toast.classList.remove('show');
+            setTimeout(() => {
+                document.body.removeChild(toast);
+            }, 300);
+        });
+    }
+});
+</script> 

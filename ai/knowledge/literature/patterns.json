@@ -1,0 +1,18 @@
+{
+  "literature_pattern_1": {
+    "description": "Padrão fundamental do domínio literature",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "literature_pattern_1_application"
+    ]
+  },
+  "literature_pattern_2": {
+    "description": "Padrão avançado do domínio literature",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "literature_pattern_2_application"
+    ]
+  }
+}

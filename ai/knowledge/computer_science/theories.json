@@ -1,0 +1,9 @@
+{
+  "computer_science_theory_1": {
+    "name": "Teoria fundamental do domínio computer_science",
+    "description": "Descrição da teoria",
+    "evidence": "Evidências que suportam a teoria",
+    "predictions": "Predições da teoria",
+    "limitations": "Limitações da teoria"
+  }
+}

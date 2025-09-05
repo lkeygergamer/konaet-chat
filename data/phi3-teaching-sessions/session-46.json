@@ -1,0 +1,20 @@
+{
+  "id": 46,
+  "timestamp": "2025-07-03T23:31:20.377Z",
+  "topic": "etica",
+  "question": "Qual é o papel da virtude na ética contemporânea?",
+  "phi3Response": {
+    "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+    "confidence": 0.8721012802020138,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "este",
+    "exemplo",
+    "clássico",
+    "ética",
+    "aplicada"
+  ],
+  "reasoningPattern": "exemplo"
+}

@@ -1,0 +1,18 @@
+{
+  "philosophy_pattern_1": {
+    "description": "Padrão fundamental do domínio philosophy",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "philosophy_pattern_1_application"
+    ]
+  },
+  "philosophy_pattern_2": {
+    "description": "Padrão avançado do domínio philosophy",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "philosophy_pattern_2_application"
+    ]
+  }
+}

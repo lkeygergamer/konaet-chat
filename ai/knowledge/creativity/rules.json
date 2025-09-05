@@ -1,0 +1,28 @@
+{
+  "creativity_rule_1": {
+    "description": "Regra fundamental do domínio creativity",
+    "conditions": [
+      "creativity_condition_1"
+    ],
+    "consequences": [
+      "creativity_consequence_1"
+    ],
+    "exceptions": [
+      "creativity_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "creativity_rule_2": {
+    "description": "Regra avançada do domínio creativity",
+    "conditions": [
+      "creativity_condition_2"
+    ],
+    "consequences": [
+      "creativity_consequence_2"
+    ],
+    "exceptions": [
+      "creativity_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

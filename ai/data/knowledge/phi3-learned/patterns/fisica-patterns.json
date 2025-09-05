@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "fisica",
+    "confidence": 0.9317535269202443,
+    "learnedAt": "2025-07-03T23:30:43.210Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "fisica",
+    "confidence": 0.886370267232209,
+    "learnedAt": "2025-07-03T23:30:44.221Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "fisica",
+    "confidence": 0.8804465669748892,
+    "learnedAt": "2025-07-03T23:30:45.254Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "fisica",
+    "confidence": 0.9266404298940972,
+    "learnedAt": "2025-07-03T23:30:46.262Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "fisica",
+    "confidence": 0.9425756993601646,
+    "learnedAt": "2025-07-03T23:30:47.273Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "fisica",
+    "confidence": 0.8873065809824272,
+    "learnedAt": "2025-07-03T23:30:48.275Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "fisica",
+    "confidence": 0.9187910702727791,
+    "learnedAt": "2025-07-03T23:30:49.292Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "fisica",
+    "confidence": 0.9086735728250563,
+    "learnedAt": "2025-07-03T23:30:50.294Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "fisica",
+    "confidence": 0.9440300931299355,
+    "learnedAt": "2025-07-03T23:30:51.310Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "fisica",
+    "confidence": 0.8767804485241484,
+    "learnedAt": "2025-07-03T23:30:52.328Z"
+  }
+]

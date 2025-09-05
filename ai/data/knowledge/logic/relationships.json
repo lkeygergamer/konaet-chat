@@ -1,0 +1,5 @@
+{
+  "implication": "P -> Q significa \"se P então Q\"",
+  "equivalence": "P <-> Q significa \"P se e somente se Q\"",
+  "conjunction": "P && Q significa \"P e Q\""
+}

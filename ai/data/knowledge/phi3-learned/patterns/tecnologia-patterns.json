@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.8943934553974691,
+    "learnedAt": "2025-07-03T23:32:18.907Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.9331748650693017,
+    "learnedAt": "2025-07-03T23:32:19.918Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "tecnologia",
+    "confidence": 0.8697171054761428,
+    "learnedAt": "2025-07-03T23:32:21.001Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.939551858146418,
+    "learnedAt": "2025-07-03T23:32:22.004Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.8607691335735259,
+    "learnedAt": "2025-07-03T23:32:23.054Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "tecnologia",
+    "confidence": 0.8861209050095635,
+    "learnedAt": "2025-07-03T23:32:24.071Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "tecnologia",
+    "confidence": 0.8905766976155879,
+    "learnedAt": "2025-07-03T23:32:25.089Z"
+  },
+  {
+    "pattern": "definição",
+    "topic": "tecnologia",
+    "confidence": 0.8566019024191348,
+    "learnedAt": "2025-07-03T23:32:26.106Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.8728107224602428,
+    "learnedAt": "2025-07-03T23:32:27.131Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "tecnologia",
+    "confidence": 0.8599979910594041,
+    "learnedAt": "2025-07-03T23:32:28.143Z"
+  }
+]

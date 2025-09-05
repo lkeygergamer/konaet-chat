@@ -1,0 +1,54 @@
+{
+  "history_fundamental": {
+    "definition": "Conceito fundamental do domínio history",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "history_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "history_advanced"
+    ]
+  },
+  "history_advanced": {
+    "definition": "Conceito avançado do domínio history",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "history_complex_application"
+    ],
+    "prerequisites": [
+      "history_fundamental"
+    ],
+    "related_concepts": [
+      "history_expert"
+    ]
+  },
+  "history_expert": {
+    "definition": "Conceito de nível expert do domínio history",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "history_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "history_advanced"
+    ],
+    "related_concepts": [
+      "history_revolutionary"
+    ]
+  },
+  "history_revolutionary": {
+    "definition": "Conceito revolucionário do domínio history",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "history_future_application"
+    ],
+    "prerequisites": [
+      "history_expert"
+    ],
+    "related_concepts": []
+  }
+}

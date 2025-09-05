@@ -1,0 +1,20 @@
+{
+  "id": 92,
+  "timestamp": "2025-07-03T23:32:09.113Z",
+  "topic": "comunicacao",
+  "question": "O que é a mente e como ela se relaciona com o corpo?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.8858166070698368,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

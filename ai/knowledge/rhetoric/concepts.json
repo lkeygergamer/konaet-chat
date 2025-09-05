@@ -1,0 +1,54 @@
+{
+  "rhetoric_fundamental": {
+    "definition": "Conceito fundamental do domínio rhetoric",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "rhetoric_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "rhetoric_advanced"
+    ]
+  },
+  "rhetoric_advanced": {
+    "definition": "Conceito avançado do domínio rhetoric",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "rhetoric_complex_application"
+    ],
+    "prerequisites": [
+      "rhetoric_fundamental"
+    ],
+    "related_concepts": [
+      "rhetoric_expert"
+    ]
+  },
+  "rhetoric_expert": {
+    "definition": "Conceito de nível expert do domínio rhetoric",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "rhetoric_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "rhetoric_advanced"
+    ],
+    "related_concepts": [
+      "rhetoric_revolutionary"
+    ]
+  },
+  "rhetoric_revolutionary": {
+    "definition": "Conceito revolucionário do domínio rhetoric",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "rhetoric_future_application"
+    ],
+    "prerequisites": [
+      "rhetoric_expert"
+    ],
+    "related_concepts": []
+  }
+}

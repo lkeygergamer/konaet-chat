@@ -1,0 +1,18 @@
+{
+  "economics_pattern_1": {
+    "description": "Padrão fundamental do domínio economics",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "economics_pattern_1_application"
+    ]
+  },
+  "economics_pattern_2": {
+    "description": "Padrão avançado do domínio economics",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "economics_pattern_2_application"
+    ]
+  }
+}

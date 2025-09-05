@@ -1,0 +1,20 @@
+{
+  "id": 55,
+  "timestamp": "2025-07-03T23:31:30.519Z",
+  "topic": "logica",
+  "question": "Como a linguagem molda nossa compreensão do mundo?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.9051704488974663,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

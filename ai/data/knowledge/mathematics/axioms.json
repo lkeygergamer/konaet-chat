@@ -1,0 +1,5 @@
+{
+  "reflexive": "a = a",
+  "symmetric": "Se a = b, então b = a",
+  "transitive": "Se a = b e b = c, então a = c"
+}

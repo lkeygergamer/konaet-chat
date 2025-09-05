@@ -1,0 +1,20 @@
+{
+  "id": 45,
+  "timestamp": "2025-07-03T23:31:19.374Z",
+  "topic": "etica",
+  "question": "Como a ética pode ser ensinada e aprendida?",
+  "phi3Response": {
+    "answer": "A resposta correta nem sempre é óbvia, mas podemos usar princípios éticos para guiar nossa análise...",
+    "confidence": 0.8517246153986489,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "resposta",
+    "correta",
+    "sempre",
+    "óbvia,",
+    "podemos"
+  ],
+  "reasoningPattern": "geral"
+}

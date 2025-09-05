@@ -1,0 +1,13 @@
+{
+  "images": [
+    {
+      "path": "person.jpg",
+      "objects": [
+        "person"
+      ],
+      "captions": [
+        "A person standing"
+      ]
+    }
+  ]
+}

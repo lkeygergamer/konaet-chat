@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.8505444676207545,
+    "learnedAt": "2025-07-03T23:31:47.057Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.9374727982652571,
+    "learnedAt": "2025-07-03T23:31:48.102Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.877137407195097,
+    "learnedAt": "2025-07-03T23:31:49.104Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.9337580708613222,
+    "learnedAt": "2025-07-03T23:31:50.121Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.8543937788244637,
+    "learnedAt": "2025-07-03T23:31:51.137Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "resolucao_problemas",
+    "confidence": 0.8919192156782206,
+    "learnedAt": "2025-07-03T23:31:52.206Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.8515722459089926,
+    "learnedAt": "2025-07-03T23:31:53.208Z"
+  },
+  {
+    "pattern": "exemplo",
+    "topic": "resolucao_problemas",
+    "confidence": 0.9435296183797759,
+    "learnedAt": "2025-07-03T23:31:54.224Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.8926915100818302,
+    "learnedAt": "2025-07-03T23:31:55.275Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "resolucao_problemas",
+    "confidence": 0.9269268579810831,
+    "learnedAt": "2025-07-03T23:31:56.278Z"
+  }
+]

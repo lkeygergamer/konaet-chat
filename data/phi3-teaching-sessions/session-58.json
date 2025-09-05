@@ -1,0 +1,20 @@
+{
+  "id": 58,
+  "timestamp": "2025-07-03T23:31:33.604Z",
+  "topic": "logica",
+  "question": "Como a ética pode ser fundamentada racionalmente?",
+  "phi3Response": {
+    "answer": "Este é um exemplo clássico de como a ética aplicada pode nos ajudar a tomar decisões difíceis...",
+    "confidence": 0.9447035814554167,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "etica"
+  },
+  "concepts": [
+    "este",
+    "exemplo",
+    "clássico",
+    "ética",
+    "aplicada"
+  ],
+  "reasoningPattern": "exemplo"
+}

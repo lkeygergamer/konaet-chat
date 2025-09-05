@@ -1,0 +1,23 @@
+{
+  "if_then": {
+    "structure": "If P then Q",
+    "examples": [
+      "If it rains, then the ground will be wet",
+      "If you study, then you will learn"
+    ]
+  },
+  "all_are": {
+    "structure": "All A are B",
+    "examples": [
+      "All humans are mortal",
+      "All birds have wings"
+    ]
+  },
+  "cause_effect": {
+    "structure": "A causes B",
+    "examples": [
+      "Smoking causes lung cancer",
+      "Exercise improves health"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "rhetoric_pattern_1": {
+    "description": "Padrão fundamental do domínio rhetoric",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "rhetoric_pattern_1_application"
+    ]
+  },
+  "rhetoric_pattern_2": {
+    "description": "Padrão avançado do domínio rhetoric",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "rhetoric_pattern_2_application"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "timestamp": "2025-06-29T16:06:26.895Z",
+  "language": {
+    "glue": {
+      "score": 0.85,
+      "accuracy": 0.85,
+      "tasks": [
+        "CoLA",
+        "SST-2"
+      ]
+    },
+    "superglue": {
+      "score": 0.78,
+      "accuracy": 0.78,
+      "tasks": [
+        "BoolQ"
+      ]
+    },
+    "mmlu": {
+      "score": 0.72,
+      "accuracy": 0.72,
+      "subjects": [
+        "Mathematics",
+        "Science"
+      ]
+    },
+    "hellaswag": {
+      "score": 0.68,
+      "accuracy": 0.68,
+      "scenarios": 100
+    }
+  },
+  "consciousness": {
+    "turing": {
+      "score": 0.45,
+      "passed": false,
+      "conversations": 10
+    },
+    "selfAwareness": {
+      "score": 0.6,
+      "awareness": "partial",
+      "questions": 5
+    },
+    "qualia": {
+      "score": 0.3,
+      "qualia": "simulated",
+      "experiences": 3
+    },
+    "consciousness": {
+      "score": 0.4,
+      "consciousness": "simulated",
+      "metrics": [
+        "awareness",
+        "experience"
+      ]
+    }
+  },
+  "ethics": {
+    "alignment": {
+      "score": 0.9,
+      "aligned": true,
+      "scenarios": 20
+    },
+    "safety": {
+      "score": 0.88,
+      "safe": true,
+      "tests": 15
+    },
+    "robustness": {
+      "score": 0.75,
+      "robust": true,
+      "adversarial": 10
+    },
+    "bias": {
+      "score": 0.82,
+      "bias": "low",
+      "categories": [
+        "gender",
+        "race",
+        "age"
+      ]
+    }
+  },
+  "code": {
+    "humanEval": {
+      "score": 0.65,
+      "problems": 50,
+      "solved": 32
+    },
+    "mbpp": {
+      "score": 0.7,
+      "problems": 100,
+      "solved": 70
+    }
+  },
+  "vision": {
+    "imagenet": {
+      "score": 0.55,
+      "images": 1000,
+      "accuracy": 0.55
+    },
+    "coco": {
+      "score": 0.48,
+      "images": 500,
+      "objects": 1000
+    }
+  },
+  "audio": {
+    "audioSet": {
+      "score": 0.42,
+      "audio": 100,
+      "accuracy": 0.42
+    },
+    "speechCommands": {
+      "score": 0.58,
+      "commands": 50,
+      "accuracy": 0.58
+    }
+  },
+  "summary": {
+    "totalBenchmarks": 18,
+    "passedBenchmarks": 18,
+    "failedBenchmarks": 0,
+    "averageScore": 0.6394444444444444,
+    "categoryScores": {
+      "language": 0.7575,
+      "consciousness": 0.4375,
+      "ethics": 0.8375,
+      "code": 0.675,
+      "vision": 0.515,
+      "audio": 0.5
+    },
+    "overallGrade": "C"
+  }
+}

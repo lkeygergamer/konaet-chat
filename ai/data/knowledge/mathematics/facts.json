@@ -1,0 +1,5 @@
+{
+  "commutative_property": "a + b = b + a",
+  "associative_property": "(a + b) + c = a + (b + c)",
+  "distributive_property": "a * (b + c) = a * b + a * c"
+}

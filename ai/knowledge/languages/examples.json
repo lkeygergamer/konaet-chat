@@ -1,0 +1,24 @@
+{
+  "languages_example_1": {
+    "description": "Exemplo básico do domínio languages",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "languages_example_1_variation_1"
+    ],
+    "applications": [
+      "languages_application_1"
+    ]
+  },
+  "languages_example_2": {
+    "description": "Exemplo avançado do domínio languages",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "languages_example_2_variation_1"
+    ],
+    "applications": [
+      "languages_application_2"
+    ]
+  }
+}

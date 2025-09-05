@@ -1,0 +1,20 @@
+{
+  "id": 21,
+  "timestamp": "2025-07-03T23:30:53.414Z",
+  "topic": "programacao",
+  "question": "Como implementar estruturas de dados como árvores e grafos?",
+  "phi3Response": {
+    "answer": "Esta questão filosófica nos leva a refletir sobre a natureza fundamental da realidade e do conhecimento...",
+    "confidence": 0.9020025245987882,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "questão",
+    "filosófica",
+    "leva",
+    "refletir"
+  ],
+  "reasoningPattern": "geral"
+}

@@ -1,0 +1,9 @@
+{
+  "commands": [
+    {
+      "audio": "yes.wav",
+      "command": "yes",
+      "category": "affirmation"
+    }
+  ]
+}

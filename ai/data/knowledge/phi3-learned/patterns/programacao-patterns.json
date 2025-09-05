@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.9020025245987882,
+    "learnedAt": "2025-07-03T23:30:53.414Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.8526858101342006,
+    "learnedAt": "2025-07-03T23:30:54.429Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.9342819870202255,
+    "learnedAt": "2025-07-03T23:30:55.883Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "programacao",
+    "confidence": 0.8564236473500672,
+    "learnedAt": "2025-07-03T23:30:57.252Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.8895750766310994,
+    "learnedAt": "2025-07-03T23:30:58.535Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.8591048688911953,
+    "learnedAt": "2025-07-03T23:30:59.552Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.9363211452632079,
+    "learnedAt": "2025-07-03T23:31:00.569Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "programacao",
+    "confidence": 0.9402485498676691,
+    "learnedAt": "2025-07-03T23:31:01.572Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.9272569136788228,
+    "learnedAt": "2025-07-03T23:31:02.588Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "programacao",
+    "confidence": 0.872565040641846,
+    "learnedAt": "2025-07-03T23:31:03.590Z"
+  }
+]

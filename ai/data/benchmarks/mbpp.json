@@ -1,0 +1,9 @@
+{
+  "problems": [
+    {
+      "problem": "Create a function to reverse a string.",
+      "solution": "def reverse_string(s): return s[::-1]",
+      "category": "string-manipulation"
+    }
+  ]
+}

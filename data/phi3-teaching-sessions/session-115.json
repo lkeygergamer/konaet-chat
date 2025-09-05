@@ -1,0 +1,20 @@
+{
+  "id": 115,
+  "timestamp": "2025-07-03T23:32:34.099Z",
+  "topic": "ciencia",
+  "question": "Como a linguagem molda nossa compreensão do mundo?",
+  "phi3Response": {
+    "answer": "O raciocínio filosófico requer que consideremos múltiplas perspectivas e questionemos nossas premissas...",
+    "confidence": 0.86735959962679,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "raciocínio",
+    "filosófico",
+    "requer",
+    "consideremos",
+    "múltiplas"
+  ],
+  "reasoningPattern": "geral"
+}

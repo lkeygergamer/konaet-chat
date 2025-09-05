@@ -1,0 +1,20 @@
+{
+  "id": 20,
+  "timestamp": "2025-07-03T23:30:52.328Z",
+  "topic": "fisica",
+  "question": "Qual é o papel da entropia na segunda lei da termodinâmica?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.8767804485241484,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

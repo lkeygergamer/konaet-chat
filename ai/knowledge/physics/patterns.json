@@ -1,0 +1,18 @@
+{
+  "physics_pattern_1": {
+    "description": "Padrão fundamental do domínio physics",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "physics_pattern_1_application"
+    ]
+  },
+  "physics_pattern_2": {
+    "description": "Padrão avançado do domínio physics",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "physics_pattern_2_application"
+    ]
+  }
+}

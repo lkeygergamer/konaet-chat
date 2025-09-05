@@ -1,0 +1,54 @@
+{
+  "machine_learning_fundamental": {
+    "definition": "Conceito fundamental do domínio machine_learning",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "machine_learning_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "machine_learning_advanced"
+    ]
+  },
+  "machine_learning_advanced": {
+    "definition": "Conceito avançado do domínio machine_learning",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "machine_learning_complex_application"
+    ],
+    "prerequisites": [
+      "machine_learning_fundamental"
+    ],
+    "related_concepts": [
+      "machine_learning_expert"
+    ]
+  },
+  "machine_learning_expert": {
+    "definition": "Conceito de nível expert do domínio machine_learning",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "machine_learning_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "machine_learning_advanced"
+    ],
+    "related_concepts": [
+      "machine_learning_revolutionary"
+    ]
+  },
+  "machine_learning_revolutionary": {
+    "definition": "Conceito revolucionário do domínio machine_learning",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "machine_learning_future_application"
+    ],
+    "prerequisites": [
+      "machine_learning_expert"
+    ],
+    "related_concepts": []
+  }
+}

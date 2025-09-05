@@ -1,0 +1,32 @@
+[
+  {
+    "question": "O que é inteligência artificial?",
+    "answer": "Inteligência Artificial (IA) é a simulação de inteligência humana em máquinas. Inclui machine learning, deep learning, processamento de linguagem natural e visão computacional. Aplicações: assistentes virtuais, diagnósticos médicos, veículos autônomos.",
+    "confidence": 0.98,
+    "source": "realistic-phi3-simulation"
+  },
+  {
+    "question": "Como funciona a mecânica quântica?",
+    "answer": "A mecânica quântica descreve o comportamento da matéria em escalas atômicas. Principais conceitos: dualidade onda-partícula, princípio da incerteza, superposição quântica e entrelaçamento. Aplicações: lasers, computação quântica, criptografia.",
+    "confidence": 0.97,
+    "source": "realistic-phi3-simulation"
+  },
+  {
+    "question": "Explique programação orientada a objetos",
+    "answer": "POO é um paradigma baseado em objetos que contêm dados e código. Conceitos: classes, objetos, encapsulamento, herança, polimorfismo. Benefícios: reutilização, manutenibilidade, escalabilidade. Usada em Java, C++, Python, C#.",
+    "confidence": 0.96,
+    "source": "realistic-phi3-simulation"
+  },
+  {
+    "question": "O que é epistemologia?",
+    "answer": "Epistemologia estuda a natureza, origem e validade do conhecimento. Questões: o que é conhecimento, como o adquirimos, quais são os limites. Teorias: empirismo, racionalismo, construtivismo. Fundamental para ciência e filosofia.",
+    "confidence": 0.95,
+    "source": "realistic-phi3-simulation"
+  },
+  {
+    "question": "Como funciona blockchain?",
+    "answer": "Blockchain é um registro distribuído imutável de transações. Características: descentralização, transparência, segurança criptográfica. Componentes: blocos, hash, mineração, smart contracts. Aplicações: criptomoedas, contratos inteligentes.",
+    "confidence": 0.94,
+    "source": "realistic-phi3-simulation"
+  }
+]

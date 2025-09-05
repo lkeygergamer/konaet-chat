@@ -1,0 +1,54 @@
+{
+  "economics_fundamental": {
+    "definition": "Conceito fundamental do domínio economics",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "economics_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "economics_advanced"
+    ]
+  },
+  "economics_advanced": {
+    "definition": "Conceito avançado do domínio economics",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "economics_complex_application"
+    ],
+    "prerequisites": [
+      "economics_fundamental"
+    ],
+    "related_concepts": [
+      "economics_expert"
+    ]
+  },
+  "economics_expert": {
+    "definition": "Conceito de nível expert do domínio economics",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "economics_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "economics_advanced"
+    ],
+    "related_concepts": [
+      "economics_revolutionary"
+    ]
+  },
+  "economics_revolutionary": {
+    "definition": "Conceito revolucionário do domínio economics",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "economics_future_application"
+    ],
+    "prerequisites": [
+      "economics_expert"
+    ],
+    "related_concepts": []
+  }
+}

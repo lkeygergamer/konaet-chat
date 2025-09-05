@@ -1,0 +1,18 @@
+{
+  "theater_pattern_1": {
+    "description": "Padrão fundamental do domínio theater",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "theater_pattern_1_application"
+    ]
+  },
+  "theater_pattern_2": {
+    "description": "Padrão avançado do domínio theater",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "theater_pattern_2_application"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "modus_ponens": "Se P então Q, e P é verdadeiro, então Q é verdadeiro",
+  "modus_tollens": "Se P então Q, e Q é falso, então P é falso",
+  "syllogism": "Se A é B, e B é C, então A é C"
+}

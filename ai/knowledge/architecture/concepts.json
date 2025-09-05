@@ -1,0 +1,54 @@
+{
+  "architecture_fundamental": {
+    "definition": "Conceito fundamental do domínio architecture",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "architecture_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "architecture_advanced"
+    ]
+  },
+  "architecture_advanced": {
+    "definition": "Conceito avançado do domínio architecture",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "architecture_complex_application"
+    ],
+    "prerequisites": [
+      "architecture_fundamental"
+    ],
+    "related_concepts": [
+      "architecture_expert"
+    ]
+  },
+  "architecture_expert": {
+    "definition": "Conceito de nível expert do domínio architecture",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "architecture_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "architecture_advanced"
+    ],
+    "related_concepts": [
+      "architecture_revolutionary"
+    ]
+  },
+  "architecture_revolutionary": {
+    "definition": "Conceito revolucionário do domínio architecture",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "architecture_future_application"
+    ],
+    "prerequisites": [
+      "architecture_expert"
+    ],
+    "related_concepts": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "film_pattern_1": {
+    "description": "Padrão fundamental do domínio film",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "film_pattern_1_application"
+    ]
+  },
+  "film_pattern_2": {
+    "description": "Padrão avançado do domínio film",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "film_pattern_2_application"
+    ]
+  }
+}

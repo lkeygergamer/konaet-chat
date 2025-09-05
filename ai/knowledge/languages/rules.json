@@ -1,0 +1,28 @@
+{
+  "languages_rule_1": {
+    "description": "Regra fundamental do domínio languages",
+    "conditions": [
+      "languages_condition_1"
+    ],
+    "consequences": [
+      "languages_consequence_1"
+    ],
+    "exceptions": [
+      "languages_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "languages_rule_2": {
+    "description": "Regra avançada do domínio languages",
+    "conditions": [
+      "languages_condition_2"
+    ],
+    "consequences": [
+      "languages_consequence_2"
+    ],
+    "exceptions": [
+      "languages_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

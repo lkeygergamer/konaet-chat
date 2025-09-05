@@ -1,0 +1,54 @@
+{
+  "spirituality_fundamental": {
+    "definition": "Conceito fundamental do domínio spirituality",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "spirituality_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "spirituality_advanced"
+    ]
+  },
+  "spirituality_advanced": {
+    "definition": "Conceito avançado do domínio spirituality",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "spirituality_complex_application"
+    ],
+    "prerequisites": [
+      "spirituality_fundamental"
+    ],
+    "related_concepts": [
+      "spirituality_expert"
+    ]
+  },
+  "spirituality_expert": {
+    "definition": "Conceito de nível expert do domínio spirituality",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "spirituality_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "spirituality_advanced"
+    ],
+    "related_concepts": [
+      "spirituality_revolutionary"
+    ]
+  },
+  "spirituality_revolutionary": {
+    "definition": "Conceito revolucionário do domínio spirituality",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "spirituality_future_application"
+    ],
+    "prerequisites": [
+      "spirituality_expert"
+    ],
+    "related_concepts": []
+  }
+}

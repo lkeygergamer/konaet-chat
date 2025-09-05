@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "path": "cat.jpg",
+      "label": "cat",
+      "category": "animal"
+    },
+    {
+      "path": "car.jpg",
+      "label": "car",
+      "category": "vehicle"
+    }
+  ]
+}

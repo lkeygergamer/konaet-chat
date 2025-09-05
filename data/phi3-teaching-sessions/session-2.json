@@ -1,0 +1,20 @@
+{
+  "id": 2,
+  "timestamp": "2025-07-03T23:30:34.044Z",
+  "topic": "matematica",
+  "question": "Qual é a importância do cálculo diferencial na física?",
+  "phi3Response": {
+    "answer": "A compreensão deste conceito requer uma análise das leis naturais que governam o universo...",
+    "confidence": 0.8938068009055095,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "fisica"
+  },
+  "concepts": [
+    "compreensão",
+    "deste",
+    "conceito",
+    "requer",
+    "análise"
+  ],
+  "reasoningPattern": "geral"
+}

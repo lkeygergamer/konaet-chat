@@ -1,0 +1,28 @@
+{
+  "physics_rule_1": {
+    "description": "Regra fundamental do domínio physics",
+    "conditions": [
+      "physics_condition_1"
+    ],
+    "consequences": [
+      "physics_consequence_1"
+    ],
+    "exceptions": [
+      "physics_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "physics_rule_2": {
+    "description": "Regra avançada do domínio physics",
+    "conditions": [
+      "physics_condition_2"
+    ],
+    "consequences": [
+      "physics_consequence_2"
+    ],
+    "exceptions": [
+      "physics_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

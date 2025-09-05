@@ -1,0 +1,18 @@
+{
+  "art_pattern_1": {
+    "description": "Padrão fundamental do domínio art",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "art_pattern_1_application"
+    ]
+  },
+  "art_pattern_2": {
+    "description": "Padrão avançado do domínio art",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "art_pattern_2_application"
+    ]
+  }
+}

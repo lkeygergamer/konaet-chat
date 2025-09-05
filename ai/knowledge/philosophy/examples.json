@@ -1,0 +1,24 @@
+{
+  "philosophy_example_1": {
+    "description": "Exemplo básico do domínio philosophy",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "philosophy_example_1_variation_1"
+    ],
+    "applications": [
+      "philosophy_application_1"
+    ]
+  },
+  "philosophy_example_2": {
+    "description": "Exemplo avançado do domínio philosophy",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "philosophy_example_2_variation_1"
+    ],
+    "applications": [
+      "philosophy_application_2"
+    ]
+  }
+}

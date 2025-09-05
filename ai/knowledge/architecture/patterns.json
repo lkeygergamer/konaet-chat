@@ -1,0 +1,18 @@
+{
+  "architecture_pattern_1": {
+    "description": "Padrão fundamental do domínio architecture",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "architecture_pattern_1_application"
+    ]
+  },
+  "architecture_pattern_2": {
+    "description": "Padrão avançado do domínio architecture",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "architecture_pattern_2_application"
+    ]
+  }
+}

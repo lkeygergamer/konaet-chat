@@ -1,0 +1,54 @@
+{
+  "psychology_fundamental": {
+    "definition": "Conceito fundamental do domínio psychology",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "psychology_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "psychology_advanced"
+    ]
+  },
+  "psychology_advanced": {
+    "definition": "Conceito avançado do domínio psychology",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "psychology_complex_application"
+    ],
+    "prerequisites": [
+      "psychology_fundamental"
+    ],
+    "related_concepts": [
+      "psychology_expert"
+    ]
+  },
+  "psychology_expert": {
+    "definition": "Conceito de nível expert do domínio psychology",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "psychology_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "psychology_advanced"
+    ],
+    "related_concepts": [
+      "psychology_revolutionary"
+    ]
+  },
+  "psychology_revolutionary": {
+    "definition": "Conceito revolucionário do domínio psychology",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "psychology_future_application"
+    ],
+    "prerequisites": [
+      "psychology_expert"
+    ],
+    "related_concepts": []
+  }
+}

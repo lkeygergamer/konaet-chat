@@ -1,0 +1,54 @@
+{
+  "theater_fundamental": {
+    "definition": "Conceito fundamental do domínio theater",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "theater_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "theater_advanced"
+    ]
+  },
+  "theater_advanced": {
+    "definition": "Conceito avançado do domínio theater",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "theater_complex_application"
+    ],
+    "prerequisites": [
+      "theater_fundamental"
+    ],
+    "related_concepts": [
+      "theater_expert"
+    ]
+  },
+  "theater_expert": {
+    "definition": "Conceito de nível expert do domínio theater",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "theater_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "theater_advanced"
+    ],
+    "related_concepts": [
+      "theater_revolutionary"
+    ]
+  },
+  "theater_revolutionary": {
+    "definition": "Conceito revolucionário do domínio theater",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "theater_future_application"
+    ],
+    "prerequisites": [
+      "theater_expert"
+    ],
+    "related_concepts": []
+  }
+}

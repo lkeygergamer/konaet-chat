@@ -1,0 +1,17 @@
+{
+  "perplexity": 15.7,
+  "bleu": 0.72,
+  "rouge-1": 0.68,
+  "accuracy": 0.85,
+  "benchmarks": {
+    "matematica": 0.8,
+    "programacao": 0.75,
+    "raciocinio": 0.7,
+    "portugues": 0.85
+  },
+  "performance": {
+    "velocidade": "45.2 tokens/s",
+    "latencia": "22.1ms",
+    "memoria": "4.1GB RAM, 3.2GB GPU"
+  }
+} 

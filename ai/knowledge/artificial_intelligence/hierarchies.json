@@ -1,0 +1,12 @@
+{
+  "artificial_intelligence_hierarchy_1": {
+    "levels": [
+      "basic",
+      "intermediate",
+      "advanced",
+      "expert"
+    ],
+    "description": "Hierarquia de conhecimento do domínio artificial_intelligence",
+    "progression": "Como progredir através dos níveis"
+  }
+}

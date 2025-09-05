@@ -1,0 +1,54 @@
+{
+  "geography_fundamental": {
+    "definition": "Conceito fundamental do domínio geography",
+    "importance": 10,
+    "complexity": 1,
+    "applications": [
+      "geography_basic_application"
+    ],
+    "prerequisites": [],
+    "related_concepts": [
+      "geography_advanced"
+    ]
+  },
+  "geography_advanced": {
+    "definition": "Conceito avançado do domínio geography",
+    "importance": 9,
+    "complexity": 8,
+    "applications": [
+      "geography_complex_application"
+    ],
+    "prerequisites": [
+      "geography_fundamental"
+    ],
+    "related_concepts": [
+      "geography_expert"
+    ]
+  },
+  "geography_expert": {
+    "definition": "Conceito de nível expert do domínio geography",
+    "importance": 8,
+    "complexity": 10,
+    "applications": [
+      "geography_cutting_edge_application"
+    ],
+    "prerequisites": [
+      "geography_advanced"
+    ],
+    "related_concepts": [
+      "geography_revolutionary"
+    ]
+  },
+  "geography_revolutionary": {
+    "definition": "Conceito revolucionário do domínio geography",
+    "importance": 10,
+    "complexity": 10,
+    "applications": [
+      "geography_future_application"
+    ],
+    "prerequisites": [
+      "geography_expert"
+    ],
+    "related_concepts": []
+  }
+}

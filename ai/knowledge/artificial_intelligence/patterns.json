@@ -1,0 +1,18 @@
+{
+  "artificial_intelligence_pattern_1": {
+    "description": "Padrão fundamental do domínio artificial_intelligence",
+    "structure": "Estrutura do padrão",
+    "recognition": "Como reconhecer o padrão",
+    "applications": [
+      "artificial_intelligence_pattern_1_application"
+    ]
+  },
+  "artificial_intelligence_pattern_2": {
+    "description": "Padrão avançado do domínio artificial_intelligence",
+    "structure": "Estrutura avançada do padrão",
+    "recognition": "Como reconhecer o padrão avançado",
+    "applications": [
+      "artificial_intelligence_pattern_2_application"
+    ]
+  }
+}

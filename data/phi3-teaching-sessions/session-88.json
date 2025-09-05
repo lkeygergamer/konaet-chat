@@ -1,0 +1,20 @@
+{
+  "id": 88,
+  "timestamp": "2025-07-03T23:32:05.036Z",
+  "topic": "analise_critica",
+  "question": "Qual é a natureza do tempo e do espaço?",
+  "phi3Response": {
+    "answer": "Esta é uma oportunidade para explorar como diferentes escolas de pensamento abordariam este problema...",
+    "confidence": 0.8758305802060882,
+    "reasoning": "Baseado nos princípios fundamentais e análise lógica",
+    "topic": "filosofia"
+  },
+  "concepts": [
+    "esta",
+    "oportunidade",
+    "explorar",
+    "diferentes",
+    "escolas"
+  ],
+  "reasoningPattern": "comparação"
+}

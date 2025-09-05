@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.9093643989256889,
+    "learnedAt": "2025-07-03T23:31:57.686Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "analise_critica",
+    "confidence": 0.9401381859065301,
+    "learnedAt": "2025-07-03T23:31:58.696Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.9453682122324438,
+    "learnedAt": "2025-07-03T23:31:59.698Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.9371737475616879,
+    "learnedAt": "2025-07-03T23:32:00.747Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "analise_critica",
+    "confidence": 0.8714638021348835,
+    "learnedAt": "2025-07-03T23:32:01.754Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.9317311539285502,
+    "learnedAt": "2025-07-03T23:32:02.756Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.9468674155587863,
+    "learnedAt": "2025-07-03T23:32:03.768Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "analise_critica",
+    "confidence": 0.8758305802060882,
+    "learnedAt": "2025-07-03T23:32:05.036Z"
+  },
+  {
+    "pattern": "comparação",
+    "topic": "analise_critica",
+    "confidence": 0.911166592747146,
+    "learnedAt": "2025-07-03T23:32:06.054Z"
+  },
+  {
+    "pattern": "geral",
+    "topic": "analise_critica",
+    "confidence": 0.93529794402084,
+    "learnedAt": "2025-07-03T23:32:07.103Z"
+  }
+]

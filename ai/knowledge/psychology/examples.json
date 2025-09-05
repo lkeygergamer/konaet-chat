@@ -1,0 +1,24 @@
+{
+  "psychology_example_1": {
+    "description": "Exemplo básico do domínio psychology",
+    "complexity": 1,
+    "explanation": "Explicação detalhada do exemplo",
+    "variations": [
+      "psychology_example_1_variation_1"
+    ],
+    "applications": [
+      "psychology_application_1"
+    ]
+  },
+  "psychology_example_2": {
+    "description": "Exemplo avançado do domínio psychology",
+    "complexity": 8,
+    "explanation": "Explicação avançada do exemplo",
+    "variations": [
+      "psychology_example_2_variation_1"
+    ],
+    "applications": [
+      "psychology_application_2"
+    ]
+  }
+}

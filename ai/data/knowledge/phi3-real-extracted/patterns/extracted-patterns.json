@@ -1,0 +1,30 @@
+[
+  {
+    "type": "definicao",
+    "confidence": 0.95
+  },
+  {
+    "type": "processo",
+    "confidence": 0.9
+  },
+  {
+    "type": "causalidade",
+    "confidence": 0.88
+  },
+  {
+    "type": "comparacao",
+    "confidence": 0.85
+  },
+  {
+    "type": "exemplo",
+    "confidence": 0.87
+  },
+  {
+    "type": "classificacao",
+    "confidence": 0.89
+  },
+  {
+    "type": "aplicacao",
+    "confidence": 0.86
+  }
+]

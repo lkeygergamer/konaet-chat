@@ -1,0 +1,53 @@
+{
+  "timestamp": "2025-07-03T23:32:40.236Z",
+  "totalSessions": 120,
+  "totalConcepts": 51,
+  "totalPatterns": 120,
+  "topics": [
+    "matematica",
+    "fisica",
+    "programacao",
+    "filosofia",
+    "etica",
+    "logica",
+    "criatividade",
+    "resolucao_problemas",
+    "analise_critica",
+    "comunicacao",
+    "tecnologia",
+    "ciencia"
+  ],
+  "conceptsByTopic": {
+    "matematica": 31,
+    "fisica": 0,
+    "programacao": 13,
+    "filosofia": 2,
+    "etica": 5,
+    "logica": 0,
+    "criatividade": 0,
+    "resolucao_problemas": 0,
+    "analise_critica": 0,
+    "comunicacao": 0,
+    "tecnologia": 0,
+    "ciencia": 0
+  },
+  "patternsByTopic": {
+    "matematica": 10,
+    "fisica": 10,
+    "programacao": 10,
+    "filosofia": 10,
+    "etica": 10,
+    "logica": 10,
+    "criatividade": 10,
+    "resolucao_problemas": 10,
+    "analise_critica": 10,
+    "comunicacao": 10,
+    "tecnologia": 10,
+    "ciencia": 10
+  },
+  "confidenceStats": {
+    "average": 0.9867451538183462,
+    "min": 0.9326858101342006,
+    "max": 1
+  }
+}

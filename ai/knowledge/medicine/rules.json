@@ -1,0 +1,28 @@
+{
+  "medicine_rule_1": {
+    "description": "Regra fundamental do domínio medicine",
+    "conditions": [
+      "medicine_condition_1"
+    ],
+    "consequences": [
+      "medicine_consequence_1"
+    ],
+    "exceptions": [
+      "medicine_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "medicine_rule_2": {
+    "description": "Regra avançada do domínio medicine",
+    "conditions": [
+      "medicine_condition_2"
+    ],
+    "consequences": [
+      "medicine_consequence_2"
+    ],
+    "exceptions": [
+      "medicine_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

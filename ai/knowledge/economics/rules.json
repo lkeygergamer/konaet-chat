@@ -1,0 +1,28 @@
+{
+  "economics_rule_1": {
+    "description": "Regra fundamental do domínio economics",
+    "conditions": [
+      "economics_condition_1"
+    ],
+    "consequences": [
+      "economics_consequence_1"
+    ],
+    "exceptions": [
+      "economics_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "economics_rule_2": {
+    "description": "Regra avançada do domínio economics",
+    "conditions": [
+      "economics_condition_2"
+    ],
+    "consequences": [
+      "economics_consequence_2"
+    ],
+    "exceptions": [
+      "economics_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

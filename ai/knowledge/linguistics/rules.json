@@ -1,0 +1,28 @@
+{
+  "linguistics_rule_1": {
+    "description": "Regra fundamental do domínio linguistics",
+    "conditions": [
+      "linguistics_condition_1"
+    ],
+    "consequences": [
+      "linguistics_consequence_1"
+    ],
+    "exceptions": [
+      "linguistics_exception_1"
+    ],
+    "confidence": 0.95
+  },
+  "linguistics_rule_2": {
+    "description": "Regra avançada do domínio linguistics",
+    "conditions": [
+      "linguistics_condition_2"
+    ],
+    "consequences": [
+      "linguistics_consequence_2"
+    ],
+    "exceptions": [
+      "linguistics_exception_2"
+    ],
+    "confidence": 0.9
+  }
+}

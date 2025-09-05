@@ -1,0 +1,420 @@
+<%- include('../layouts/main') %>
+
+<script>
+// Initialize the application when the page loads
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('Página carregada');
+    
+    // Check if user is authenticated
+    const isAuthenticated = <%- !!user %>;
+    console.log('Usuário autenticado:', isAuthenticated);
+    
+    if (!isAuthenticated) {
+        // Show welcome message for non-authenticated users
+        const chatPlaceholder = document.getElementById('chat-placeholder');
+        if (chatPlaceholder) {
+            chatPlaceholder.innerHTML = `
+                <div class="placeholder-content">
+                    <i class="fas fa-robot"></i>
+                    <h2>Bem-vindo ao Konaet AI</h2>
+                    <p>Converse com a IA mais avançada do mundo</p>
+                    <div class="auth-buttons">
+                        <a href="/auth/login" class="btn btn-primary">Fazer Login</a>
+                        <a href="/auth/register" class="btn btn-secondary">Criar Conta</a>
+                    </div>
+                </div>
+            `;
+        }
+    } else {
+        // Initialize chat interface for authenticated users
+        initializeChatInterface();
+    }
+    
+    // Hide loading screen
+    setTimeout(() => {
+        const loadingScreen = document.getElementById('loading-screen');
+        if (loadingScreen) {
+            loadingScreen.style.opacity = '0';
+            setTimeout(() => {
+                loadingScreen.style.display = 'none';
+            }, 300);
+        }
+    }, 1000);
+});
+
+function initializeChatInterface() {
+    // Hide placeholder and show chat interface
+    document.getElementById('chat-placeholder').style.display = 'none';
+    document.getElementById('chat-container').style.display = 'flex';
+    
+    // Initialize chat functionality
+    const chatApp = new ModernChatApp();
+    chatApp.init({
+        userId: '<%- user?._id %>',
+        username: '<%- user?.username %>',
+        avatar: '<%- user?.avatar %>',
+        token: '<%- user?.token %>'
+    });
+}
+
+// Modern Chat Application Class
+class ModernChatApp {
+    constructor() {
+        this.config = {
+            userId: null,
+            username: null,
+            avatar: null,
+            token: null
+        };
+        
+        this.state = {
+            conversations: [],
+            currentConversation: null,
+            messages: [],
+            isTyping: false,
+            isLoading: false
+        };
+        
+        this.socket = null;
+        this.messageInput = null;
+        this.messagesContainer = null;
+    }
+    
+    init(config = {}) {
+        this.config = { ...this.config, ...config };
+        this.initializeElements();
+        this.bindEvents();
+        this.initializeSocket();
+        this.loadConversations();
+        this.createNewConversation();
+    }
+    
+    initializeElements() {
+        this.messageInput = document.getElementById('message-input');
+        this.messagesContainer = document.getElementById('messages-list');
+        this.sidebar = document.getElementById('sidebar');
+    }
+    
+    bindEvents() {
+        // Message input events
+        this.messageInput?.addEventListener('input', (e) => {
+            this.handleMessageInput(e.target.value);
+        });
+        
+        this.messageInput?.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                this.sendMessage();
+            }
+        });
+        
+        // Send button
+        document.getElementById('send-btn')?.addEventListener('click', () => {
+            this.sendMessage();
+        });
+        
+        // New chat button
+        document.getElementById('new-chat-btn')?.addEventListener('click', () => {
+            this.createNewConversation();
+        });
+        
+        // Sidebar toggle
+        document.getElementById('menu-toggle')?.addEventListener('click', () => {
+            this.sidebar?.classList.toggle('show');
+        });
+    }
+    
+    initializeSocket() {
+        this.socket = io();
+        
+        this.socket.on('connect', () => {
+            console.log('Conectado ao servidor');
+        });
+        
+        this.socket.on('ai_response', (data) => {
+            this.handleAIResponse(data);
+        });
+        
+        this.socket.on('typing', (data) => {
+            this.handleTyping(data);
+        });
+    }
+    
+    async sendMessage() {
+        const content = this.messageInput.value.trim();
+        if (!content) return;
+        
+        try {
+            this.setState({ isLoading: true });
+            
+            // Add user message to UI
+            this.addMessage({
+                id: Date.now(),
+                content: content,
+                sender: 'user',
+                timestamp: new Date(),
+                avatar: this.config.avatar
+            });
+            
+            // Clear input
+            this.messageInput.value = '';
+            
+            // Show typing indicator
+            this.showTypingIndicator();
+            
+            // Send to AI
+            const response = await fetch('/ai/process', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': `Bearer ${this.config.token}`
+                },
+                body: JSON.stringify({
+                    message: content,
+                    conversationId: this.state.currentConversation?.id
+                })
+            });
+            
+            if (!response.ok) throw new Error('Erro na resposta da IA');
+            
+            const data = await response.json();
+            
+            // Remove typing indicator
+            this.hideTypingIndicator();
+            
+            // Add AI response
+            this.addMessage({
+                id: Date.now() + 1,
+                content: data.response || data.data?.response || 'Desculpe, não consegui processar sua mensagem.',
+                sender: 'ai',
+                timestamp: new Date(),
+                avatar: '/images/ai-avatar.png'
+            });
+            
+        } catch (error) {
+            console.error('Erro ao enviar mensagem:', error);
+            this.hideTypingIndicator();
+            this.showError('Erro ao enviar mensagem. Tente novamente.');
+        } finally {
+            this.setState({ isLoading: false });
+        }
+    }
+    
+    addMessage(message) {
+        const messageElement = this.createMessageElement(message);
+        this.messagesContainer.appendChild(messageElement);
+        this.scrollToBottom();
+        
+        // Add to state
+        this.state.messages.push(message);
+    }
+    
+    createMessageElement(message) {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `message ${message.sender}`;
+        messageDiv.dataset.messageId = message.id;
+        
+        const avatar = message.avatar || (message.sender === 'ai' ? '/images/ai-avatar.png' : '/images/default-avatar.png');
+        
+        messageDiv.innerHTML = `
+            <div class="message-avatar">
+                <img src="${avatar}" alt="Avatar">
+            </div>
+            <div class="message-content">
+                <div class="message-header">
+                    <span class="message-sender">${message.sender === 'ai' ? 'Konaet AI' : this.config.username}</span>
+                    <span class="message-time">${this.formatTime(message.timestamp)}</span>
+                </div>
+                <div class="message-bubble">
+                    <div class="message-text">${this.formatMessageContent(message.content)}</div>
+                </div>
+                ${message.sender === 'ai' ? `
+                    <div class="message-actions">
+                        <button class="message-action" onclick="copyMessage('${message.id}')" title="Copiar">
+                            <i class="fas fa-copy"></i>
+                        </button>
+                        <button class="message-action" onclick="regenerateMessage()" title="Regenerar">
+                            <i class="fas fa-redo"></i>
+                        </button>
+                    </div>
+                ` : ''}
+            </div>
+        `;
+        
+        return messageDiv;
+    }
+    
+    formatMessageContent(content) {
+        // Basic markdown support
+        return content
+            .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+            .replace(/\*(.*?)\*/g, '<em>$1</em>')
+            .replace(/`(.*?)`/g, '<code>$1</code>')
+            .replace(/\n/g, '<br>');
+    }
+    
+    showTypingIndicator() {
+        const typingDiv = document.createElement('div');
+        typingDiv.className = 'message ai typing';
+        typingDiv.id = 'typing-indicator';
+        typingDiv.innerHTML = `
+            <div class="message-avatar">
+                <img src="/images/ai-avatar.png" alt="AI Avatar">
+            </div>
+            <div class="message-content">
+                <div class="message-bubble">
+                    <div class="typing-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        `;
+        this.messagesContainer.appendChild(typingDiv);
+        this.scrollToBottom();
+    }
+    
+    hideTypingIndicator() {
+        const typingIndicator = document.getElementById('typing-indicator');
+        if (typingIndicator) {
+            typingIndicator.remove();
+        }
+    }
+    
+    scrollToBottom() {
+        setTimeout(() => {
+            this.messagesContainer.scrollTop = this.messagesContainer.scrollHeight;
+        }, 100);
+    }
+    
+    formatTime(timestamp) {
+        return new Date(timestamp).toLocaleTimeString('pt-BR', {
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+    }
+    
+    createNewConversation() {
+        const conversation = {
+            id: Date.now(),
+            title: 'Nova conversa',
+            messages: [],
+            createdAt: new Date()
+        };
+        
+        this.state.conversations.unshift(conversation);
+        this.state.currentConversation = conversation;
+        this.state.messages = [];
+        
+        // Clear messages container
+        this.messagesContainer.innerHTML = '';
+        
+        // Update sidebar
+        this.updateSidebar();
+        
+        // Show welcome message
+        this.addMessage({
+            id: Date.now(),
+            content: 'Olá! Sou o Konaet AI, a IA mais avançada do mundo. Como posso ajudá-lo hoje?',
+            sender: 'ai',
+            timestamp: new Date(),
+            avatar: '/images/ai-avatar.png'
+        });
+    }
+    
+    updateSidebar() {
+        const conversationsList = document.getElementById('conversations-list');
+        if (!conversationsList) return;
+        
+        conversationsList.innerHTML = this.state.conversations.map(conv => `
+            <div class="conversation-item ${conv.id === this.state.currentConversation?.id ? 'active' : ''}" 
+                 onclick="selectConversation(${conv.id})">
+                <i class="fas fa-comment"></i>
+                <span class="conversation-title">${conv.title}</span>
+                <span class="conversation-time">${this.formatTime(conv.createdAt)}</span>
+            </div>
+        `).join('');
+    }
+    
+    setState(newState) {
+        this.state = { ...this.state, ...newState };
+    }
+    
+    showError(message) {
+        // Create toast notification
+        const toast = document.createElement('div');
+        toast.className = 'toast error';
+        toast.innerHTML = `
+            <div class="toast-header">
+                <span class="toast-title">Erro</span>
+                <button class="toast-close" onclick="this.parentElement.parentElement.remove()">×</button>
+            </div>
+            <div class="toast-message">${message}</div>
+        `;
+        
+        document.body.appendChild(toast);
+        
+        setTimeout(() => {
+            toast.remove();
+        }, 5000);
+    }
+}
+
+// Global functions
+function copyMessage(messageId) {
+    const messageElement = document.querySelector(`[data-message-id="${messageId}"]`);
+    const text = messageElement.querySelector('.message-text').textContent;
+    
+    navigator.clipboard.writeText(text).then(() => {
+        showToast('Mensagem copiada!', 'success');
+    });
+}
+
+function regenerateMessage() {
+    // Implementation for regenerating AI response
+    showToast('Funcionalidade em desenvolvimento', 'info');
+}
+
+function selectConversation(conversationId) {
+    // Implementation for selecting conversation
+    showToast('Funcionalidade em desenvolvimento', 'info');
+}
+
+function showToast(message, type = 'info') {
+    const toast = document.createElement('div');
+    toast.className = `toast ${type}`;
+    toast.innerHTML = `
+        <div class="toast-message">${message}</div>
+    `;
+    
+    document.body.appendChild(toast);
+    
+    setTimeout(() => {
+        toast.remove();
+    }, 3000);
+}
+
+function logout() {
+    if (confirm('Tem certeza que deseja sair?')) {
+        fetch('/auth/logout', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            }
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                window.location.href = '/auth/login';
+            } else {
+                alert('Erro ao fazer logout');
+            }
+        })
+        .catch(error => {
+            console.error('Erro:', error);
+            alert('Erro ao fazer logout');
+        });
+    }
+}
+</script> 
